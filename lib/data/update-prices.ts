@@ -4,10 +4,16 @@ import { getLatestPrices } from "./prices";
 import { computeSnapshot, SNAPSHOT_LOOKBACK } from "./snapshots";
 import { fetchDailyBars, type YahooRange } from "./yahoo";
 
-export const FULL_RANGE: YahooRange = "10y";
+/** LQ45 disimpan 10 tahun (backtest 5 tahun + pemanasan), saham lain 5 tahun supaya muat di Supabase gratis. */
+export const LQ45_RANGE: YahooRange = "10y";
+export const OTHER_RANGE: YahooRange = "5y";
+export const fullRangeFor = (isLq45: boolean) => (isLq45 ? LQ45_RANGE : OTHER_RANGE);
+
 const SPLIT_THRESHOLD = 0.01; // selisih close > 1% dianggap stock split
 const UPSERT_BATCH = 1000;
+const PAGE = 1000;
 
+export type StockRef = { ticker: string; isLq45: boolean };
 export type TickerOutcome = { ticker: string; rows: number; refetched: boolean };
 export type UpdateReport = {
   updated: TickerOutcome[];
@@ -15,28 +21,42 @@ export type UpdateReport = {
 };
 
 /**
- * Ambil data terbaru untuk setiap ticker di tabel `stocks`, upsert ke `daily_prices`,
+ * Ambil data terbaru untuk saham yang masih tercatat, upsert ke `daily_prices`,
  * lalu hitung ulang `stock_snapshots`. Idempoten karena upsert memakai (ticker, date).
- * Kegagalan satu ticker tidak menghentikan ticker lain.
+ * Kegagalan satu saham tidak menghentikan saham lain.
+ *
+ * `shard`/`shards` membagi daftar saham menjadi beberapa giliran, supaya satu panggilan cron
+ * selesai di bawah batas 300 detik Vercel Hobby.
  */
 export async function updateAllPrices(
   client: SupabaseClient,
-  opts: { range?: YahooRange; concurrency?: number; tickers?: string[]; log?: (msg: string) => void } = {},
+  opts: {
+    range?: YahooRange;
+    concurrency?: number;
+    stocks?: StockRef[];
+    shard?: number;
+    shards?: number;
+    log?: (msg: string) => void;
+  } = {},
 ): Promise<UpdateReport> {
   const range = opts.range ?? "1mo";
   const log = opts.log ?? (() => {});
-  const tickers = opts.tickers ?? (await listTickers(client));
+  let stocks = opts.stocks ?? (await listStocks(client));
+  if (opts.shards && opts.shards > 1) {
+    const shard = opts.shard ?? 0;
+    stocks = stocks.filter((_, i) => i % opts.shards! === shard);
+  }
   const report: UpdateReport = { updated: [], failed: [] };
 
-  await pool(tickers, opts.concurrency ?? 5, async (ticker) => {
+  await pool(stocks, opts.concurrency ?? 6, async (s) => {
     try {
-      const outcome = await updateTicker(client, ticker, range);
+      const outcome = await updateTicker(client, s, range);
       report.updated.push(outcome);
-      log(`${ticker}: ${outcome.rows} baris${outcome.refetched ? " (ambil ulang penuh, kemungkinan stock split)" : ""}`);
+      log(`${s.ticker}: ${outcome.rows} baris${outcome.refetched ? " (ambil ulang penuh, kemungkinan stock split)" : ""}`);
     } catch (err) {
       const reason = err instanceof Error ? err.message : String(err);
-      report.failed.push({ ticker, reason });
-      log(`${ticker}: GAGAL ${reason}`);
+      report.failed.push({ ticker: s.ticker, reason });
+      log(`${s.ticker}: GAGAL ${reason}`);
     }
   });
 
@@ -45,14 +65,18 @@ export async function updateAllPrices(
   return report;
 }
 
-export async function updateTicker(client: SupabaseClient, ticker: string, range: YahooRange): Promise<TickerOutcome> {
+export async function updateTicker(client: SupabaseClient, stock: StockRef, range: YahooRange): Promise<TickerOutcome> {
+  const { ticker } = stock;
+  const full = fullRangeFor(stock.isLq45);
   let bars = await fetchDailyBars(ticker, range);
+  // Tidak ada transaksi di rentang ini (misalnya saham disuspensi). Bukan kegagalan.
+  if (bars.length === 0 && range !== full) return { ticker, rows: 0, refetched: false };
   if (bars.length === 0) throw new Error("Yahoo tidak mengembalikan data");
 
-  let refetched = false;
-  if (range !== FULL_RANGE && (await looksLikeSplit(client, ticker, bars))) {
-    // Data lama belum disesuaikan dengan split. Timpa semuanya dengan data 10 tahun terbaru.
-    bars = await fetchDailyBars(ticker, FULL_RANGE);
+  let refetched = range === full;
+  if (!refetched && (await looksLikeSplit(client, ticker, bars))) {
+    // Data lama belum disesuaikan dengan split. Timpa semuanya dengan data penuh terbaru.
+    bars = await fetchDailyBars(ticker, full);
     refetched = true;
   }
 
@@ -61,6 +85,8 @@ export async function updateTicker(client: SupabaseClient, ticker: string, range
     // Hapus sisa baris yang lebih tua dari data baru (upsert dulu supaya tidak ada jeda tanpa data).
     const { error } = await client.from("daily_prices").delete().eq("ticker", ticker).lt("date", bars[0].date);
     if (error) throw new Error(`Gagal menghapus data lama: ${error.message}`);
+    const { error: e2 } = await client.from("stocks").update({ first_date: bars[0].date }).eq("ticker", ticker);
+    if (e2) throw new Error(`Gagal menyimpan tanggal data pertama: ${e2.message}`);
   }
   await refreshSnapshot(client, ticker);
   return { ticker, rows: bars.length, refetched };
@@ -101,10 +127,25 @@ export async function refreshSnapshot(client: SupabaseClient, ticker: string) {
   if (error) throw new Error(`Gagal menyimpan snapshot: ${error.message}`);
 }
 
-async function listTickers(client: SupabaseClient): Promise<string[]> {
-  const { data, error } = await client.from("stocks").select("ticker").order("ticker");
-  if (error) throw new Error(`Gagal membaca daftar saham: ${error.message}`);
-  return (data ?? []).map((r) => r.ticker as string);
+/**
+ * Saham yang masih tercatat dan sudah punya data, urut kode. Saham tanpa data sama sekali
+ * (Yahoo tidak punya) dilewati; jalankan `npm run backfill -- --missing` untuk mencobanya lagi.
+ */
+export async function listStocks(client: SupabaseClient): Promise<StockRef[]> {
+  const out: StockRef[] = [];
+  for (let offset = 0; ; offset += PAGE) {
+    const { data, error } = await client
+      .from("stocks")
+      .select("ticker, is_lq45")
+      .eq("is_listed", true)
+      .not("first_date", "is", null)
+      .order("ticker")
+      .range(offset, offset + PAGE - 1);
+    if (error) throw new Error(`Gagal membaca daftar saham: ${error.message}`);
+    out.push(...(data ?? []).map((r) => ({ ticker: r.ticker as string, isLq45: Boolean(r.is_lq45) })));
+    if (!data || data.length < PAGE) break;
+  }
+  return out;
 }
 
 async function pool<T>(items: T[], size: number, worker: (item: T) => Promise<void>) {

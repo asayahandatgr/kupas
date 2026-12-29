@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import lq45 from "@/data/lq45.json";
+import stockList from "@/data/stocks.json";
 import { AI_CLOSING, DISCLAIMER_SHORT } from "@/lib/copy";
+import { formatDate } from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Tentang, sumber data, dan metodologi",
-  description: "Sumber data harga, periode LQ45, rumus indikator, aturan backtest, dan disclaimer Kupas.",
+  description: "Sumber data harga, daftar saham, rumus indikator, aturan backtest, dan disclaimer Kupas.",
 };
 
 const sections = [
   { id: "sumber-data", label: "Sumber data" },
-  { id: "lq45", label: "Periode LQ45" },
+  { id: "daftar-saham", label: "Daftar saham" },
   { id: "indikator", label: "Indikator" },
   { id: "backtest", label: "Backtest" },
   { id: "ai", label: "Penjelasan AI" },
@@ -22,8 +24,9 @@ export default function TentangPage() {
     <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 sm:pt-12">
       <h1 className="text-3xl sm:text-4xl">Tentang Kupas</h1>
       <p className="mt-3 max-w-2xl text-lg">
-        Kupas adalah proyek portofolio untuk membantu investor pemula membaca grafik saham LQ45 dan menguji strategi
-        dengan data masa lalu. Halaman ini menjelaskan dari mana angkanya berasal dan bagaimana angka itu dihitung.
+        Kupas adalah proyek portofolio untuk membantu investor pemula membaca grafik saham Indonesia dan menguji
+        strategi dengan data masa lalu. Halaman ini menjelaskan dari mana angkanya berasal dan bagaimana angka itu
+        dihitung.
       </p>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[12rem_minmax(0,1fr)]">
@@ -65,16 +68,25 @@ export default function TentangPage() {
             </p>
           </section>
 
-          <section id="lq45" aria-labelledby="h-lq45">
-            <h2 id="h-lq45" className="text-2xl">
-              Periode LQ45
+          <section id="daftar-saham" aria-labelledby="h-daftar">
+            <h2 id="h-daftar" className="text-2xl">
+              Daftar saham dan LQ45
             </h2>
             <p className="mt-3">
-              Kupas memakai daftar LQ45 periode <strong>{lq45.period}</strong> ({lq45.stocks.length} saham). {lq45.source}
+              Daftar saham, sektor, dan papan pencatatan diambil dari {stockList.source}, per{" "}
+              {formatDate(stockList.fetchedAt)} ({stockList.stocks.length} saham). Saham yang belum punya data di sumber
+              harga (biasanya sedang disuspensi atau baru tercatat) tidak tampil di daftar.
+            </p>
+            <p className="mt-3">
+              Label LQ45 memakai daftar periode <strong>{lq45.period}</strong> ({lq45.stocks.length} saham). {lq45.source}
+            </p>
+            <p className="mt-3">
+              Data harga disimpan 10 tahun untuk saham LQ45 dan 5 tahun untuk saham lain. Karena backtest butuh 1 tahun
+              data pemanasan, periode backtest saham di luar LQ45 paling panjang sekitar 4 tahun.
             </p>
             <p className="mt-3 text-ink-soft">
-              Saham yang keluar dari LQ45 pada evaluasi berikutnya tetap punya halaman sendiri, tetapi tidak tampil di
-              daftar saham.
+              Saham dengan nilai transaksi rata-rata di bawah Rp1 miliar per hari, atau yang ada di Papan Pemantauan
+              Khusus, diberi peringatan di halamannya, karena indikator dan backtest saham seperti ini mudah menyesatkan.
             </p>
           </section>
 
@@ -171,7 +183,7 @@ export default function TentangPage() {
               dan pertimbangkan risiko sebelum mengambil keputusan investasi.
             </p>
             <Link href="/saham" className="btn btn-secondary mt-6">
-              Lihat daftar saham LQ45
+              Lihat daftar saham
             </Link>
           </section>
         </div>

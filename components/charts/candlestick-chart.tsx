@@ -124,7 +124,7 @@ export function CandlestickChart({ bars, ticker }: Props) {
       rightPriceScale: { borderColor: C.rule },
       timeScale: { borderColor: C.rule, rightOffset: 2 },
       crosshair: { vertLine: { color: C.inkSoft }, horzLine: { color: C.inkSoft } },
-      localization: { locale: "id-ID", priceFormatter: (p: number) => formatNumber(p, p < 100 ? 2 : 0) },
+      localization: { locale: "id-ID", priceFormatter: (p: number) => formatNumber(p, 0) },
       handleScroll: { vertTouchDrag: false },
     });
 

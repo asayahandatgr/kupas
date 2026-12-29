@@ -2,7 +2,7 @@
 
 ## Pendahuluan
 
-Kupas adalah website analisis saham LQ45 untuk investor ritel pemula. Kupas menampilkan grafik dengan indikator teknikal, menjelaskan kondisi saham dengan AI dalam bahasa sehari-hari, dan menguji strategi dengan data historis (backtest) yang hasilnya bisa dibagikan.
+Kupas adalah website analisis saham Bursa Efek Indonesia (BEI) untuk investor ritel pemula. Kupas menampilkan grafik dengan indikator teknikal, menjelaskan kondisi saham dengan AI dalam bahasa sehari-hari, dan menguji strategi dengan data historis (backtest) yang hasilnya bisa dibagikan.
 
 Kupas adalah alat analisis dan edukasi. Kupas tidak memberi rekomendasi beli, jual, atau tahan.
 
@@ -25,7 +25,7 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 **User story:** Sebagai pengguna, saya ingin data harga selalu terbaru tanpa harus menunggu, supaya analisis saya memakai data yang benar.
 
 ### Kriteria penerimaan
-1. Sistem HARUS menyimpan data harian (open, high, low, close, volume) untuk semua saham LQ45 minimal 10 tahun ke belakang, atau sejak saham itu tercatat kalau kurang dari 10 tahun.
+1. Sistem HARUS menyimpan data harian (open, high, low, close, volume) untuk semua saham yang tercatat di BEI dan tersedia di sumber data: 10 tahun untuk saham LQ45 dan 5 tahun untuk saham lain, atau sejak saham itu tercatat kalau lebih pendek.
 2. Setiap hari bursa (Senin–Jumat) sekitar pukul 17.00 WIB, sistem HARUS mengambil data harga terbaru secara otomatis.
 3. KETIKA proses pembaruan dijalankan lebih dari sekali untuk tanggal yang sama, MAKA sistem HARUS menghasilkan data yang sama tanpa duplikasi.
 4. KETIKA pengambilan data satu saham gagal, MAKA sistem HARUS tetap memproses saham lainnya dan mencatat saham yang gagal.
@@ -33,18 +33,21 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 6. Endpoint pembaruan HARUS menolak request tanpa `CRON_SECRET` yang valid.
 7. Halaman website HARUS membaca data harian dari database sendiri, tidak langsung dari Yahoo Finance. Pengecualiannya hanya harga sementara selama jam bursa (Requirement 12), yang diambil server dari Yahoo dan disimpan sementara 60 detik.
 8. Setiap halaman yang menampilkan harga HARUS menampilkan tanggal data.
-9. KETIKA saham keluar dari LQ45, MAKA sistem HARUS tetap memperbarui datanya dan mempertahankan halaman detailnya dan link backtest yang memakainya, tetapi tidak menampilkannya di daftar saham (`/saham`).
+9. KETIKA saham tidak lagi tercatat di BEI, MAKA sistem HARUS berhenti memperbaruinya dan tidak menampilkannya di daftar saham, tetapi tetap mempertahankan halaman detailnya dan link backtest yang memakainya. Label LQ45 mengikuti daftar LQ45 periode berjalan.
+10. KETIKA sumber data tidak punya harga untuk sebuah saham, MAKA saham itu TIDAK BOLEH tampil di daftar, dan halaman daftar HARUS menyebut berapa saham yang tidak ditampilkan.
+11. Halaman detail HARUS memberi peringatan untuk saham dengan rata-rata nilai transaksi 20 hari di bawah Rp1 miliar, saham di Papan Pemantauan Khusus, dan saham yang tidak punya data baru lebih dari 5 hari.
 
 ## Requirement 2: Daftar saham
 
-**User story:** Sebagai pengguna, saya ingin melihat semua saham LQ45 dalam satu tabel, supaya saya bisa cepat melihat kondisinya.
+**User story:** Sebagai pengguna, saya ingin melihat semua saham BEI dalam satu tabel, supaya saya bisa cepat melihat kondisinya.
 
 ### Kriteria penerimaan
-1. Halaman `/saham` HARUS menampilkan tabel berisi kode saham, nama, sektor, harga terakhir, perubahan 1 hari (%), grafik mini 1 bulan, dan RSI(14).
+1. Halaman `/saham` HARUS menampilkan tabel berisi kode saham, nama, label LQ45, sektor, harga terakhir, perubahan 1 hari (%), grafik mini 1 bulan, rata-rata nilai transaksi 20 hari, dan RSI(14). Urutan awal dari nilai transaksi terbesar.
 2. Pengguna HARUS bisa mengurutkan tabel berdasarkan setiap kolom angka.
-3. Pengguna HARUS bisa mencari saham berdasarkan kode atau nama.
+3. Pengguna HARUS bisa mencari saham berdasarkan kode atau nama, menyaring berdasarkan sektor, dan menampilkan LQ45 saja.
 4. Perubahan harga positif HARUS ditampilkan hijau, dan negatif merah.
 5. KETIKA pengguna mengklik baris saham, MAKA sistem HARUS membuka halaman detail saham tersebut.
+6. Tabel HARUS menampilkan 50 baris dulu, dengan tombol untuk menampilkan 50 baris berikutnya.
 
 ## Requirement 3: Detail saham dan grafik
 
@@ -72,6 +75,7 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 6. KETIKA penjelasan belum ada di cache, MAKA pengunjung HARUS bisa membuatnya dengan menekan tombol, tanpa login. Hasilnya disimpan ke cache, sehingga AI dipanggil paling banyak sekali per saham per tanggal data.
 7. KETIKA layanan AI gagal atau kuota habis, MAKA sistem HARUS menampilkan pesan yang ramah tanpa merusak halaman, dan tidak menyimpan jawaban yang tidak lengkap ke cache.
 8. API key AI HARUS hanya dipakai di server.
+9. Sistem HARUS membatasi jumlah penjelasan baru untuk seluruh website per hari (zona WIB, default 400, bisa diatur lewat `AI_DAILY_LIMIT`). KETIKA batas tercapai, MAKA sistem HARUS menampilkan pesan bahwa kuota hari ini habis, sementara penjelasan yang sudah ada di cache tetap bisa dibaca.
 
 ## Requirement 5: Backtest strategi
 
@@ -109,7 +113,7 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 1. Footer semua halaman HARUS menampilkan: "Kupas adalah alat analisis dan edukasi, bukan rekomendasi investasi."
 2. Prompt AI HARUS melarang rekomendasi beli, jual, atau tahan, dan melarang prediksi harga.
 3. Setiap penjelasan AI HARUS diakhiri: "Ini penjelasan edukatif, bukan rekomendasi investasi." Kalimat ini ditambahkan oleh server, bukan diserahkan ke AI.
-4. Halaman `/tentang` HARUS menjelaskan sumber data, metodologi indikator dan backtest, periode LQ45 yang dipakai, dan disclaimer lengkap.
+4. Halaman `/tentang` HARUS menjelaskan sumber data, sumber dan tanggal daftar saham, periode LQ45 yang dipakai, metodologi indikator dan backtest, dan disclaimer lengkap.
 
 ## Requirement 8: Landing page
 

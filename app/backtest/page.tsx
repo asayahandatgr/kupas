@@ -5,7 +5,7 @@ import { getTickerRanges } from "@/lib/data/queries";
 
 export const metadata: Metadata = {
   title: "Backtest strategi",
-  description: "Uji strategi MA Cross atau RSI pada saham LQ45 dengan data harga harian sampai 5 tahun.",
+  description: "Uji strategi MA Cross atau RSI pada saham Bursa Efek Indonesia dengan data harga harian sampai 5 tahun.",
 };
 
 export default function BacktestPage({ searchParams }: PageProps<"/backtest">) {

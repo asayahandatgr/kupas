@@ -2,6 +2,8 @@
 
 Dokumen spesifikasi proyek portofolio. Nama "Kupas" masih nama sementara. Versi ini untuk pengerjaan 12 jam. Rencana lama 6 hari ada di `arsip/rencana-6-hari/`.
 
+> Pembaruan: cakupan diperluas ke semua saham BEI (bagian 21) dan harga sementara selama jam bursa (bagian 20). Kalau ada yang bertentangan, bagian 20 dan 21 yang berlaku.
+
 ---
 
 ## 1. Ringkasan produk
@@ -369,8 +371,9 @@ Grafik di `/saham/[ticker]` memuat data 5 tahun plus 200 hari bursa pemanasan se
 | GET | `/api/cron/daily-prices` | Update data harian | `CRON_SECRET` |
 | POST | `/api/backtest` | Jalankan backtest, simpan hasil, kembalikan `{ id }` | Validasi Zod |
 | POST | `/api/ai/explain` | Penjelasan saham (streaming), cache dicek dulu | Validasi Zod, cache |
-| GET | `/api/live` | Harga sementara semua saham LQ45 (bagian 20) | Cache 60 detik |
+| GET | `/api/live?tickers=...` | Harga sementara untuk baris yang terlihat di `/saham` (bagian 20, 21) | Validasi kode, cache 60 detik |
 | GET | `/api/live/[ticker]` | Harga sementara satu saham (bagian 20) | Validasi kode, cache 60 detik |
+| GET | `/api/cron/daily-prices/[0-3]` | Update data harian per giliran (bagian 21) | `CRON_SECRET` |
 
 Data harga untuk grafik dibaca langsung oleh Server Component, jadi tidak perlu endpoint terpisah.
 
@@ -546,7 +549,7 @@ Palet inti: kertas dan tinta, ditambah stabilo sebagai aksen. Hijau dan merah ad
 Harga realtime BEI butuh lisensi berbayar. Kupas memakai pilihan gratis terdekat: harga dari Yahoo Finance yang, menurut [daftar bursa Yahoo](https://help.yahoo.com/kb/SLN2310.html), tertunda 10 menit untuk saham BEI (`.JK`).
 
 ### Alur
-1. `GET /api/live` (semua LQ45, untuk `/saham`) memakai endpoint spark Yahoo, 15 saham per request.
+1. `GET /api/live?tickers=...` (baris yang terlihat di `/saham`) memakai endpoint spark Yahoo, 15 saham per request.
 2. `GET /api/live/[ticker]` (halaman detail) memakai endpoint chart `range=1d&interval=5m` untuk harga, open/high/low hari ini, dan volume.
 3. Hasil disimpan 60 detik lewat `"use cache"` (`lib/data/live-cache.ts`), ditambah header `Cache-Control: public, s-maxage=60` untuk CDN Vercel.
 4. Browser (`components/live/use-live-quotes.ts`) mengambil sekali saat halaman dibuka, lalu setiap 60 detik selama jam bursa. Di luar jam bursa dan saat tab tidak terlihat, browser tidak memanggil server.
@@ -561,5 +564,38 @@ Harga realtime BEI butuh lisensi berbayar. Kupas memakai pilihan gratis terdekat
 ### Risiko
 | Risiko | Penanganan |
 |---|---|
-| Yahoo memblokir karena request bertambah | Maksimal sekitar 4 request per menit selama jam bursa (3 batch spark + detail yang sedang dibuka), berkat cache 60 detik. Kalau gagal, halaman tetap menampilkan harga penutupan. |
+| Yahoo memblokir karena request bertambah | Cache 60 detik per kelompok 15 saham. Kalau semua kelompok dilihat bersamaan, maksimal sekitar 60 request per menit; dalam pemakaian biasa jauh lebih sedikit. Kalau gagal, halaman tetap menampilkan harga penutupan. |
 | Pengguna mengira harga ini realtime | Label jam data dan "tertunda sekitar 10 menit" selalu tampil di samping harga. |
+
+---
+
+## 21. Semua saham BEI
+
+Versi pertama hanya memuat LQ45. Sekarang Kupas memuat semua saham yang tercatat di BEI. Bagian ini mengalahkan bagian lain yang masih menyebut "45 saham".
+
+### Daftar saham
+- `data/stocks.json` berisi kode, nama, sektor, sub-sektor, papan pencatatan, dan tanggal pencatatan semua saham dari situs BEI (945 saham per 29 Desember 2026).
+- Situs BEI dilindungi Cloudflare, jadi daftar ini diunduh lewat browser lalu diubah dengan `node scripts/build-stock-list.mjs <folder>`. Langkahnya ditulis di bagian atas script itu. Perbarui setiap ada IPO atau delisting yang ingin dimasukkan, lalu jalankan `npm run backfill -- --missing`.
+- `data/lq45.json` tetap dipakai untuk label LQ45 dan filter "LQ45 saja".
+- Kolom baru di `stocks`: `sub_sector`, `board`, `listing_date`, `is_listed`, `first_date`. Saham yang hilang dari daftar BEI diberi `is_listed = false`.
+- Saham yang tidak punya data di Yahoo (28 saham per 29 Desember 2026, umumnya disuspensi atau baru tercatat) tidak tampil di daftar. Halaman daftar menyebut jumlahnya.
+
+### Data harga
+- LQ45 disimpan 10 tahun, saham lain 5 tahun. Totalnya sekitar 990 ribu baris dan 101 MB, aman di bawah batas 500 MB Supabase gratis.
+- Karena butuh 1 tahun pemanasan, backtest saham di luar LQ45 paling panjang sekitar 4 tahun. Validasi tanggal mulai sudah menangani ini.
+- Cron dibagi 4 giliran (`/api/cron/daily-prices/0` sampai `/3`), masing-masing sekitar 230 saham dengan 8 request paralel. Di lokal tiap giliran selesai dalam 5 sampai 12 detik.
+- Saham yang tidak punya transaksi dalam 1 bulan terakhir tidak dianggap gagal. Saham tanpa data sama sekali tidak diproses cron.
+
+### Halaman `/saham`
+- Urutan awal dari rata-rata nilai transaksi 20 hari terbesar, karena saham yang ramai lebih relevan untuk pemula.
+- Pencarian, filter sektor, tombol "LQ45 saja", dan 50 baris per tampilan dengan tombol "Tampilkan 50 saham lagi".
+- Harga sementara (bagian 20) hanya diminta untuk baris yang sedang terlihat. Server membagi semua saham ke kelompok tetap berisi 15 kode, dan tiap kelompok disimpan 60 detik, sehingga pengunjung yang melihat baris yang sama memakai hasil yang sama.
+
+### Halaman detail
+Peringatan tampil kalau:
+- rata-rata nilai transaksi 20 hari di bawah Rp1 miliar,
+- saham ada di Papan Pemantauan Khusus,
+- data terakhir lebih dari 5 hari lebih tua dari data pasar terbaru (biasanya saham disuspensi).
+
+### AI
+Cache per saham per tanggal tidak lagi cukup membatasi kuota, karena jumlah saham ratusan. Tabel `ai_daily_usage` dan fungsi `take_ai_quota` membatasi penjelasan baru per hari untuk seluruh website (default 400, `AI_DAILY_LIMIT`).

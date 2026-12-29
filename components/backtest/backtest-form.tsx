@@ -5,7 +5,7 @@ import { useId, useMemo, useState } from "react";
 import { addDays, addYears, BACKTEST_DEFAULTS, backtestRequestSchema, fieldErrors, WARMUP_DAYS } from "@/lib/backtest/schema";
 import { formatDate, formatRupiah } from "@/lib/format";
 
-export type TickerOption = { ticker: string; name: string; firstDate: string; lastDate: string };
+export type TickerOption = { ticker: string; name: string; isLq45: boolean; firstDate: string; lastDate: string };
 
 type Errors = Record<string, string>;
 
@@ -147,11 +147,24 @@ export function BacktestForm({ options, initialTicker }: { options: TickerOption
               Saham
             </label>
             <select {...fieldProps("ticker")} className="field" value={ticker} onChange={(e) => onTickerChange(e.target.value)}>
-              {options.map((o) => (
-                <option key={o.ticker} value={o.ticker}>
-                  {o.ticker}, {o.name}
-                </option>
-              ))}
+              <optgroup label="LQ45">
+                {options
+                  .filter((o) => o.isLq45)
+                  .map((o) => (
+                    <option key={o.ticker} value={o.ticker}>
+                      {o.ticker}, {o.name}
+                    </option>
+                  ))}
+              </optgroup>
+              <optgroup label="Saham lain">
+                {options
+                  .filter((o) => !o.isLq45)
+                  .map((o) => (
+                    <option key={o.ticker} value={o.ticker}>
+                      {o.ticker}, {o.name}
+                    </option>
+                  ))}
+              </optgroup>
             </select>
             {selected && (
               <p className="mt-1 text-sm text-ink-soft">

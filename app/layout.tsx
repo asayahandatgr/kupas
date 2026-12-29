@@ -27,11 +27,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Kupas: baca grafik saham LQ45 dalam bahasa sehari-hari",
+    default: "Kupas: baca grafik saham Indonesia dalam bahasa sehari-hari",
     template: "%s | Kupas",
   },
   description:
-    "Grafik dan indikator 45 saham LQ45, penjelasan kondisi saham dalam bahasa sehari-hari, dan backtest strategi dengan data harga 10 tahun.",
+    "Grafik dan indikator saham Bursa Efek Indonesia, penjelasan kondisi saham dalam bahasa sehari-hari, dan backtest strategi dengan data harga masa lalu.",
 };
 
 export const viewport: Viewport = {

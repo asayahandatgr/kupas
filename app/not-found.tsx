@@ -8,7 +8,7 @@ export default function NotFound() {
       <p className="mt-3 max-w-prose text-ink-soft">Mungkin alamatnya salah ketik, atau halamannya sudah dipindah.</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <Link href="/saham" className="btn btn-primary">
-          Buka daftar saham LQ45
+          Buka daftar saham
         </Link>
         <Link href="/" className="btn btn-secondary">
           Kembali ke beranda

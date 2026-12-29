@@ -1,0 +1,7566 @@
+{
+ "source": "Daftar saham dan profil perusahaan tercatat, situs Bursa Efek Indonesia (idx.co.id)",
+ "fetchedAt": "2026-12-29",
+ "stocks": [
+  {
+   "ticker": "AADI",
+   "name": "Adaro Andalan Indonesia",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2024-12-05"
+  },
+  {
+   "ticker": "AALI",
+   "name": "Astra Agro Lestari",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1997-12-09"
+  },
+  {
+   "ticker": "ABBA",
+   "name": "Mahaka Media",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2002-04-03"
+  },
+  {
+   "ticker": "ABDA",
+   "name": "Asuransi Bina Dana Arta",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1989-07-06"
+  },
+  {
+   "ticker": "ABMM",
+   "name": "ABM Investama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2011-12-06"
+  },
+  {
+   "ticker": "ACES",
+   "name": "Aspirasi Hidup Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2007-11-06"
+  },
+  {
+   "ticker": "ACRO",
+   "name": "Samcro Hyosung Adilestari",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-11"
+  },
+  {
+   "ticker": "ACST",
+   "name": "Acset Indonusa",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2013-06-24"
+  },
+  {
+   "ticker": "ADCP",
+   "name": "Adhi Commuter Properti",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2021-05-21"
+  },
+  {
+   "ticker": "ADES",
+   "name": "Akasha Wira International",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1994-06-13"
+  },
+  {
+   "ticker": "ADHI",
+   "name": "Adhi Karya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2013-03-18"
+  },
+  {
+   "ticker": "ADMF",
+   "name": "Adira Dinamika Multi Finance T",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Utama",
+   "listingDate": "2013-03-04"
+  },
+  {
+   "ticker": "ADMG",
+   "name": "Polychem Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1993-10-20"
+  },
+  {
+   "ticker": "ADMR",
+   "name": "Alamtri Minerals Indonesia",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2022-01-03"
+  },
+  {
+   "ticker": "ADRO",
+   "name": "Alamtri Resources Indonesia Tb",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2008-07-16"
+  },
+  {
+   "ticker": "AEGS",
+   "name": "Anugerah Spareparts Sejahtera",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Akselerasi",
+   "listingDate": "2023-09-11"
+  },
+  {
+   "ticker": "AGAR",
+   "name": "Asia Sejahtera Mina",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2019-12-02"
+  },
+  {
+   "ticker": "AGII",
+   "name": "Samator Indo Gas",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2016-09-28"
+  },
+  {
+   "ticker": "AGRO",
+   "name": "Bank Raya Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2017-07-10"
+  },
+  {
+   "ticker": "AGRS",
+   "name": "Bank IBK Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2014-12-22"
+  },
+  {
+   "ticker": "AHAP",
+   "name": "Asuransi Harta Aman Pratama Tb",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1990-09-14"
+  },
+  {
+   "ticker": "AIMS",
+   "name": "Artha Mahiya Investama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-20"
+  },
+  {
+   "ticker": "AISA",
+   "name": "FKS Food Sejahtera",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1997-06-11"
+  },
+  {
+   "ticker": "AKKU",
+   "name": "Anugerah Kagum Karya Utama",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2004-11-01"
+  },
+  {
+   "ticker": "AKPI",
+   "name": "Argha Karya Prima Industry",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1992-12-18"
+  },
+  {
+   "ticker": "AKRA",
+   "name": "AKR Corporindo",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "1994-10-03"
+  },
+  {
+   "ticker": "AKSI",
+   "name": "Mineral Sumberdaya Mandiri",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-13"
+  },
+  {
+   "ticker": "ALDO",
+   "name": "Alkindo Naratama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2011-07-12"
+  },
+  {
+   "ticker": "ALII",
+   "name": "Ancara Logistics Indonesia",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2024-02-07"
+  },
+  {
+   "ticker": "ALKA",
+   "name": "Alakasa Industrindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-07-12"
+  },
+  {
+   "ticker": "ALMI",
+   "name": "Alumindo Light Metal Industry",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1997-01-02"
+  },
+  {
+   "ticker": "ALTO",
+   "name": "Tri Banyan Tirta",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2012-07-10"
+  },
+  {
+   "ticker": "AMAG",
+   "name": "Asuransi Multi Artha Guna",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Utama",
+   "listingDate": "2005-12-23"
+  },
+  {
+   "ticker": "AMAN",
+   "name": "Makmur Berkah Amanda",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-03-13"
+  },
+  {
+   "ticker": "AMAR",
+   "name": "Bank Amar Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2020-01-09"
+  },
+  {
+   "ticker": "AMFG",
+   "name": "Asahimas Flat Glass",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1995-11-08"
+  },
+  {
+   "ticker": "AMIN",
+   "name": "Ateliers Mecaniques D Indonesi",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2015-12-10"
+  },
+  {
+   "ticker": "AMMN",
+   "name": "Amman Mineral Internasional Tb",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2023-07-07"
+  },
+  {
+   "ticker": "AMMS",
+   "name": "Agung Menjangan Mas",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Akselerasi",
+   "listingDate": "2022-08-04"
+  },
+  {
+   "ticker": "AMOR",
+   "name": "Ashmore Asset Management Indon",
+   "sector": "Keuangan",
+   "subSector": "Jasa Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2020-01-14"
+  },
+  {
+   "ticker": "AMRT",
+   "name": "Sumber Alfaria Trijaya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Utama",
+   "listingDate": "2009-01-15"
+  },
+  {
+   "ticker": "ANDA",
+   "name": "Andalan Artha Primanusa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2026-12-15"
+  },
+  {
+   "ticker": "ANDI",
+   "name": "Andira Agro",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2018-08-16"
+  },
+  {
+   "ticker": "ANJT",
+   "name": "Austindo Nusantara Jaya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2013-05-08"
+  },
+  {
+   "ticker": "ANTM",
+   "name": "ANTAM",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1997-11-27"
+  },
+  {
+   "ticker": "APEX",
+   "name": "Apexindo Pratama Duta",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2013-06-05"
+  },
+  {
+   "ticker": "APIC",
+   "name": "Pacific Strategic Financial Tb",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Utama",
+   "listingDate": "2002-12-18"
+  },
+  {
+   "ticker": "APII",
+   "name": "Arita Prima Indonesia",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2013-10-29"
+  },
+  {
+   "ticker": "APLI",
+   "name": "Asiaplast Industries",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2000-05-01"
+  },
+  {
+   "ticker": "APLN",
+   "name": "Agung Podomoro Land",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2010-11-11"
+  },
+  {
+   "ticker": "ARCI",
+   "name": "Archi Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Logam & Mineral",
+   "board": "Pengembangan",
+   "listingDate": "2021-06-28"
+  },
+  {
+   "ticker": "AREA",
+   "name": "Dunia Virtual Online",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2024-04-01"
+  },
+  {
+   "ticker": "ARGO",
+   "name": "Argo Pantes",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1991-01-07"
+  },
+  {
+   "ticker": "ARII",
+   "name": "Atlas Resources",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2011-11-08"
+  },
+  {
+   "ticker": "ARKA",
+   "name": "Arkha Jayanti Persada",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-10"
+  },
+  {
+   "ticker": "ARKO",
+   "name": "Arkora Hydro",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Pengembangan",
+   "listingDate": "2022-07-08"
+  },
+  {
+   "ticker": "ARMY",
+   "name": "Armidian Karyatama",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2017-06-21"
+  },
+  {
+   "ticker": "ARNA",
+   "name": "Arwana Citramulia",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "2001-07-17"
+  },
+  {
+   "ticker": "ARTA",
+   "name": "Arthavest",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2002-11-05"
+  },
+  {
+   "ticker": "ARTI",
+   "name": "Ratu Prabu Energi",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2003-04-30"
+  },
+  {
+   "ticker": "ARTO",
+   "name": "Bank Jago",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2016-01-12"
+  },
+  {
+   "ticker": "ASBI",
+   "name": "Asuransi Bintang",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1989-11-29"
+  },
+  {
+   "ticker": "ASDM",
+   "name": "Asuransi Dayin Mitra",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1989-12-15"
+  },
+  {
+   "ticker": "ASGR",
+   "name": "Astra Graphia",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Utama",
+   "listingDate": "1989-11-15"
+  },
+  {
+   "ticker": "ASHA",
+   "name": "Cilacap Samudera Fishing Indus",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2022-05-27"
+  },
+  {
+   "ticker": "ASII",
+   "name": "Astra International",
+   "sector": "Perindustrian",
+   "subSector": "Perusahaan Holding Multi Sektor",
+   "board": "Utama",
+   "listingDate": "1990-04-04"
+  },
+  {
+   "ticker": "ASJT",
+   "name": "Asuransi Jasa Tania",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2003-12-23"
+  },
+  {
+   "ticker": "ASLC",
+   "name": "Autopedia Sukses Lestari",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2022-01-25"
+  },
+  {
+   "ticker": "ASLI",
+   "name": "Asri Karya Lestari",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-05"
+  },
+  {
+   "ticker": "ASMI",
+   "name": "Asuransi Maximus Graha Persada",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2014-01-16"
+  },
+  {
+   "ticker": "ASPI",
+   "name": "Andalan Sakti Primaindo",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-02-17"
+  },
+  {
+   "ticker": "ASPR",
+   "name": "Asia Pramulia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-08"
+  },
+  {
+   "ticker": "ASRI",
+   "name": "Alam Sutera Realty",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2007-12-18"
+  },
+  {
+   "ticker": "ASRM",
+   "name": "Asuransi Ramayana",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1990-03-19"
+  },
+  {
+   "ticker": "ASSA",
+   "name": "Adi Sarana Armada",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Utama",
+   "listingDate": "2012-11-12"
+  },
+  {
+   "ticker": "ATAP",
+   "name": "Trimitra Prawara Goldland",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-12-11"
+  },
+  {
+   "ticker": "ATIC",
+   "name": "Anabatic Technologies",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2015-07-08"
+  },
+  {
+   "ticker": "ATLA",
+   "name": "Atlantis Subsea Indonesia",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2024-04-16"
+  },
+  {
+   "ticker": "AUTO",
+   "name": "Astra Otoparts",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Utama",
+   "listingDate": "1998-06-15"
+  },
+  {
+   "ticker": "AVIA",
+   "name": "Avia Avian",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2021-12-08"
+  },
+  {
+   "ticker": "AWAN",
+   "name": "Era Digital Media",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2023-04-18"
+  },
+  {
+   "ticker": "AXIO",
+   "name": "Tera Data Indonusa",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pengembangan",
+   "listingDate": "2022-07-20"
+  },
+  {
+   "ticker": "AYAM",
+   "name": "Janu Putra Sejahtera",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-11-30"
+  },
+  {
+   "ticker": "AYLS",
+   "name": "Arkayana Lestari Grup",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2020-02-12"
+  },
+  {
+   "ticker": "BABP",
+   "name": "Bank MNC Internasional",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2002-07-15"
+  },
+  {
+   "ticker": "BABY",
+   "name": "Multitrend Indo",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2023-09-07"
+  },
+  {
+   "ticker": "BACA",
+   "name": "Bank Capital Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2007-10-04"
+  },
+  {
+   "ticker": "BACH",
+   "name": "Bach Multi Global",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Utama",
+   "listingDate": "2026-07-08"
+  },
+  {
+   "ticker": "BAIK",
+   "name": "Bersama Mencapai Puncak",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-15"
+  },
+  {
+   "ticker": "BAJA",
+   "name": "Saranacentral Bajatama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2008-08-12"
+  },
+  {
+   "ticker": "BALI",
+   "name": "Bali Towerindo Sentra",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2014-03-13"
+  },
+  {
+   "ticker": "BANK",
+   "name": "Bank Aladin Syariah",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2021-02-01"
+  },
+  {
+   "ticker": "BAPA",
+   "name": "Bekasi Asri Pemula",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2008-01-14"
+  },
+  {
+   "ticker": "BAPI",
+   "name": "Bhakti Agung Propertindo",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-09-16"
+  },
+  {
+   "ticker": "BATA",
+   "name": "Sepatu Bata",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1982-03-24"
+  },
+  {
+   "ticker": "BATR",
+   "name": "Benteng Api Technic",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-06-10"
+  },
+  {
+   "ticker": "BAUT",
+   "name": "Mitra Angkasa Sejahtera",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2022-01-28"
+  },
+  {
+   "ticker": "BAYU",
+   "name": "Bayu Buana",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1989-10-30"
+  },
+  {
+   "ticker": "BBCA",
+   "name": "Bank Central Asia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2000-05-31"
+  },
+  {
+   "ticker": "BBHI",
+   "name": "Allo Bank Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2015-08-12"
+  },
+  {
+   "ticker": "BBKP",
+   "name": "Bank KB Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2006-07-10"
+  },
+  {
+   "ticker": "BBLD",
+   "name": "Buana Finance",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-07"
+  },
+  {
+   "ticker": "BBMD",
+   "name": "Bank Mestika Dharma",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2013-07-08"
+  },
+  {
+   "ticker": "BBNI",
+   "name": "Bank Negara Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "1996-11-25"
+  },
+  {
+   "ticker": "BBRI",
+   "name": "Bank Rakyat Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2003-11-10"
+  },
+  {
+   "ticker": "BBRM",
+   "name": "Pelayaran Nasional Bina Buana",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2013-01-09"
+  },
+  {
+   "ticker": "BBSI",
+   "name": "Krom Bank Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-07"
+  },
+  {
+   "ticker": "BBSS",
+   "name": "Bumi Benowo Sukses Sejahtera T",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-04-15"
+  },
+  {
+   "ticker": "BBTN",
+   "name": "Bank Tabungan Negara",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-03-28"
+  },
+  {
+   "ticker": "BBYB",
+   "name": "Bank Neo Commerce",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2015-01-13"
+  },
+  {
+   "ticker": "BCAP",
+   "name": "MNC Kapital Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Utama",
+   "listingDate": "2001-06-08"
+  },
+  {
+   "ticker": "BCIC",
+   "name": "Bank JTrust Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "1997-06-25"
+  },
+  {
+   "ticker": "BCIP",
+   "name": "Bumi Citra Permai",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2009-12-11"
+  },
+  {
+   "ticker": "BDKR",
+   "name": "Berdikari Pondasi Perkasa",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2023-03-03"
+  },
+  {
+   "ticker": "BDMN",
+   "name": "Bank Danamon Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "1989-12-06"
+  },
+  {
+   "ticker": "BEBS",
+   "name": "Berkah Beton Sadaya",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2021-03-10"
+  },
+  {
+   "ticker": "BEEF",
+   "name": "Estika Tata Tiara",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2019-01-10"
+  },
+  {
+   "ticker": "BEER",
+   "name": "Jobubu Jarum Minahasa",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-06"
+  },
+  {
+   "ticker": "BEKS",
+   "name": "Bank Pembangunan Daerah Banten",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-13"
+  },
+  {
+   "ticker": "BELI",
+   "name": "Global Digital Niaga",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2022-11-08"
+  },
+  {
+   "ticker": "BELL",
+   "name": "Trisula Textile Industries",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "2017-10-03"
+  },
+  {
+   "ticker": "BESS",
+   "name": "Batulicin Nusantara Maritim Tb",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2020-03-09"
+  },
+  {
+   "ticker": "BEST",
+   "name": "Bekasi Fajar Industrial Estate",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2012-04-10"
+  },
+  {
+   "ticker": "BFIN",
+   "name": "BFI Finance Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Utama",
+   "listingDate": "2014-03-10"
+  },
+  {
+   "ticker": "BGTG",
+   "name": "Bank Ganesha",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2016-05-12"
+  },
+  {
+   "ticker": "BHAT",
+   "name": "Bhakti Multi Artha",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2020-04-15"
+  },
+  {
+   "ticker": "BHIT",
+   "name": "MNC Asia Holding",
+   "sector": "Perindustrian",
+   "subSector": "Perusahaan Holding Multi Sektor",
+   "board": "Utama",
+   "listingDate": "1997-11-24"
+  },
+  {
+   "ticker": "BIKA",
+   "name": "Binakarya Jaya Abadi",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2015-07-14"
+  },
+  {
+   "ticker": "BIKE",
+   "name": "Bhineka Inovasi Ketahanan Ener",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rekreasi",
+   "board": "Pengembangan",
+   "listingDate": "2022-03-21"
+  },
+  {
+   "ticker": "BIMA",
+   "name": "Primarindo Asia Infrastructure",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1994-08-30"
+  },
+  {
+   "ticker": "BINA",
+   "name": "Bank Ina Perdana",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2014-01-16"
+  },
+  {
+   "ticker": "BINO",
+   "name": "Perma Plasindo",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2021-11-25"
+  },
+  {
+   "ticker": "BIPI",
+   "name": "Astrindo Nusantara Infrastrukt",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2010-02-11"
+  },
+  {
+   "ticker": "BIPP",
+   "name": "Bhuwanatala Indah Permai",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1995-10-23"
+  },
+  {
+   "ticker": "BIRD",
+   "name": "Blue Bird",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Utama",
+   "listingDate": "2014-11-05"
+  },
+  {
+   "ticker": "BISI",
+   "name": "BISI International",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2007-05-28"
+  },
+  {
+   "ticker": "BJBR",
+   "name": "Bank Pembangunan Daerah Jawa B",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2010-07-08"
+  },
+  {
+   "ticker": "BJTM",
+   "name": "Bank Pembangunan Daerah Jawa T",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2012-07-12"
+  },
+  {
+   "ticker": "BKDP",
+   "name": "Bukit Darmo Property",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2007-06-15"
+  },
+  {
+   "ticker": "BKSL",
+   "name": "Sentul City",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1997-07-28"
+  },
+  {
+   "ticker": "BKSW",
+   "name": "Bank QNB Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2002-11-21"
+  },
+  {
+   "ticker": "BLES",
+   "name": "Superior Prima Sukses",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-07-08"
+  },
+  {
+   "ticker": "BLOG",
+   "name": "Trimitra Trans Persada",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Utama",
+   "listingDate": "2025-07-10"
+  },
+  {
+   "ticker": "BLTA",
+   "name": "Berlian Laju Tanker",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "1990-03-26"
+  },
+  {
+   "ticker": "BLTZ",
+   "name": "Graha Layar Prima",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2014-04-10"
+  },
+  {
+   "ticker": "BLUE",
+   "name": "Berkah Prima Perkasa",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-08"
+  },
+  {
+   "ticker": "BMAS",
+   "name": "Bank Kasikorn Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-07-11"
+  },
+  {
+   "ticker": "BMBL",
+   "name": "Lavender Bina Cendikia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Akselerasi",
+   "listingDate": "2023-01-11"
+  },
+  {
+   "ticker": "BMHS",
+   "name": "Bundamedik",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2021-07-06"
+  },
+  {
+   "ticker": "BMRI",
+   "name": "Bank Mandiri",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2003-07-14"
+  },
+  {
+   "ticker": "BMSR",
+   "name": "Bintang Mitra Semestaraya",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1999-12-29"
+  },
+  {
+   "ticker": "BMTR",
+   "name": "Global Mediacom",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Utama",
+   "listingDate": "1995-07-17"
+  },
+  {
+   "ticker": "BNBA",
+   "name": "Bank Bumi Arta",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2006-06-01"
+  },
+  {
+   "ticker": "BNBR",
+   "name": "Bakrie & Brothers",
+   "sector": "Perindustrian",
+   "subSector": "Perusahaan Holding Multi Sektor",
+   "board": "Pengembangan",
+   "listingDate": "1989-08-28"
+  },
+  {
+   "ticker": "BNGA",
+   "name": "Bank CIMB Niaga",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-11-21"
+  },
+  {
+   "ticker": "BNII",
+   "name": "Bank Maybank Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "1989-11-21"
+  },
+  {
+   "ticker": "BNLI",
+   "name": "Bank Permata",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-12-27"
+  },
+  {
+   "ticker": "BOAT",
+   "name": "Newport Marine Services",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2024-11-12"
+  },
+  {
+   "ticker": "BOBA",
+   "name": "Formosa Ingredient Factory",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-11-01"
+  },
+  {
+   "ticker": "BOGA",
+   "name": "Apollo Global Interactive",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2016-12-19"
+  },
+  {
+   "ticker": "BOLA",
+   "name": "Bali Bintang Sejahtera",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Utama",
+   "listingDate": "2019-06-17"
+  },
+  {
+   "ticker": "BOLT",
+   "name": "Garuda Metalindo",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "2015-07-07"
+  },
+  {
+   "ticker": "BOSS",
+   "name": "Borneo Olah Sarana Sukses",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2018-02-15"
+  },
+  {
+   "ticker": "BPFI",
+   "name": "Woori Finance Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2013-07-04"
+  },
+  {
+   "ticker": "BPII",
+   "name": "Batavia Prosperindo Internasio",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2014-07-08"
+  },
+  {
+   "ticker": "BPTR",
+   "name": "Batavia Prosperindo Trans",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2018-07-09"
+  },
+  {
+   "ticker": "BRAM",
+   "name": "Indo Kordsa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "1990-09-05"
+  },
+  {
+   "ticker": "BREN",
+   "name": "Barito Renewables Energy",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Utama",
+   "listingDate": "2023-10-09"
+  },
+  {
+   "ticker": "BRIS",
+   "name": "Bank Syariah Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2016-11-17"
+  },
+  {
+   "ticker": "BRMS",
+   "name": "Bumi Resources Minerals",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2010-12-09"
+  },
+  {
+   "ticker": "BRNA",
+   "name": "Berlina",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1989-11-06"
+  },
+  {
+   "ticker": "BRPT",
+   "name": "Barito Pacific",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1993-10-01"
+  },
+  {
+   "ticker": "BRRC",
+   "name": "Raja Roti Cemerlang",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2025-01-09"
+  },
+  {
+   "ticker": "BSBK",
+   "name": "Wulandari Bangun Laksana",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2022-11-08"
+  },
+  {
+   "ticker": "BSDE",
+   "name": "Bumi Serpong Damai",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2008-06-06"
+  },
+  {
+   "ticker": "BSIM",
+   "name": "Bank Sinarmas",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2010-12-13"
+  },
+  {
+   "ticker": "BSML",
+   "name": "Bintang Samudera Mandiri Lines",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2021-12-16"
+  },
+  {
+   "ticker": "BSSR",
+   "name": "Baramulti Suksessarana",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2012-11-08"
+  },
+  {
+   "ticker": "BSWD",
+   "name": "Bank Of India Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2002-05-01"
+  },
+  {
+   "ticker": "BTEK",
+   "name": "Bumi Teknokultura Unggul",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2004-05-14"
+  },
+  {
+   "ticker": "BTEL",
+   "name": "Bakrie Telecom",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2006-02-03"
+  },
+  {
+   "ticker": "BTON",
+   "name": "Betonjaya Manunggal",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-18"
+  },
+  {
+   "ticker": "BTPN",
+   "name": "Bank SMBC Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-03-06"
+  },
+  {
+   "ticker": "BTPS",
+   "name": "Bank BTPN Syariah",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2018-05-08"
+  },
+  {
+   "ticker": "BUAH",
+   "name": "Segar Kumala Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-09"
+  },
+  {
+   "ticker": "BUAT",
+   "name": "Bumi Atsiri Prima",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "2026-12-09"
+  },
+  {
+   "ticker": "BUDI",
+   "name": "Budi Starch & Sweetener",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1995-05-08"
+  },
+  {
+   "ticker": "BUKA",
+   "name": "Bukalapak.com",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2021-08-06"
+  },
+  {
+   "ticker": "BUKK",
+   "name": "Bukaka Teknik Utama",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2015-06-29"
+  },
+  {
+   "ticker": "BULL",
+   "name": "Buana Lintas Lautan",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2011-05-23"
+  },
+  {
+   "ticker": "BUMI",
+   "name": "Bumi Resources",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "1990-07-30"
+  },
+  {
+   "ticker": "BUVA",
+   "name": "Bukit Uluwatu Villa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2010-07-12"
+  },
+  {
+   "ticker": "BVIC",
+   "name": "Bank Victoria International Tb",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-06-28"
+  },
+  {
+   "ticker": "BWPT",
+   "name": "Eagle High Plantations",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": null,
+   "listingDate": "1970-01-01"
+  },
+  {
+   "ticker": "BYAN",
+   "name": "Bayan Resources",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2011-12-21"
+  },
+  {
+   "ticker": "CAKK",
+   "name": "Cahayaputra Asa Keramik",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2018-10-31"
+  },
+  {
+   "ticker": "CAMP",
+   "name": "Campina Ice Cream Industry",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2017-12-19"
+  },
+  {
+   "ticker": "CANI",
+   "name": "Capitol Nusantara Indonesia Tb",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2014-01-16"
+  },
+  {
+   "ticker": "CARE",
+   "name": "Metro Healthcare Indonesia",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2020-03-13"
+  },
+  {
+   "ticker": "CARS",
+   "name": "Industri dan Perdagangan Bintr",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2017-04-10"
+  },
+  {
+   "ticker": "CASA",
+   "name": "Capital Financial Indonesia Tb",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2016-07-19"
+  },
+  {
+   "ticker": "CASH",
+   "name": "Cashlez Worldwide Indonesia Tb",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Akselerasi",
+   "listingDate": "2020-05-04"
+  },
+  {
+   "ticker": "CASS",
+   "name": "Cahaya Aero Services",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Utama",
+   "listingDate": "2011-12-05"
+  },
+  {
+   "ticker": "CBDK",
+   "name": "Bangun Kosambi Sukses",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2025-01-13"
+  },
+  {
+   "ticker": "CBMF",
+   "name": "Cahaya Bintang Medan",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "2020-04-09"
+  },
+  {
+   "ticker": "CBPE",
+   "name": "Citra Buana Prasida",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-06"
+  },
+  {
+   "ticker": "CBRE",
+   "name": "Cakra Buana Resources Energi T",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-09"
+  },
+  {
+   "ticker": "CBUT",
+   "name": "Citra Borneo Utama",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2022-11-08"
+  },
+  {
+   "ticker": "CCSI",
+   "name": "Communication Cable Systems In",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2019-06-18"
+  },
+  {
+   "ticker": "CDIA",
+   "name": "Chandra Daya Investasi",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-09"
+  },
+  {
+   "ticker": "CEKA",
+   "name": "Wilmar Cahaya Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1996-07-09"
+  },
+  {
+   "ticker": "CENT",
+   "name": "Centratama Telekomunikasi Indo",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2001-11-01"
+  },
+  {
+   "ticker": "CFIN",
+   "name": "Clipan Finance Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Utama",
+   "listingDate": "1990-08-27"
+  },
+  {
+   "ticker": "CGAS",
+   "name": "Citra Nusantara Gemilang",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-08"
+  },
+  {
+   "ticker": "CHEK",
+   "name": "Diastika Biotekindo",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-10"
+  },
+  {
+   "ticker": "CHEM",
+   "name": "Chemstar Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2026-05-12"
+  },
+  {
+   "ticker": "CHIP",
+   "name": "Pelita Teknologi Global",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Akselerasi",
+   "listingDate": "2023-02-08"
+  },
+  {
+   "ticker": "CINT",
+   "name": "Chitose Internasional",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "2014-06-27"
+  },
+  {
+   "ticker": "CITA",
+   "name": "Cita Mineral Investindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2002-03-20"
+  },
+  {
+   "ticker": "CITY",
+   "name": "Natura City Developments",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2018-09-28"
+  },
+  {
+   "ticker": "CLAY",
+   "name": "Citra Putra Realty",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2019-01-18"
+  },
+  {
+   "ticker": "CLEO",
+   "name": "Sariguna Primatirta",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2017-05-05"
+  },
+  {
+   "ticker": "CLPI",
+   "name": "Colorpak Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2001-11-30"
+  },
+  {
+   "ticker": "CMNP",
+   "name": "Citra Marga Nusaphala Persada",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Utama",
+   "listingDate": "1995-01-10"
+  },
+  {
+   "ticker": "CMNT",
+   "name": "Cemindo Gemilang",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-08"
+  },
+  {
+   "ticker": "CMPP",
+   "name": "AirAsia Indonesia",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "1994-12-08"
+  },
+  {
+   "ticker": "CMRY",
+   "name": "Cisarua Mountain Dairy",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2021-12-06"
+  },
+  {
+   "ticker": "CNKO",
+   "name": "Exploitasi Energi Indonesia Tb",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2001-11-20"
+  },
+  {
+   "ticker": "CNMA",
+   "name": "Nusantara Sejahtera Raya",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Utama",
+   "listingDate": "2023-08-02"
+  },
+  {
+   "ticker": "COAL",
+   "name": "Black Diamond Resources",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2022-09-07"
+  },
+  {
+   "ticker": "COCO",
+   "name": "Wahana Interfood Nusantara",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2019-03-20"
+  },
+  {
+   "ticker": "COIN",
+   "name": "Indokripto Koin Semesta",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-09"
+  },
+  {
+   "ticker": "CPIN",
+   "name": "Charoen Pokphand Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1991-03-18"
+  },
+  {
+   "ticker": "CPRI",
+   "name": "Capri Nusa Satu Properti",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-04-11"
+  },
+  {
+   "ticker": "CPRO",
+   "name": "Central Proteina Prima",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2006-11-28"
+  },
+  {
+   "ticker": "CRAB",
+   "name": "Toba Surimi Industries",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-10"
+  },
+  {
+   "ticker": "CRSN",
+   "name": "Carsurin",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2023-07-10"
+  },
+  {
+   "ticker": "CSAP",
+   "name": "Catur Sentosa Adiprana",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2007-12-12"
+  },
+  {
+   "ticker": "CSIS",
+   "name": "Cahayasakti Investindo Sukses",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2017-05-10"
+  },
+  {
+   "ticker": "CSMI",
+   "name": "Cipta Selera Murni",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2020-04-09"
+  },
+  {
+   "ticker": "CSRA",
+   "name": "Cisadane Sawit Raya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2020-01-09"
+  },
+  {
+   "ticker": "CTBN",
+   "name": "Citra Tubindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1989-11-28"
+  },
+  {
+   "ticker": "CTRA",
+   "name": "Ciputra Development",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1994-03-28"
+  },
+  {
+   "ticker": "CTTH",
+   "name": "Citatah",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1996-07-03"
+  },
+  {
+   "ticker": "CUAN",
+   "name": "Petrindo Jaya Kreasi",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2023-03-08"
+  },
+  {
+   "ticker": "CYBR",
+   "name": "ITSEC Asia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-08"
+  },
+  {
+   "ticker": "DAAZ",
+   "name": "Daaz Bara Lestari",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2024-11-11"
+  },
+  {
+   "ticker": "DADA",
+   "name": "Diamond Citra Propertindo",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-02-14"
+  },
+  {
+   "ticker": "DART",
+   "name": "Duta Anggada Realty",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-08"
+  },
+  {
+   "ticker": "DATA",
+   "name": "Remala Abadi",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2024-05-07"
+  },
+  {
+   "ticker": "DAYA",
+   "name": "Duta Intidaya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "2016-06-28"
+  },
+  {
+   "ticker": "DCII",
+   "name": "DCI Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2021-01-06"
+  },
+  {
+   "ticker": "DEAL",
+   "name": "Dewata Freightinternational Tb",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2018-11-11"
+  },
+  {
+   "ticker": "DEFI",
+   "name": "Danasupra Erapacific",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-06"
+  },
+  {
+   "ticker": "DEPO",
+   "name": "Caturkarda Depo Bangunan",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2021-11-25"
+  },
+  {
+   "ticker": "DEWA",
+   "name": "Darma Henwa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2007-09-26"
+  },
+  {
+   "ticker": "DEWI",
+   "name": "Dewi Shri Farmindo",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2022-07-18"
+  },
+  {
+   "ticker": "DFAM",
+   "name": "Dafam Property Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2018-04-27"
+  },
+  {
+   "ticker": "DGIK",
+   "name": "Nusa Konstruksi Enjiniring",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2007-12-19"
+  },
+  {
+   "ticker": "DGNS",
+   "name": "Diagnos Laboratorium Utama",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2021-01-15"
+  },
+  {
+   "ticker": "DGWG",
+   "name": "Delta Giri Wacana",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2025-01-13"
+  },
+  {
+   "ticker": "DIGI",
+   "name": "Arkadia Digital Media",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2018-09-18"
+  },
+  {
+   "ticker": "DILD",
+   "name": "Intiland Development",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1991-09-04"
+  },
+  {
+   "ticker": "DIVA",
+   "name": "Distribusi Voucher Nusantara T",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2018-11-27"
+  },
+  {
+   "ticker": "DKFT",
+   "name": "Central Omega Resources",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1997-11-21"
+  },
+  {
+   "ticker": "DKHH",
+   "name": "Cipta Sarana Medika",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2025-05-08"
+  },
+  {
+   "ticker": "DLTA",
+   "name": "Delta Djakarta",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1984-02-27"
+  },
+  {
+   "ticker": "DMAS",
+   "name": "Puradelta Lestari",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2015-05-29"
+  },
+  {
+   "ticker": "DMMX",
+   "name": "Digital Mediatama Maxima",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2019-10-21"
+  },
+  {
+   "ticker": "DMND",
+   "name": "Diamond Food Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Utama",
+   "listingDate": "2020-01-22"
+  },
+  {
+   "ticker": "DNAR",
+   "name": "Bank Oke Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2014-07-11"
+  },
+  {
+   "ticker": "DNET",
+   "name": "Indoritel Makmur Internasional",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2000-12-11"
+  },
+  {
+   "ticker": "DOID",
+   "name": "BUMA Internasional Grup",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2001-06-15"
+  },
+  {
+   "ticker": "DOOH",
+   "name": "Nexora Energy Infrastructure T",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2023-05-08"
+  },
+  {
+   "ticker": "DOSS",
+   "name": "Global Sukses Digital",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rekreasi",
+   "board": "Pengembangan",
+   "listingDate": "2024-08-07"
+  },
+  {
+   "ticker": "DPNS",
+   "name": "Duta Pertiwi Nusantara",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-08"
+  },
+  {
+   "ticker": "DPUM",
+   "name": "Dua Putra Utama Makmur",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2015-12-08"
+  },
+  {
+   "ticker": "DRMA",
+   "name": "Dharma Polimetal",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Utama",
+   "listingDate": "2021-12-20"
+  },
+  {
+   "ticker": "DSFI",
+   "name": "Dharma Samudera Fishing Indust",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2000-03-24"
+  },
+  {
+   "ticker": "DSNG",
+   "name": "Dharma Satya Nusantara",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2013-06-14"
+  },
+  {
+   "ticker": "DSSA",
+   "name": "Dian Swastatika Sentosa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2009-12-10"
+  },
+  {
+   "ticker": "DUTI",
+   "name": "Duta Pertiwi",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1994-11-02"
+  },
+  {
+   "ticker": "DVLA",
+   "name": "Darya-Varia Laboratoria",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "1994-11-11"
+  },
+  {
+   "ticker": "DWGL",
+   "name": "Dwi Guna Laksana",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2017-12-13"
+  },
+  {
+   "ticker": "DYAN",
+   "name": "Dyandra Media International Tb",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2013-03-25"
+  },
+  {
+   "ticker": "EAST",
+   "name": "Eastparc Hotel",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-09"
+  },
+  {
+   "ticker": "ECII",
+   "name": "Electronic City Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2013-07-03"
+  },
+  {
+   "ticker": "EKAD",
+   "name": "Ekadharma International",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-14"
+  },
+  {
+   "ticker": "ELIT",
+   "name": "Data Sinergitama Jaya",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-06"
+  },
+  {
+   "ticker": "ELPI",
+   "name": "Pelayaran Nasional Ekalya Purn",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Utama",
+   "listingDate": "2022-08-08"
+  },
+  {
+   "ticker": "ELSA",
+   "name": "Elnusa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2008-02-06"
+  },
+  {
+   "ticker": "ELTY",
+   "name": "Bakrieland Development",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1995-10-30"
+  },
+  {
+   "ticker": "EMAS",
+   "name": "Merdeka Gold Resources",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2025-09-23"
+  },
+  {
+   "ticker": "EMDE",
+   "name": "Megapolitan Developments",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2011-01-12"
+  },
+  {
+   "ticker": "EMMI",
+   "name": "Esa Medika Mandiri",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2026-07-08"
+  },
+  {
+   "ticker": "EMTK",
+   "name": "Elang Mahkota Teknologi",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Utama",
+   "listingDate": "2010-01-12"
+  },
+  {
+   "ticker": "ENAK",
+   "name": "Champ Resto Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2022-02-08"
+  },
+  {
+   "ticker": "ENRG",
+   "name": "Energi Mega Persada",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2004-06-07"
+  },
+  {
+   "ticker": "ENZO",
+   "name": "Morenzo Abadi Perkasa",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-14"
+  },
+  {
+   "ticker": "EPAC",
+   "name": "Megalestari Epack Sentosaraya",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2020-07-01"
+  },
+  {
+   "ticker": "EPMT",
+   "name": "Enseval Putera Megatrading",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Utama",
+   "listingDate": "1994-08-01"
+  },
+  {
+   "ticker": "ERAA",
+   "name": "Erajaya Swasembada",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2011-12-14"
+  },
+  {
+   "ticker": "ERAL",
+   "name": "Sinar Eka Selaras",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2023-08-08"
+  },
+  {
+   "ticker": "ERTX",
+   "name": "Eratex Djaja",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-21"
+  },
+  {
+   "ticker": "ESIP",
+   "name": "Sinergi Inti Plastindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2019-11-14"
+  },
+  {
+   "ticker": "ESSA",
+   "name": "ESSA Industries Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2012-02-01"
+  },
+  {
+   "ticker": "ESTA",
+   "name": "Esta Multi Usaha",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2020-03-09"
+  },
+  {
+   "ticker": "ESTI",
+   "name": "Ever Shine Tex",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1992-10-13"
+  },
+  {
+   "ticker": "ETWA",
+   "name": "Eterindo Wahanatama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1997-05-16"
+  },
+  {
+   "ticker": "EURO",
+   "name": "Estee Gold Feet",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Akselerasi",
+   "listingDate": "2022-08-08"
+  },
+  {
+   "ticker": "EXCL",
+   "name": "XLSMART Telecom Sejahtera",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2005-09-29"
+  },
+  {
+   "ticker": "FAPA",
+   "name": "FAP Agri",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-01-04"
+  },
+  {
+   "ticker": "FAST",
+   "name": "Fast Food Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1993-05-11"
+  },
+  {
+   "ticker": "FASW",
+   "name": "Fajar Surya Wisesa",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1994-12-19"
+  },
+  {
+   "ticker": "FILM",
+   "name": "MD Entertainment",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2018-08-07"
+  },
+  {
+   "ticker": "FIMP",
+   "name": "Fimperkasa Utama",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Akselerasi",
+   "listingDate": "2021-04-09"
+  },
+  {
+   "ticker": "FIRE",
+   "name": "Alfa Energi Investama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2017-06-09"
+  },
+  {
+   "ticker": "FISH",
+   "name": "FKS Multi Agro",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2002-01-18"
+  },
+  {
+   "ticker": "FITT",
+   "name": "Fortune Resources Investment T",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2019-06-11"
+  },
+  {
+   "ticker": "FLMC",
+   "name": "Falmaco Nonwoven Industri",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Akselerasi",
+   "listingDate": "2021-07-08"
+  },
+  {
+   "ticker": "FMII",
+   "name": "Fortune Mate Indonesia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2000-06-30"
+  },
+  {
+   "ticker": "FOLK",
+   "name": "Multi Garam Utama",
+   "sector": "Perindustrian",
+   "subSector": "Perusahaan Holding Multi Sektor",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-07"
+  },
+  {
+   "ticker": "FOOD",
+   "name": "Sentra Food Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2019-01-08"
+  },
+  {
+   "ticker": "FORE",
+   "name": "Fore Kopi Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2025-04-14"
+  },
+  {
+   "ticker": "FORU",
+   "name": "Fortune Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2002-01-17"
+  },
+  {
+   "ticker": "FPNI",
+   "name": "Lotte Chemical Titan",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2002-03-21"
+  },
+  {
+   "ticker": "FUJI",
+   "name": "Fuji Finance Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-09"
+  },
+  {
+   "ticker": "FUTR",
+   "name": "Futura Energi Global",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2023-02-27"
+  },
+  {
+   "ticker": "FWCT",
+   "name": "Wijaya Cahaya Timber",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2023-02-01"
+  },
+  {
+   "ticker": "GAMA",
+   "name": "Aksara Global Development",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2012-07-11"
+  },
+  {
+   "ticker": "GDST",
+   "name": "Gunawan Dianjaya Steel",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2009-12-23"
+  },
+  {
+   "ticker": "GDYR",
+   "name": "Goodyear Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "1980-12-22"
+  },
+  {
+   "ticker": "GEMA",
+   "name": "Gema Grahasarana",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "2002-08-12"
+  },
+  {
+   "ticker": "GEMS",
+   "name": "Golden Energy Mines",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2011-11-17"
+  },
+  {
+   "ticker": "GGRM",
+   "name": "Gudang Garam",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Rokok",
+   "board": "Utama",
+   "listingDate": "1990-08-27"
+  },
+  {
+   "ticker": "GGRP",
+   "name": "Gunung Raja Paksi",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2019-09-19"
+  },
+  {
+   "ticker": "GHON",
+   "name": "Gihon Telekomunikasi Indonesia",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2018-04-09"
+  },
+  {
+   "ticker": "GIAA",
+   "name": "Garuda Indonesia",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2011-02-11"
+  },
+  {
+   "ticker": "GJTL",
+   "name": "Gajah Tunggal",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Utama",
+   "listingDate": "1990-05-08"
+  },
+  {
+   "ticker": "GLOB",
+   "name": "Globe Kita Terang",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2012-07-10"
+  },
+  {
+   "ticker": "GLVA",
+   "name": "Galva Technologies",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pengembangan",
+   "listingDate": "2019-12-23"
+  },
+  {
+   "ticker": "GMFI",
+   "name": "Garuda Maintenance Facility Ae",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2017-10-10"
+  },
+  {
+   "ticker": "GMTD",
+   "name": "Gowa Makassar Tourism Developm",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2000-12-11"
+  },
+  {
+   "ticker": "GOLD",
+   "name": "Visi Telekomunikasi Infrastruk",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2010-07-07"
+  },
+  {
+   "ticker": "GOLF",
+   "name": "Intra Golflink Resorts",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Utama",
+   "listingDate": "2024-07-08"
+  },
+  {
+   "ticker": "GOOD",
+   "name": "Garudafood Putra Putri Jaya Tb",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2018-10-10"
+  },
+  {
+   "ticker": "GOTO",
+   "name": "GoTo Gojek Tokopedia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2022-04-11"
+  },
+  {
+   "ticker": "GPRA",
+   "name": "Perdana Gapuraprima",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2007-10-10"
+  },
+  {
+   "ticker": "GPSO",
+   "name": "Geoprima Solusi",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-06"
+  },
+  {
+   "ticker": "GRIA",
+   "name": "Ingria Pratama Capitalindo",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-08"
+  },
+  {
+   "ticker": "GRPH",
+   "name": "Griptha Putra Persada",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-17"
+  },
+  {
+   "ticker": "GRPM",
+   "name": "Graha Prima Mentari",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Akselerasi",
+   "listingDate": "2023-07-10"
+  },
+  {
+   "ticker": "GSMF",
+   "name": "Equity Development Investment",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "1989-10-23"
+  },
+  {
+   "ticker": "GTBO",
+   "name": "Garda Tujuh Buana",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2009-07-09"
+  },
+  {
+   "ticker": "GTRA",
+   "name": "Grahaprima Suksesmandiri",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2023-03-30"
+  },
+  {
+   "ticker": "GTSI",
+   "name": "GTS Internasional",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-08"
+  },
+  {
+   "ticker": "GULA",
+   "name": "Aman Agrindo",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-03"
+  },
+  {
+   "ticker": "GUNA",
+   "name": "Gunanusa Eramandiri",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2024-07-09"
+  },
+  {
+   "ticker": "GWSA",
+   "name": "Greenwood Sejahtera",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2011-12-23"
+  },
+  {
+   "ticker": "GZCO",
+   "name": "Gozco Plantations",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2008-05-15"
+  },
+  {
+   "ticker": "HADE",
+   "name": "Himalaya Energi Perkasa",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Pengembangan",
+   "listingDate": "2004-04-12"
+  },
+  {
+   "ticker": "HAIS",
+   "name": "Hasnur Internasional Shipping",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-01"
+  },
+  {
+   "ticker": "HAJJ",
+   "name": "Arsy Buana Travelindo",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Akselerasi",
+   "listingDate": "2023-04-05"
+  },
+  {
+   "ticker": "HALO",
+   "name": "Haloni Jane",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2023-02-08"
+  },
+  {
+   "ticker": "HATM",
+   "name": "Habco Trans Maritima",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Utama",
+   "listingDate": "2022-07-26"
+  },
+  {
+   "ticker": "HBAT",
+   "name": "Minahasa Membangun Hebat",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Akselerasi",
+   "listingDate": "2023-08-07"
+  },
+  {
+   "ticker": "HDFA",
+   "name": "Radana Bhaskara Finance",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2011-05-10"
+  },
+  {
+   "ticker": "HDIT",
+   "name": "Hensel Davest Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-12"
+  },
+  {
+   "ticker": "HEAL",
+   "name": "Medikaloka Hermina",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2018-05-16"
+  },
+  {
+   "ticker": "HELI",
+   "name": "Jaya Trishindo",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2018-03-27"
+  },
+  {
+   "ticker": "HERO",
+   "name": "DFI Retail Nusantara",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "1989-08-21"
+  },
+  {
+   "ticker": "HEXA",
+   "name": "Hexindo Adiperkasa",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "1995-02-13"
+  },
+  {
+   "ticker": "HGII",
+   "name": "Hero Global Investment",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Pengembangan",
+   "listingDate": "2025-01-09"
+  },
+  {
+   "ticker": "HILL",
+   "name": "Hillcon",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2023-03-01"
+  },
+  {
+   "ticker": "HITS",
+   "name": "Humpuss Intermoda Transportasi",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "1997-12-15"
+  },
+  {
+   "ticker": "HKMU",
+   "name": "HK Metals Utama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2018-10-09"
+  },
+  {
+   "ticker": "HMSP",
+   "name": "H.M. Sampoerna",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Rokok",
+   "board": "Utama",
+   "listingDate": "1990-08-15"
+  },
+  {
+   "ticker": "HOKI",
+   "name": "Buyung Poetra Sembada",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2017-06-22"
+  },
+  {
+   "ticker": "HOME",
+   "name": "Hotel Mandarine Regency",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2008-07-17"
+  },
+  {
+   "ticker": "HOMI",
+   "name": "Grand House Mulia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-10"
+  },
+  {
+   "ticker": "HOPE",
+   "name": "Harapan Duta Pertiwi",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2021-05-24"
+  },
+  {
+   "ticker": "HOTL",
+   "name": "Saraswati Griya Lestari",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2013-01-10"
+  },
+  {
+   "ticker": "HRME",
+   "name": "Menteng Heritage Realty",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2019-04-12"
+  },
+  {
+   "ticker": "HRTA",
+   "name": "Hartadinata Abadi",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Utama",
+   "listingDate": "2017-06-21"
+  },
+  {
+   "ticker": "HRUM",
+   "name": "Harum Energy",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2010-10-06"
+  },
+  {
+   "ticker": "HUMI",
+   "name": "Humpuss Maritim Internasional",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-09"
+  },
+  {
+   "ticker": "HYGN",
+   "name": "Ecocare Indo Pasifik",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-13"
+  },
+  {
+   "ticker": "IATA",
+   "name": "Karya Pacific Energy",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2006-09-13"
+  },
+  {
+   "ticker": "IBFN",
+   "name": "Intan Baru Prana",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2014-12-22"
+  },
+  {
+   "ticker": "IBOS",
+   "name": "Indo Boga Sukses",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Akselerasi",
+   "listingDate": "2022-04-25"
+  },
+  {
+   "ticker": "IBST",
+   "name": "Inti Bangun Sejahtera",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2012-08-31"
+  },
+  {
+   "ticker": "ICBP",
+   "name": "Indofood CBP Sukses Makmur",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2010-10-07"
+  },
+  {
+   "ticker": "ICON",
+   "name": "Island Concepts Indonesia",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2005-07-08"
+  },
+  {
+   "ticker": "IDEA",
+   "name": "Idea Indonesia Akademi",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Akselerasi",
+   "listingDate": "2021-09-09"
+  },
+  {
+   "ticker": "IDPR",
+   "name": "Indonesia Pondasi Raya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2015-12-10"
+  },
+  {
+   "ticker": "IFII",
+   "name": "Indonesia Fibreboard Industry",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2019-12-10"
+  },
+  {
+   "ticker": "IFSH",
+   "name": "Ifishdeco",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2019-12-05"
+  },
+  {
+   "ticker": "IGAR",
+   "name": "Champion Pacific Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-11-05"
+  },
+  {
+   "ticker": "IIKP",
+   "name": "Inti Agri Resources",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rekreasi",
+   "board": "Pengembangan",
+   "listingDate": "2002-10-14"
+  },
+  {
+   "ticker": "IKAI",
+   "name": "Intikeramik Alamasri Industri",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1997-06-04"
+  },
+  {
+   "ticker": "IKAN",
+   "name": "Era Mandiri Cemerlang",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2020-02-12"
+  },
+  {
+   "ticker": "IKBI",
+   "name": "Sumi Indo Kabel",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1991-01-21"
+  },
+  {
+   "ticker": "IKPM",
+   "name": "Ikapharmindo Putramas",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2023-11-08"
+  },
+  {
+   "ticker": "IMAS",
+   "name": "Indomobil Sukses Internasional",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "1993-11-15"
+  },
+  {
+   "ticker": "IMJS",
+   "name": "Indomobil Multi Jasa",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2013-12-10"
+  },
+  {
+   "ticker": "IMPC",
+   "name": "Impack Pratama Industri",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "2014-12-17"
+  },
+  {
+   "ticker": "INAF",
+   "name": "Indofarma",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2001-04-17"
+  },
+  {
+   "ticker": "INAI",
+   "name": "Indal Aluminium Industry",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1994-12-05"
+  },
+  {
+   "ticker": "INCF",
+   "name": "Indo Komoditi Korpora",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2016-09-06"
+  },
+  {
+   "ticker": "INCI",
+   "name": "Intanwijaya Internasional",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-07-24"
+  },
+  {
+   "ticker": "INCO",
+   "name": "Vale Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1990-05-16"
+  },
+  {
+   "ticker": "INDF",
+   "name": "Indofood Sukses Makmur",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1994-07-14"
+  },
+  {
+   "ticker": "INDO",
+   "name": "Royalindo Investa Wijaya",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-01-13"
+  },
+  {
+   "ticker": "INDR",
+   "name": "Indo-Rama Synthetics",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-03"
+  },
+  {
+   "ticker": "INDS",
+   "name": "Indospring",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-10"
+  },
+  {
+   "ticker": "INDX",
+   "name": "Tanah Laut",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2001-05-17"
+  },
+  {
+   "ticker": "INDY",
+   "name": "Indika Energy",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2008-06-11"
+  },
+  {
+   "ticker": "INET",
+   "name": "Sinergi Inti Andalan Prima",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2023-07-24"
+  },
+  {
+   "ticker": "INKP",
+   "name": "Indah Kiat Pulp & Paper",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1970-01-01"
+  },
+  {
+   "ticker": "INOV",
+   "name": "Inocycle Technology Group",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-10"
+  },
+  {
+   "ticker": "INPC",
+   "name": "Bank Artha Graha Internasional",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-23"
+  },
+  {
+   "ticker": "INPP",
+   "name": "Indonesian Paradise Property T",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2004-01-12"
+  },
+  {
+   "ticker": "INPS",
+   "name": "Indah Prakasa Sentosa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2018-04-06"
+  },
+  {
+   "ticker": "INRU",
+   "name": "Toba Pulp Lestari",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1990-06-18"
+  },
+  {
+   "ticker": "INTA",
+   "name": "Intraco Penta",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1993-08-23"
+  },
+  {
+   "ticker": "INTD",
+   "name": "Inter Delta",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1989-12-18"
+  },
+  {
+   "ticker": "INTP",
+   "name": "Indocement Tunggal Prakarsa Tb",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1989-12-05"
+  },
+  {
+   "ticker": "IOTF",
+   "name": "Sumber Sinergi Makmur",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pengembangan",
+   "listingDate": "2023-10-06"
+  },
+  {
+   "ticker": "IPAC",
+   "name": "Era Graharealty",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Akselerasi",
+   "listingDate": "2021-06-30"
+  },
+  {
+   "ticker": "IPCC",
+   "name": "Indonesia Kendaraan Terminal T",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Utama",
+   "listingDate": "2018-07-09"
+  },
+  {
+   "ticker": "IPCM",
+   "name": "Jasa Armada Indonesia",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2017-12-22"
+  },
+  {
+   "ticker": "IPOL",
+   "name": "Indopoly Swakarsa Industry",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2010-07-09"
+  },
+  {
+   "ticker": "IPPE",
+   "name": "Indo Pureco Pratama",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-12-09"
+  },
+  {
+   "ticker": "IPTV",
+   "name": "MNC Vision Networks",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-08"
+  },
+  {
+   "ticker": "IRRA",
+   "name": "Itama Ranoraya",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2019-10-15"
+  },
+  {
+   "ticker": "IRSX",
+   "name": "Folago Global Nusantara",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2023-02-07"
+  },
+  {
+   "ticker": "ISAP",
+   "name": "Isra Presisi Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Akselerasi",
+   "listingDate": "2022-12-09"
+  },
+  {
+   "ticker": "ISAT",
+   "name": "Indosat",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "1994-10-19"
+  },
+  {
+   "ticker": "ISEA",
+   "name": "Indo American Seafoods",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2024-07-08"
+  },
+  {
+   "ticker": "ISSP",
+   "name": "Steel Pipe Industry of Indones",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2013-02-22"
+  },
+  {
+   "ticker": "ITIC",
+   "name": "Indonesian Tobacco",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Rokok",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-04"
+  },
+  {
+   "ticker": "ITMA",
+   "name": "Sumber Energi Andalan",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "1990-12-10"
+  },
+  {
+   "ticker": "ITMG",
+   "name": "Indo Tambangraya Megah",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2007-12-18"
+  },
+  {
+   "ticker": "JARR",
+   "name": "Jhonlin Agro Raya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2022-08-04"
+  },
+  {
+   "ticker": "JAST",
+   "name": "Jasnita Telekomindo",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2019-05-16"
+  },
+  {
+   "ticker": "JATI",
+   "name": "Informasi Teknologi Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2023-05-08"
+  },
+  {
+   "ticker": "JAWA",
+   "name": "Jaya Agra Wattie",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2011-05-30"
+  },
+  {
+   "ticker": "JAYA",
+   "name": "Armada Berjaya Trans",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2019-02-21"
+  },
+  {
+   "ticker": "JECC",
+   "name": "Jembo Cable Company",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1992-11-18"
+  },
+  {
+   "ticker": "JECX",
+   "name": "Nitrasanata Dharma",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2026-07-07"
+  },
+  {
+   "ticker": "JELI",
+   "name": "Niramas Utama",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2026-07-07"
+  },
+  {
+   "ticker": "JGLE",
+   "name": "Graha Andrasentra Propertindo",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2016-06-29"
+  },
+  {
+   "ticker": "JIHD",
+   "name": "Jakarta International Hotels &",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1984-02-29"
+  },
+  {
+   "ticker": "JKON",
+   "name": "Jaya Konstruksi Manggala Prata",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Utama",
+   "listingDate": "2007-12-04"
+  },
+  {
+   "ticker": "JMAS",
+   "name": "Asuransi Jiwa Syariah Jasa Mit",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2017-12-18"
+  },
+  {
+   "ticker": "JPFA",
+   "name": "Japfa Comfeed Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1989-10-23"
+  },
+  {
+   "ticker": "JRPT",
+   "name": "Jaya Real Property",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1994-06-29"
+  },
+  {
+   "ticker": "JSKY",
+   "name": "Sky Energy Indonesia",
+   "sector": "Energi",
+   "subSector": "Energi Alternatif",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2018-03-28"
+  },
+  {
+   "ticker": "JSMR",
+   "name": "Jasa Marga",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Utama",
+   "listingDate": "2013-09-30"
+  },
+  {
+   "ticker": "JSPT",
+   "name": "Jakarta Setiabudi Internasiona",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Utama",
+   "listingDate": "1998-01-12"
+  },
+  {
+   "ticker": "JTPE",
+   "name": "Jasuindo Tiga Perkasa",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Utama",
+   "listingDate": "2002-04-16"
+  },
+  {
+   "ticker": "KAEF",
+   "name": "Kimia Farma",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-04"
+  },
+  {
+   "ticker": "KAQI",
+   "name": "Jantra Grupo Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "2025-03-10"
+  },
+  {
+   "ticker": "KARW",
+   "name": "Meratus Jasa Prima",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "1994-12-20"
+  },
+  {
+   "ticker": "KAYU",
+   "name": "Darmi Bersaudara",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2019-07-04"
+  },
+  {
+   "ticker": "KBAG",
+   "name": "Karya Bersama Anugerah",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-04-08"
+  },
+  {
+   "ticker": "KBLI",
+   "name": "KMI Wire & Cable",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "1992-07-06"
+  },
+  {
+   "ticker": "KBLM",
+   "name": "Kabelindo Murni",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1992-06-01"
+  },
+  {
+   "ticker": "KBLV",
+   "name": "First Media",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2000-02-25"
+  },
+  {
+   "ticker": "KBRI",
+   "name": "Kertas Basuki Rachmat Indonesi",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2008-07-11"
+  },
+  {
+   "ticker": "KDSI",
+   "name": "Kedawung Setia Industrial",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1996-07-29"
+  },
+  {
+   "ticker": "KDTN",
+   "name": "Puri Sentul Permai",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2022-11-09"
+  },
+  {
+   "ticker": "KEEN",
+   "name": "Kencana Energi Lestari",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Utama",
+   "listingDate": "2019-09-02"
+  },
+  {
+   "ticker": "KEJU",
+   "name": "Mulia Boga Raya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2019-11-25"
+  },
+  {
+   "ticker": "KETR",
+   "name": "Ketrosden Triasmitra",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2021-01-11"
+  },
+  {
+   "ticker": "KIAS",
+   "name": "Keramika Indonesia Assosiasi T",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1994-12-08"
+  },
+  {
+   "ticker": "KICI",
+   "name": "Kedaung Indah Can",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "1993-10-28"
+  },
+  {
+   "ticker": "KIJA",
+   "name": "Kawasan Industri Jababeka",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1995-01-10"
+  },
+  {
+   "ticker": "KING",
+   "name": "Hoffmen Cleanindo",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Akselerasi",
+   "listingDate": "2023-02-16"
+  },
+  {
+   "ticker": "KINO",
+   "name": "Kino Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "2015-12-11"
+  },
+  {
+   "ticker": "KIOS",
+   "name": "Kioson Komersial Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2017-10-05"
+  },
+  {
+   "ticker": "KJEN",
+   "name": "Krida Jaringan Nusantara",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-01"
+  },
+  {
+   "ticker": "KKES",
+   "name": "Kusuma Kemindo Sentosa",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-08"
+  },
+  {
+   "ticker": "KKGI",
+   "name": "Resource Alam Indonesia",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "1991-07-01"
+  },
+  {
+   "ticker": "KLAS",
+   "name": "Pelayaran Kurnia Lautan Semest",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2023-06-12"
+  },
+  {
+   "ticker": "KLBF",
+   "name": "Kalbe Farma",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Utama",
+   "listingDate": "1991-07-30"
+  },
+  {
+   "ticker": "KLIN",
+   "name": "Klinko Karya Imaji",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Akselerasi",
+   "listingDate": "2022-08-09"
+  },
+  {
+   "ticker": "KMDS",
+   "name": "Kurniamitra Duta Sentosa",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-07"
+  },
+  {
+   "ticker": "KMTR",
+   "name": "Kirana Megatara",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2017-06-19"
+  },
+  {
+   "ticker": "KOBX",
+   "name": "Kobexindo Tractors",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2012-07-05"
+  },
+  {
+   "ticker": "KOCI",
+   "name": "Kokoh Exa Nusantara",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2023-10-07"
+  },
+  {
+   "ticker": "KOIN",
+   "name": "Kokoh Inti Arebama",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2008-04-09"
+  },
+  {
+   "ticker": "KOKA",
+   "name": "Koka Indonesia",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2023-10-11"
+  },
+  {
+   "ticker": "KONI",
+   "name": "Perdana Bangun Pusaka",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1995-08-22"
+  },
+  {
+   "ticker": "KOPI",
+   "name": "Mitra Energi Persada",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2015-05-04"
+  },
+  {
+   "ticker": "KOTA",
+   "name": "DMS Propertindo",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Utama",
+   "listingDate": "2019-07-09"
+  },
+  {
+   "ticker": "KPIG",
+   "name": "MNC Tourism Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Utama",
+   "listingDate": "2000-03-30"
+  },
+  {
+   "ticker": "KRAS",
+   "name": "Krakatau Steel",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2010-11-10"
+  },
+  {
+   "ticker": "KREN",
+   "name": "Quantum Clovera Investama",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2002-06-28"
+  },
+  {
+   "ticker": "KRYA",
+   "name": "Bangun Karya Perkasa Jaya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2022-07-25"
+  },
+  {
+   "ticker": "KSIX",
+   "name": "Kentanix Supra International T",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2025-01-08"
+  },
+  {
+   "ticker": "KUAS",
+   "name": "Ace Oldfields",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2021-10-25"
+  },
+  {
+   "ticker": "LABA",
+   "name": "Green Power Group",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2021-06-10"
+  },
+  {
+   "ticker": "LABS",
+   "name": "UBC Medical Indonesia",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2024-07-10"
+  },
+  {
+   "ticker": "LAJU",
+   "name": "Jasa Berdikari Logistics",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-27"
+  },
+  {
+   "ticker": "LAND",
+   "name": "Trimitra Propertindo",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2018-08-23"
+  },
+  {
+   "ticker": "LAPD",
+   "name": "JSI Sinergi Internasional",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2001-07-17"
+  },
+  {
+   "ticker": "LCKM",
+   "name": "LCK Global Kedaton",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2018-01-16"
+  },
+  {
+   "ticker": "LEAD",
+   "name": "Logindo Samudramakmur",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2013-12-11"
+  },
+  {
+   "ticker": "LFLO",
+   "name": "Imago Mulia Persada",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Akselerasi",
+   "listingDate": "2021-04-07"
+  },
+  {
+   "ticker": "LIFE",
+   "name": "MSIG Life Insurance Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-09"
+  },
+  {
+   "ticker": "LINK",
+   "name": "Link Net",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2014-06-02"
+  },
+  {
+   "ticker": "LION",
+   "name": "Lion Metal Works",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1993-08-20"
+  },
+  {
+   "ticker": "LIVE",
+   "name": "Homeco Victoria Makmur",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-12"
+  },
+  {
+   "ticker": "LMAX",
+   "name": "Lupromax Pelumas Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Akselerasi",
+   "listingDate": "2023-08-09"
+  },
+  {
+   "ticker": "LMPI",
+   "name": "Langgeng Makmur Industri",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "1994-10-17"
+  },
+  {
+   "ticker": "LMSH",
+   "name": "Lionmesh Prima",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-06-04"
+  },
+  {
+   "ticker": "LOPI",
+   "name": "Logisticsplus International Tb",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Akselerasi",
+   "listingDate": "2023-10-11"
+  },
+  {
+   "ticker": "LPCK",
+   "name": "Lippo Cikarang",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1997-07-24"
+  },
+  {
+   "ticker": "LPGI",
+   "name": "Lippo General Insurance",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1997-07-22"
+  },
+  {
+   "ticker": "LPIN",
+   "name": "Multi Prima Sejahtera",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "1990-02-05"
+  },
+  {
+   "ticker": "LPKR",
+   "name": "Lippo Karawaci",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1996-06-28"
+  },
+  {
+   "ticker": "LPLI",
+   "name": "Star Pacific",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1989-10-23"
+  },
+  {
+   "ticker": "LPPF",
+   "name": "MDS Retailing",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "1989-10-09"
+  },
+  {
+   "ticker": "LPPS",
+   "name": "Lenox Pasifik Investama",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "1994-03-28"
+  },
+  {
+   "ticker": "LRNA",
+   "name": "Eka Sari Lorena Transport",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2014-04-15"
+  },
+  {
+   "ticker": "LSIP",
+   "name": "PP London Sumatra Indonesia Tb",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1996-07-05"
+  },
+  {
+   "ticker": "LTLS",
+   "name": "Lautan Luas",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2013-06-20"
+  },
+  {
+   "ticker": "LUCK",
+   "name": "Sentral Mitra Informatika",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pengembangan",
+   "listingDate": "2018-11-28"
+  },
+  {
+   "ticker": "LUCY",
+   "name": "Lima Dua Lima Tiga",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Akselerasi",
+   "listingDate": "2021-05-05"
+  },
+  {
+   "ticker": "MAGP",
+   "name": "Multi Agro Gemilang Plantation",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2013-01-16"
+  },
+  {
+   "ticker": "MAHA",
+   "name": "Mandiri Herindo Adiperkasa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2023-07-25"
+  },
+  {
+   "ticker": "MAIN",
+   "name": "Malindo Feedmill",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2006-02-10"
+  },
+  {
+   "ticker": "MANG",
+   "name": "Manggung Polahraya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Akselerasi",
+   "listingDate": "2024-01-11"
+  },
+  {
+   "ticker": "MAPA",
+   "name": "Map Aktif Adiperkasa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2018-07-05"
+  },
+  {
+   "ticker": "MAPB",
+   "name": "MAP Boga Adiperkasa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2017-06-21"
+  },
+  {
+   "ticker": "MAPI",
+   "name": "Mitra Adiperkasa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2004-11-10"
+  },
+  {
+   "ticker": "MARI",
+   "name": "Mahaka Radio Integra",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2016-02-11"
+  },
+  {
+   "ticker": "MARK",
+   "name": "Mark Dynamics Indonesia",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "2017-07-12"
+  },
+  {
+   "ticker": "MASB",
+   "name": "Bank Multiarta Sentosa",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2021-06-30"
+  },
+  {
+   "ticker": "MAXI",
+   "name": "Maxindo Karya Anugerah",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-06-12"
+  },
+  {
+   "ticker": "MAYA",
+   "name": "Bank Mayapada Internasional Tb",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "1997-08-29"
+  },
+  {
+   "ticker": "MBAP",
+   "name": "Mitrabara Adiperdana",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2014-07-10"
+  },
+  {
+   "ticker": "MBMA",
+   "name": "Merdeka Battery Materials",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2023-04-18"
+  },
+  {
+   "ticker": "MBSS",
+   "name": "Mitrabahtera Segara Sejati",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2011-04-06"
+  },
+  {
+   "ticker": "MBTO",
+   "name": "Martina Berto",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "2011-01-13"
+  },
+  {
+   "ticker": "MCAS",
+   "name": "M Cash Integrasi",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2017-11-01"
+  },
+  {
+   "ticker": "MCOL",
+   "name": "Prima Andalan Mandiri",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2021-09-07"
+  },
+  {
+   "ticker": "MCOR",
+   "name": "Bank China Construction Bank I",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2007-07-03"
+  },
+  {
+   "ticker": "MDIA",
+   "name": "Intermedia Capital",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2014-04-11"
+  },
+  {
+   "ticker": "MDIY",
+   "name": "Daya Intiguna Yasa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2024-12-19"
+  },
+  {
+   "ticker": "MDKA",
+   "name": "Merdeka Copper Gold",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2015-06-19"
+  },
+  {
+   "ticker": "MDKI",
+   "name": "Emdeki Utama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2017-09-25"
+  },
+  {
+   "ticker": "MDLA",
+   "name": "Medela Potentia",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Utama",
+   "listingDate": "2025-04-15"
+  },
+  {
+   "ticker": "MDLN",
+   "name": "Modernland Realty",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1993-01-18"
+  },
+  {
+   "ticker": "MDRN",
+   "name": "Modern Internasional",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1991-07-16"
+  },
+  {
+   "ticker": "MEDC",
+   "name": "Medco Energi Internasional",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "1994-10-12"
+  },
+  {
+   "ticker": "MEDS",
+   "name": "Hetzer Medical Indonesia",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-10"
+  },
+  {
+   "ticker": "MEGA",
+   "name": "Bank Mega",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2000-04-17"
+  },
+  {
+   "ticker": "MEJA",
+   "name": "Harta Djaya Karya",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Akselerasi",
+   "listingDate": "2024-02-12"
+  },
+  {
+   "ticker": "MENN",
+   "name": "Menn Teknologi Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2023-04-18"
+  },
+  {
+   "ticker": "MERI",
+   "name": "Merry Riana Edukasi",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-10"
+  },
+  {
+   "ticker": "MERK",
+   "name": "Merck",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Utama",
+   "listingDate": "1981-07-23"
+  },
+  {
+   "ticker": "META",
+   "name": "Nusantara Infrastructure",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2001-07-18"
+  },
+  {
+   "ticker": "MFMI",
+   "name": "Multifiling Mitra Indonesia Tb",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2010-12-29"
+  },
+  {
+   "ticker": "MGLV",
+   "name": "NexAI Digital Infrastruktur Tb",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Akselerasi",
+   "listingDate": "2021-06-08"
+  },
+  {
+   "ticker": "MGNA",
+   "name": "Magna Investama Mandiri",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2014-07-08"
+  },
+  {
+   "ticker": "MGRO",
+   "name": "Mahkota Group",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2018-07-12"
+  },
+  {
+   "ticker": "MHKI",
+   "name": "Multi Hanna Kreasindo",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2024-04-16"
+  },
+  {
+   "ticker": "MICE",
+   "name": "Multi Indocitra",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "2005-12-21"
+  },
+  {
+   "ticker": "MIDI",
+   "name": "Midi Utama Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Utama",
+   "listingDate": "2010-11-30"
+  },
+  {
+   "ticker": "MIKA",
+   "name": "Mitra Keluarga Karyasehat",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2015-03-24"
+  },
+  {
+   "ticker": "MINA",
+   "name": "Sanurhasta Mitra",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2017-04-28"
+  },
+  {
+   "ticker": "MINE",
+   "name": "Sinar Terang Mandiri",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2025-03-10"
+  },
+  {
+   "ticker": "MIRA",
+   "name": "Mitra International Resources",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "1997-01-30"
+  },
+  {
+   "ticker": "MITI",
+   "name": "Mitra Investindo",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "1997-07-16"
+  },
+  {
+   "ticker": "MKAP",
+   "name": "Multikarya Asia Pasifik Raya T",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-12"
+  },
+  {
+   "ticker": "MKNT",
+   "name": "Remitra Global International T",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2015-10-26"
+  },
+  {
+   "ticker": "MKPI",
+   "name": "Metropolitan Kentjana",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2009-07-10"
+  },
+  {
+   "ticker": "MKTR",
+   "name": "Menthobi Karyatama Raya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2022-11-08"
+  },
+  {
+   "ticker": "MLBI",
+   "name": "Multi Bintang Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1981-12-15"
+  },
+  {
+   "ticker": "MLIA",
+   "name": "Mulia Industrindo",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1994-01-17"
+  },
+  {
+   "ticker": "MLPL",
+   "name": "Multipolar",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Utama",
+   "listingDate": "1989-11-06"
+  },
+  {
+   "ticker": "MLPT",
+   "name": "Multipolar Technology",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Utama",
+   "listingDate": "2013-07-08"
+  },
+  {
+   "ticker": "MMIX",
+   "name": "Multi Medika Internasional",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2022-12-06"
+  },
+  {
+   "ticker": "MMLP",
+   "name": "Mega Manunggal Property",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2015-06-12"
+  },
+  {
+   "ticker": "MNCN",
+   "name": "Media Nusantara Citra",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Utama",
+   "listingDate": "2007-06-22"
+  },
+  {
+   "ticker": "MOLI",
+   "name": "Madusari Murni Indah",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2018-08-30"
+  },
+  {
+   "ticker": "MORA",
+   "name": "Ekamas Mora Republik",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2022-08-08"
+  },
+  {
+   "ticker": "MPIX",
+   "name": "Mitra Pedagang Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-07"
+  },
+  {
+   "ticker": "MPMX",
+   "name": "Mitra Pinasthika Mustika",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "2013-05-29"
+  },
+  {
+   "ticker": "MPOW",
+   "name": "Megapower Makmur",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Pengembangan",
+   "listingDate": "2017-07-05"
+  },
+  {
+   "ticker": "MPPA",
+   "name": "Matahari Putra Prima",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "1992-12-21"
+  },
+  {
+   "ticker": "MPRO",
+   "name": "Maha Properti Indonesia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2018-10-09"
+  },
+  {
+   "ticker": "MPXL",
+   "name": "MPX Logistics International Tb",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2023-05-09"
+  },
+  {
+   "ticker": "MRAT",
+   "name": "Mustika Ratu",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "1995-07-27"
+  },
+  {
+   "ticker": "MREI",
+   "name": "Maskapai Reasuransi Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "1989-09-04"
+  },
+  {
+   "ticker": "MSIE",
+   "name": "Multisarana Intan Eduka",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Akselerasi",
+   "listingDate": "2023-08-10"
+  },
+  {
+   "ticker": "MSIN",
+   "name": "MNC Digital Entertainment",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Utama",
+   "listingDate": "2018-06-08"
+  },
+  {
+   "ticker": "MSJA",
+   "name": "Multi Spunindo Jaya",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-10"
+  },
+  {
+   "ticker": "MSKY",
+   "name": "MNC Sky Vision",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2012-07-09"
+  },
+  {
+   "ticker": "MSTI",
+   "name": "Mastersystem Infotama",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Utama",
+   "listingDate": "2023-11-08"
+  },
+  {
+   "ticker": "MTDL",
+   "name": "Metrodata Electronics",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Utama",
+   "listingDate": "1990-04-09"
+  },
+  {
+   "ticker": "MTEL",
+   "name": "Dayamitra Telekomunikasi",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2021-11-22"
+  },
+  {
+   "ticker": "MTFN",
+   "name": "Capitalinc Investment",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "1990-04-16"
+  },
+  {
+   "ticker": "MTLA",
+   "name": "Metropolitan Land",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2011-06-20"
+  },
+  {
+   "ticker": "MTMH",
+   "name": "Murni Sadar",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2022-04-20"
+  },
+  {
+   "ticker": "MTPS",
+   "name": "Meta Epsi",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2019-04-10"
+  },
+  {
+   "ticker": "MTSM",
+   "name": "Metro Realty",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1992-01-08"
+  },
+  {
+   "ticker": "MTWI",
+   "name": "Malacca Trust Wuwungan Insuran",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2017-10-12"
+  },
+  {
+   "ticker": "MUTU",
+   "name": "Mutuagung Lestari",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-09"
+  },
+  {
+   "ticker": "MYOH",
+   "name": "Samindo Resources",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2000-07-27"
+  },
+  {
+   "ticker": "MYOR",
+   "name": "Mayora Indah",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1990-07-04"
+  },
+  {
+   "ticker": "MYTX",
+   "name": "Asia Pacific Investama",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1989-10-10"
+  },
+  {
+   "ticker": "NAIK",
+   "name": "Adiwarna Anugerah Abadi",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2024-11-13"
+  },
+  {
+   "ticker": "NANO",
+   "name": "Nanotech Indonesia Global",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Akselerasi",
+   "listingDate": "2022-03-10"
+  },
+  {
+   "ticker": "NASA",
+   "name": "Andalan Perkasa Abadi",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2017-08-07"
+  },
+  {
+   "ticker": "NASI",
+   "name": "Wahana Inti Makmur",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-12-13"
+  },
+  {
+   "ticker": "NATO",
+   "name": "Olympus Strategic Indonesia Tb",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2019-01-18"
+  },
+  {
+   "ticker": "NAYZ",
+   "name": "Hassana Boga Sejahtera",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Akselerasi",
+   "listingDate": "2023-02-06"
+  },
+  {
+   "ticker": "NCKL",
+   "name": "Trimegah Bangun Persada",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2023-04-12"
+  },
+  {
+   "ticker": "NELY",
+   "name": "Pelayaran Nelly Dwi Putri",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2012-10-11"
+  },
+  {
+   "ticker": "NEST",
+   "name": "Esta Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2024-08-08"
+  },
+  {
+   "ticker": "NETV",
+   "name": "MDTV Media Technologies",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2022-01-26"
+  },
+  {
+   "ticker": "NFCX",
+   "name": "NFC Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2018-07-12"
+  },
+  {
+   "ticker": "NICE",
+   "name": "Adhi Kartiko Pratama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-09"
+  },
+  {
+   "ticker": "NICK",
+   "name": "Charnic Capital",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2018-05-02"
+  },
+  {
+   "ticker": "NICL",
+   "name": "PAM Mineral",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2021-07-09"
+  },
+  {
+   "ticker": "NIKL",
+   "name": "Pelat Timah Nusantara",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2009-12-14"
+  },
+  {
+   "ticker": "NINE",
+   "name": "Techno9 Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Akselerasi",
+   "listingDate": "2022-12-05"
+  },
+  {
+   "ticker": "NIRO",
+   "name": "City Retail Developments",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2012-09-13"
+  },
+  {
+   "ticker": "NISP",
+   "name": "Bank OCBC NISP",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "1994-10-20"
+  },
+  {
+   "ticker": "NOBU",
+   "name": "Bank Nationalnobu",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "2013-05-20"
+  },
+  {
+   "ticker": "NPGF",
+   "name": "Nusa Palapa Gemilang",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2021-04-14"
+  },
+  {
+   "ticker": "NRCA",
+   "name": "Nusa Raya Cipta",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Utama",
+   "listingDate": "2013-06-27"
+  },
+  {
+   "ticker": "NSSS",
+   "name": "Nusantara Sawit Sejahtera",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-03-10"
+  },
+  {
+   "ticker": "NTBK",
+   "name": "Nusatama Berkah",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2022-02-09"
+  },
+  {
+   "ticker": "NUSA",
+   "name": "Sinergi Megah Internusa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2018-07-12"
+  },
+  {
+   "ticker": "NZIA",
+   "name": "Nusantara Almazia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-09-25"
+  },
+  {
+   "ticker": "OASA",
+   "name": "Maharaksa Biru Energi",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2016-07-18"
+  },
+  {
+   "ticker": "OBAT",
+   "name": "Brigit Biofarmaka Teknologi Tb",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2025-01-13"
+  },
+  {
+   "ticker": "OBMD",
+   "name": "OBM Drilchem",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2021-12-08"
+  },
+  {
+   "ticker": "OCAP",
+   "name": "Onix Capital",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2003-10-10"
+  },
+  {
+   "ticker": "OILS",
+   "name": "Indo Oil Perkasa",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-06"
+  },
+  {
+   "ticker": "OKAS",
+   "name": "Ancora Indonesia Resources",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2006-03-29"
+  },
+  {
+   "ticker": "OLIV",
+   "name": "Atlas Nexus Group",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Akselerasi",
+   "listingDate": "2022-05-17"
+  },
+  {
+   "ticker": "OMED",
+   "name": "Jayamas Medica Industri",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2022-11-08"
+  },
+  {
+   "ticker": "OMRE",
+   "name": "Indonesia Prima Property",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1994-08-22"
+  },
+  {
+   "ticker": "OPMS",
+   "name": "Optima Prima Metal Sinergi",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2019-09-23"
+  },
+  {
+   "ticker": "PACK",
+   "name": "Abadi Nusantara Hijau Investam",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Akselerasi",
+   "listingDate": "2023-02-08"
+  },
+  {
+   "ticker": "PADA",
+   "name": "Personel Alih Daya",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2022-12-08"
+  },
+  {
+   "ticker": "PADI",
+   "name": "Minna Padi Investama Sekuritas",
+   "sector": "Keuangan",
+   "subSector": "Jasa Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2012-01-09"
+  },
+  {
+   "ticker": "PALM",
+   "name": "Provident Investasi Bersama Tb",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Utama",
+   "listingDate": "2012-10-08"
+  },
+  {
+   "ticker": "PAMG",
+   "name": "Bima Sakti Pertiwi",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-05"
+  },
+  {
+   "ticker": "PANI",
+   "name": "Pantai Indah Kapuk Dua",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2018-09-18"
+  },
+  {
+   "ticker": "PANR",
+   "name": "Panorama Sentrawisata",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2001-09-18"
+  },
+  {
+   "ticker": "PANS",
+   "name": "Panin Sekuritas",
+   "sector": "Keuangan",
+   "subSector": "Jasa Investasi",
+   "board": "Utama",
+   "listingDate": "2000-05-31"
+  },
+  {
+   "ticker": "PART",
+   "name": "Cipta Perdana Lancar",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "2024-07-05"
+  },
+  {
+   "ticker": "PBID",
+   "name": "Panca Budi Idaman",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2017-12-13"
+  },
+  {
+   "ticker": "PBRX",
+   "name": "Pan Brothers",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1990-08-16"
+  },
+  {
+   "ticker": "PBSA",
+   "name": "Paramita Bangun Sarana",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Utama",
+   "listingDate": "2016-09-28"
+  },
+  {
+   "ticker": "PCAR",
+   "name": "Prima Cakrawala Abadi",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "2017-12-29"
+  },
+  {
+   "ticker": "PDES",
+   "name": "Destinasi Tirta Nusantara",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2008-07-08"
+  },
+  {
+   "ticker": "PDPP",
+   "name": "Primadaya Plastisindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2022-11-09"
+  },
+  {
+   "ticker": "PEGE",
+   "name": "Panca Global Kapital",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2005-06-24"
+  },
+  {
+   "ticker": "PEHA",
+   "name": "Phapros",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2018-12-26"
+  },
+  {
+   "ticker": "PEVE",
+   "name": "Penta Valent",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-24"
+  },
+  {
+   "ticker": "PGAS",
+   "name": "Perusahaan Gas Negara",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2003-12-15"
+  },
+  {
+   "ticker": "PGEO",
+   "name": "Pertamina Geothermal Energy Tb",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Utama",
+   "listingDate": "2023-02-24"
+  },
+  {
+   "ticker": "PGJO",
+   "name": "Bahtera Bumi Raya",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Akselerasi",
+   "listingDate": "2020-01-08"
+  },
+  {
+   "ticker": "PGLI",
+   "name": "Pembangunan Graha Lestari Inda",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2000-04-05"
+  },
+  {
+   "ticker": "PGUN",
+   "name": "Pradiksi Gunatama",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2020-07-07"
+  },
+  {
+   "ticker": "PICO",
+   "name": "Pelangi Indah Canindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1996-09-23"
+  },
+  {
+   "ticker": "PIPA",
+   "name": "Oxala Energy International",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2023-04-10"
+  },
+  {
+   "ticker": "PJAA",
+   "name": "Pembangunan Jaya Ancol",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2004-07-02"
+  },
+  {
+   "ticker": "PJHB",
+   "name": "Pelayaran Jaya Hidup Baru",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2025-11-06"
+  },
+  {
+   "ticker": "PKPK",
+   "name": "Paragon Karya Perkasa",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2007-07-11"
+  },
+  {
+   "ticker": "PLAN",
+   "name": "Planet Properindo Jaya",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Akselerasi",
+   "listingDate": "2020-09-15"
+  },
+  {
+   "ticker": "PLIN",
+   "name": "Plaza Indonesia Realty",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1992-06-15"
+  },
+  {
+   "ticker": "PMJS",
+   "name": "Putra Mandiri Jembar",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2019-12-18"
+  },
+  {
+   "ticker": "PMMP",
+   "name": "Panca Mitra Multiperdana",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2020-12-18"
+  },
+  {
+   "ticker": "PMUI",
+   "name": "Prima Multi Usaha Indonesia Tb",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-10"
+  },
+  {
+   "ticker": "PNBN",
+   "name": "Bank Pan Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Utama",
+   "listingDate": "1982-12-29"
+  },
+  {
+   "ticker": "PNBS",
+   "name": "Bank Panin Dubai Syariah",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2014-01-15"
+  },
+  {
+   "ticker": "PNGO",
+   "name": "AEP Pinago Plantations",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2020-08-31"
+  },
+  {
+   "ticker": "PNIN",
+   "name": "Paninvest",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Utama",
+   "listingDate": "1983-09-20"
+  },
+  {
+   "ticker": "PNLF",
+   "name": "Panin Financial",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Utama",
+   "listingDate": "1983-06-14"
+  },
+  {
+   "ticker": "PNSE",
+   "name": "Pudjiadi & Sons",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-01"
+  },
+  {
+   "ticker": "POLA",
+   "name": "Pool Advista Finance",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2018-11-16"
+  },
+  {
+   "ticker": "POLI",
+   "name": "Pollux Hotels Group",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-01-10"
+  },
+  {
+   "ticker": "POLL",
+   "name": "Pollux Properties Indonesia Tb",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2018-07-11"
+  },
+  {
+   "ticker": "POLU",
+   "name": "Golden Flower",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "2019-06-26"
+  },
+  {
+   "ticker": "POLY",
+   "name": "Asia Pacific Fibers",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1991-03-12"
+  },
+  {
+   "ticker": "POOL",
+   "name": "Pool Advista Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "1991-05-20"
+  },
+  {
+   "ticker": "PORT",
+   "name": "Nusantara Pelabuhan Handal",
+   "sector": "Infrastruktur",
+   "subSector": "Infrastruktur Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2017-03-16"
+  },
+  {
+   "ticker": "POSA",
+   "name": "Bliss Properti Indonesia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-05-10"
+  },
+  {
+   "ticker": "POWR",
+   "name": "Cikarang Listrindo",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Utama",
+   "listingDate": "2016-06-14"
+  },
+  {
+   "ticker": "PPGL",
+   "name": "Prima Globalindo Logistik",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Akselerasi",
+   "listingDate": "2020-07-20"
+  },
+  {
+   "ticker": "PPRE",
+   "name": "PP Presisi",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2017-11-24"
+  },
+  {
+   "ticker": "PPRI",
+   "name": "Paperocks Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-08"
+  },
+  {
+   "ticker": "PPRO",
+   "name": "PP Properti",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2015-05-19"
+  },
+  {
+   "ticker": "PRAY",
+   "name": "Famon Awal Bros Sedaya",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2022-11-08"
+  },
+  {
+   "ticker": "PRDA",
+   "name": "Prodia Widyahusada",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2016-12-07"
+  },
+  {
+   "ticker": "PRDL",
+   "name": "Prodia Diagnostic Line",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2026-07-09"
+  },
+  {
+   "ticker": "PRIM",
+   "name": "Royal Prima",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2018-05-15"
+  },
+  {
+   "ticker": "PSAB",
+   "name": "J Resources Asia Pasifik",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2003-04-22"
+  },
+  {
+   "ticker": "PSAT",
+   "name": "Pancaran Samudera Transport Tb",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2025-07-08"
+  },
+  {
+   "ticker": "PSDN",
+   "name": "Prasidha Aneka Niaga",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1994-10-18"
+  },
+  {
+   "ticker": "PSGO",
+   "name": "Palma Serasih",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2019-11-25"
+  },
+  {
+   "ticker": "PSKT",
+   "name": "Red Planet Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1995-09-19"
+  },
+  {
+   "ticker": "PSSI",
+   "name": "IMC Pelita Logistik",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2017-12-05"
+  },
+  {
+   "ticker": "PTBA",
+   "name": "Bukit Asam",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2002-12-23"
+  },
+  {
+   "ticker": "PTDU",
+   "name": "Djasa Ubersakti",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2020-12-08"
+  },
+  {
+   "ticker": "PTIS",
+   "name": "Indo Straits",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2011-07-12"
+  },
+  {
+   "ticker": "PTMP",
+   "name": "Mitra Pack",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2023-03-06"
+  },
+  {
+   "ticker": "PTMR",
+   "name": "Master Print",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-10-08"
+  },
+  {
+   "ticker": "PTPP",
+   "name": "PP",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2013-03-20"
+  },
+  {
+   "ticker": "PTPS",
+   "name": "Pulau Subur",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-10-09"
+  },
+  {
+   "ticker": "PTPW",
+   "name": "Pratama Widya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2020-02-07"
+  },
+  {
+   "ticker": "PTRO",
+   "name": "Petrosea",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "1990-05-21"
+  },
+  {
+   "ticker": "PTSN",
+   "name": "Sat Nusapersada",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pengembangan",
+   "listingDate": "2007-11-08"
+  },
+  {
+   "ticker": "PTSP",
+   "name": "Pioneerindo Gourmet Internatio",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1994-05-30"
+  },
+  {
+   "ticker": "PUDP",
+   "name": "Pudjiadi Prestige",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1994-11-18"
+  },
+  {
+   "ticker": "PURA",
+   "name": "Putra Rajawali Kencana",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2020-01-29"
+  },
+  {
+   "ticker": "PURE",
+   "name": "Trinitan Metals and Minerals T",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2019-10-09"
+  },
+  {
+   "ticker": "PURI",
+   "name": "Puri Global Sukses",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-08"
+  },
+  {
+   "ticker": "PWON",
+   "name": "Pakuwon Jati",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "1989-10-09"
+  },
+  {
+   "ticker": "PYFA",
+   "name": "Pyridam Farma",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2001-10-16"
+  },
+  {
+   "ticker": "PZZA",
+   "name": "Sarimelati Kencana",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2018-05-23"
+  },
+  {
+   "ticker": "RAAM",
+   "name": "Tripar Multivision Plus",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2023-05-08"
+  },
+  {
+   "ticker": "RAFI",
+   "name": "Sari Kreasi Boga",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-05"
+  },
+  {
+   "ticker": "RAJA",
+   "name": "Rukun Raharja",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2006-04-19"
+  },
+  {
+   "ticker": "RALS",
+   "name": "Ramayana Lestari Sentosa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Utama",
+   "listingDate": "1996-07-24"
+  },
+  {
+   "ticker": "RANC",
+   "name": "Supra Boga Lestari",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "2012-06-07"
+  },
+  {
+   "ticker": "RANS",
+   "name": "Rans Entertainmen Indonesia Tb",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2026-07-10"
+  },
+  {
+   "ticker": "RATU",
+   "name": "Raharja Energi Cepu",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2025-01-08"
+  },
+  {
+   "ticker": "RBMS",
+   "name": "Ristia Bintang Mahkotasejati T",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1997-12-19"
+  },
+  {
+   "ticker": "RCCC",
+   "name": "Utama Radar Cahaya",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Akselerasi",
+   "listingDate": "2022-08-02"
+  },
+  {
+   "ticker": "RDTX",
+   "name": "Roda Vivatex",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-14"
+  },
+  {
+   "ticker": "REAL",
+   "name": "Repower Asia Indonesia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2019-12-06"
+  },
+  {
+   "ticker": "RELF",
+   "name": "Graha Mitra Asia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Akselerasi",
+   "listingDate": "2023-06-22"
+  },
+  {
+   "ticker": "RELI",
+   "name": "Reliance Sekuritas Indonesia T",
+   "sector": "Keuangan",
+   "subSector": "Jasa Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2005-07-13"
+  },
+  {
+   "ticker": "RGAS",
+   "name": "Kian Santang Muliatama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2023-11-08"
+  },
+  {
+   "ticker": "RICY",
+   "name": "Ricky Putra Globalindo",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1998-01-22"
+  },
+  {
+   "ticker": "RIGS",
+   "name": "Rig Tenders Indonesia",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "1990-03-05"
+  },
+  {
+   "ticker": "RIMO",
+   "name": "Rimo International Lestari",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2000-11-10"
+  },
+  {
+   "ticker": "RISE",
+   "name": "Jaya Sukses Makmur Sentosa",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2018-07-09"
+  },
+  {
+   "ticker": "RLCO",
+   "name": "Abadi Lestari Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2025-12-08"
+  },
+  {
+   "ticker": "RMKE",
+   "name": "RMK Energy",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2021-12-07"
+  },
+  {
+   "ticker": "RMKO",
+   "name": "Royaltama Mulia Kontraktorindo",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2023-07-31"
+  },
+  {
+   "ticker": "ROCK",
+   "name": "Rockfields Properti Indonesia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-10"
+  },
+  {
+   "ticker": "RODA",
+   "name": "Pikko Land Development",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2001-10-22"
+  },
+  {
+   "ticker": "RONY",
+   "name": "Aracord Nusantara Group",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2020-04-09"
+  },
+  {
+   "ticker": "ROTI",
+   "name": "Nippon Indosari Corpindo",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2013-06-12"
+  },
+  {
+   "ticker": "RSCH",
+   "name": "Charlie Hospital Semarang",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2023-08-28"
+  },
+  {
+   "ticker": "RSGK",
+   "name": "Kedoya Adyaraya",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-08"
+  },
+  {
+   "ticker": "RUIS",
+   "name": "Radiant Utama Interinsco",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2006-07-12"
+  },
+  {
+   "ticker": "RUNS",
+   "name": "Global Sukses Solusi",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Akselerasi",
+   "listingDate": "2021-09-08"
+  },
+  {
+   "ticker": "SAFE",
+   "name": "Steady Safe",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "1994-08-15"
+  },
+  {
+   "ticker": "SAGE",
+   "name": "Saptausaha Gemilangindah",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2023-03-08"
+  },
+  {
+   "ticker": "SAME",
+   "name": "Sarana Meditama Metropolitan T",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2013-01-11"
+  },
+  {
+   "ticker": "SAMF",
+   "name": "Saraswanti Anugerah Makmur",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2020-03-31"
+  },
+  {
+   "ticker": "SAPX",
+   "name": "Satria Antaran Prima",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2018-10-03"
+  },
+  {
+   "ticker": "SATU",
+   "name": "Kota Satu Properti",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2018-11-05"
+  },
+  {
+   "ticker": "SBMA",
+   "name": "Surya Biru Murni Acetylene",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2021-09-08"
+  },
+  {
+   "ticker": "SCCO",
+   "name": "Supreme Cable Manufacturing &",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1982-07-20"
+  },
+  {
+   "ticker": "SCMA",
+   "name": "Surya Citra Media",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Utama",
+   "listingDate": "2002-07-16"
+  },
+  {
+   "ticker": "SCNP",
+   "name": "Selaras Citra Nusantara Perkas",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-07"
+  },
+  {
+   "ticker": "SCPI",
+   "name": "Organon Pharma Indonesia",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "1990-06-08"
+  },
+  {
+   "ticker": "SDMU",
+   "name": "Sidomulyo Selaras",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2011-07-12"
+  },
+  {
+   "ticker": "SDPC",
+   "name": "Millennium Pharmacon Internati",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-07"
+  },
+  {
+   "ticker": "SDRA",
+   "name": "Bank Woori Saudara Indonesia 1",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2006-12-15"
+  },
+  {
+   "ticker": "SEMA",
+   "name": "Semacom Integrated",
+   "sector": "Energi",
+   "subSector": "Energi Alternatif",
+   "board": "Pengembangan",
+   "listingDate": "2022-01-10"
+  },
+  {
+   "ticker": "SFAN",
+   "name": "Surya Fajar Capital",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2019-06-19"
+  },
+  {
+   "ticker": "SGER",
+   "name": "Sumber Global Energy",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2020-08-10"
+  },
+  {
+   "ticker": "SGRO",
+   "name": "Prime Agri Resources",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2007-06-18"
+  },
+  {
+   "ticker": "SHID",
+   "name": "Hotel Sahid Jaya International",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-08"
+  },
+  {
+   "ticker": "SHIP",
+   "name": "Sillo Maritime Perdana",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2016-06-16"
+  },
+  {
+   "ticker": "SICO",
+   "name": "Sigma Energy Compressindo",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2022-04-08"
+  },
+  {
+   "ticker": "SIDO",
+   "name": "Industri Jamu dan Farmasi Sido",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Utama",
+   "listingDate": "2013-12-18"
+  },
+  {
+   "ticker": "SILO",
+   "name": "Siloam International Hospitals",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Utama",
+   "listingDate": "2013-09-12"
+  },
+  {
+   "ticker": "SIMA",
+   "name": "Siwani Makmur",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1994-06-03"
+  },
+  {
+   "ticker": "SIMP",
+   "name": "Salim Ivomas Pratama",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2011-06-09"
+  },
+  {
+   "ticker": "SINI",
+   "name": "Singaraja Putra",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2019-11-08"
+  },
+  {
+   "ticker": "SIPD",
+   "name": "Sreeya Sewu Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1996-12-27"
+  },
+  {
+   "ticker": "SKBM",
+   "name": "Sekar Bumi",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2012-09-28"
+  },
+  {
+   "ticker": "SKLT",
+   "name": "Sekar Laut",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1993-09-08"
+  },
+  {
+   "ticker": "SKRN",
+   "name": "Superkrane Mitra Utama",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2018-10-11"
+  },
+  {
+   "ticker": "SLIS",
+   "name": "Gaya Abadi Sempurna",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2019-10-07"
+  },
+  {
+   "ticker": "SMAR",
+   "name": "Sinar Mas Agro Resources and T",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1992-11-20"
+  },
+  {
+   "ticker": "SMBR",
+   "name": "Semen Baturaja",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2013-06-28"
+  },
+  {
+   "ticker": "SMCB",
+   "name": "Solusi Bangun Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1977-08-10"
+  },
+  {
+   "ticker": "SMDM",
+   "name": "Suryamas Dutamakmur",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "1995-10-12"
+  },
+  {
+   "ticker": "SMDR",
+   "name": "Samudera Indonesia",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Utama",
+   "listingDate": "1999-07-05"
+  },
+  {
+   "ticker": "SMGA",
+   "name": "Sumber Mineral Global Abadi Tb",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-30"
+  },
+  {
+   "ticker": "SMGR",
+   "name": "Semen Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2017-06-21"
+  },
+  {
+   "ticker": "SMIL",
+   "name": "Sarana Mitra Luas",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2023-05-12"
+  },
+  {
+   "ticker": "SMKL",
+   "name": "Satyamitra Kemas Lestari",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2019-07-11"
+  },
+  {
+   "ticker": "SMKM",
+   "name": "Sumber Mas Konstruksi",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Akselerasi",
+   "listingDate": "2022-03-09"
+  },
+  {
+   "ticker": "SMLE",
+   "name": "Sinergi Multi Lestarindo",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-01-10"
+  },
+  {
+   "ticker": "SMMA",
+   "name": "Sinarmas Multiartha",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "1995-07-05"
+  },
+  {
+   "ticker": "SMMT",
+   "name": "Golden Eagle Energy",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "1997-12-01"
+  },
+  {
+   "ticker": "SMRA",
+   "name": "Summarecon Agung",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Utama",
+   "listingDate": "2013-12-12"
+  },
+  {
+   "ticker": "SMRU",
+   "name": "SMR Utama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2011-10-10"
+  },
+  {
+   "ticker": "SMSM",
+   "name": "Selamat Sempurna",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Utama",
+   "listingDate": "1996-09-09"
+  },
+  {
+   "ticker": "SNLK",
+   "name": "Sunter Lakeside Hotel",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2021-03-29"
+  },
+  {
+   "ticker": "SOCI",
+   "name": "Soechi Lines",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2014-12-03"
+  },
+  {
+   "ticker": "SOFA",
+   "name": "Solusi Environment Asia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Akselerasi",
+   "listingDate": "2020-07-07"
+  },
+  {
+   "ticker": "SOHO",
+   "name": "Soho Global Health",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2020-09-08"
+  },
+  {
+   "ticker": "SOLA",
+   "name": "Xolare RCR Energy",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2024-05-08"
+  },
+  {
+   "ticker": "SONA",
+   "name": "Sona Topas Tourism Industry Tb",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "1992-07-21"
+  },
+  {
+   "ticker": "SOSS",
+   "name": "ALSOK Indonesia Services",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2018-11-06"
+  },
+  {
+   "ticker": "SOTS",
+   "name": "Satria Mega Kencana",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2018-12-10"
+  },
+  {
+   "ticker": "SOUL",
+   "name": "Mitra Tirta Buwana",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Akselerasi",
+   "listingDate": "2023-01-06"
+  },
+  {
+   "ticker": "SPMA",
+   "name": "Suparma",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1994-11-16"
+  },
+  {
+   "ticker": "SPRE",
+   "name": "Soraya Berjaya Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Akselerasi",
+   "listingDate": "2024-07-03"
+  },
+  {
+   "ticker": "SPTO",
+   "name": "Surya Pertiwi",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "2018-05-14"
+  },
+  {
+   "ticker": "SQMI",
+   "name": "Wilton Makmur Indonesia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2004-07-15"
+  },
+  {
+   "ticker": "SRAJ",
+   "name": "Sejahteraraya Anugrahjaya",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2011-04-11"
+  },
+  {
+   "ticker": "SRSN",
+   "name": "Indo Acidatama",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1993-01-11"
+  },
+  {
+   "ticker": "SRTG",
+   "name": "Saratoga Investama Sedaya",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Utama",
+   "listingDate": "2013-06-26"
+  },
+  {
+   "ticker": "SSIA",
+   "name": "Surya Semesta Internusa",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Utama",
+   "listingDate": "1997-03-27"
+  },
+  {
+   "ticker": "SSMS",
+   "name": "Sawit Sumbermas Sarana",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2013-12-12"
+  },
+  {
+   "ticker": "SSTM",
+   "name": "Sunson Textile Manufacture",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1997-08-20"
+  },
+  {
+   "ticker": "STAA",
+   "name": "Sumber Tani Agung Resources Tb",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2022-03-10"
+  },
+  {
+   "ticker": "STAR",
+   "name": "Calculus Global Ventures",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2011-07-13"
+  },
+  {
+   "ticker": "STRK",
+   "name": "Lovina Beach Brewery",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-10-10"
+  },
+  {
+   "ticker": "STTP",
+   "name": "Siantar Top",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1996-12-16"
+  },
+  {
+   "ticker": "SULI",
+   "name": "SLJ Global",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1994-03-21"
+  },
+  {
+   "ticker": "SUNI",
+   "name": "Sunindo Pratama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2023-01-09"
+  },
+  {
+   "ticker": "SUPA",
+   "name": "Super Bank Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Bank",
+   "board": "Pengembangan",
+   "listingDate": "2025-12-17"
+  },
+  {
+   "ticker": "SUPR",
+   "name": "Solusi Tunas Pratama",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Pengembangan",
+   "listingDate": "2011-10-11"
+  },
+  {
+   "ticker": "SURE",
+   "name": "Super Energy",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2018-10-05"
+  },
+  {
+   "ticker": "SURI",
+   "name": "Maja Agung Latexindo",
+   "sector": "Kesehatan",
+   "subSector": "Jasa & Peralatan Kesehatan",
+   "board": "Pengembangan",
+   "listingDate": "2023-12-07"
+  },
+  {
+   "ticker": "SWAT",
+   "name": "Sriwahana Adityakarta",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2018-06-08"
+  },
+  {
+   "ticker": "SWID",
+   "name": "Saraswanti Indoland Developmen",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Jasa Konsumen",
+   "board": "Pengembangan",
+   "listingDate": "2022-07-07"
+  },
+  {
+   "ticker": "TALF",
+   "name": "Tunas Alfin",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2014-01-17"
+  },
+  {
+   "ticker": "TAMA",
+   "name": "Lancartama Sejati",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2020-02-10"
+  },
+  {
+   "ticker": "TAMU",
+   "name": "Pelayaran Tamarin Samudra",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2017-05-10"
+  },
+  {
+   "ticker": "TAPG",
+   "name": "Triputra Agro Persada",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2021-04-12"
+  },
+  {
+   "ticker": "TARA",
+   "name": "Agung Semesta Sejahtera",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2014-07-11"
+  },
+  {
+   "ticker": "TAXI",
+   "name": "Express Transindo Utama",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2014-06-25"
+  },
+  {
+   "ticker": "TAYS",
+   "name": "Jaya Swarasa Agung",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-12-06"
+  },
+  {
+   "ticker": "TBIG",
+   "name": "Tower Bersama Infrastructure T",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2013-12-13"
+  },
+  {
+   "ticker": "TBLA",
+   "name": "Tunas Baru Lampung",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2000-02-14"
+  },
+  {
+   "ticker": "TBMS",
+   "name": "Tembaga Mulia Semanan",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-05-23"
+  },
+  {
+   "ticker": "TCID",
+   "name": "Mandom Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "1993-09-30"
+  },
+  {
+   "ticker": "TCPI",
+   "name": "Transcoal Pacific",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2018-07-06"
+  },
+  {
+   "ticker": "TEBE",
+   "name": "Dana Brata Luhur",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2019-11-18"
+  },
+  {
+   "ticker": "TECH",
+   "name": "Indosterling Technomedia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2020-06-04"
+  },
+  {
+   "ticker": "TFAS",
+   "name": "Telefast Indonesia",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2019-09-17"
+  },
+  {
+   "ticker": "TFCO",
+   "name": "Tifico Fiber Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "1980-02-26"
+  },
+  {
+   "ticker": "TGKA",
+   "name": "Tigaraksa Satria",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1990-06-11"
+  },
+  {
+   "ticker": "TGRA",
+   "name": "Terregra Asia Energy",
+   "sector": "Infrastruktur",
+   "subSector": "Utilitas",
+   "board": "Utama",
+   "listingDate": "2017-05-16"
+  },
+  {
+   "ticker": "TGUK",
+   "name": "Platinum Wahab Nusantara",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-07-10"
+  },
+  {
+   "ticker": "TIFA",
+   "name": "KDB Tifa Finance",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2011-07-08"
+  },
+  {
+   "ticker": "TINS",
+   "name": "TIMAH",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1995-10-19"
+  },
+  {
+   "ticker": "TIRA",
+   "name": "Tira Austenite",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1993-07-27"
+  },
+  {
+   "ticker": "TIRT",
+   "name": "Tirta Mahakam Resources",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1999-12-13"
+  },
+  {
+   "ticker": "TKIM",
+   "name": "Pabrik Kertas Tjiwi Kimia",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "1990-04-03"
+  },
+  {
+   "ticker": "TLDN",
+   "name": "Teladan Prima Agro",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2022-04-12"
+  },
+  {
+   "ticker": "TLKM",
+   "name": "Telkom Indonesia",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2015-06-24"
+  },
+  {
+   "ticker": "TMAS",
+   "name": "Temas",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Utama",
+   "listingDate": "2003-07-09"
+  },
+  {
+   "ticker": "TMPO",
+   "name": "Tempo Intimedia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2001-01-08"
+  },
+  {
+   "ticker": "TNCA",
+   "name": "Trimuda Nuansa Citra",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2018-06-28"
+  },
+  {
+   "ticker": "TOBA",
+   "name": "TBS Energi Utama",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2012-07-06"
+  },
+  {
+   "ticker": "TOOL",
+   "name": "Rohartindo Nusantara Luas",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2022-08-09"
+  },
+  {
+   "ticker": "TOPS",
+   "name": "Totalindo Eka Persada",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2017-06-16"
+  },
+  {
+   "ticker": "TOSK",
+   "name": "Topindo Solusi Komunika",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-07"
+  },
+  {
+   "ticker": "TOTL",
+   "name": "Total Bangun Persada",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Utama",
+   "listingDate": "2006-07-25"
+  },
+  {
+   "ticker": "TOTO",
+   "name": "Surya Toto Indonesia",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1990-10-30"
+  },
+  {
+   "ticker": "TOWR",
+   "name": "Sarana Menara Nusantara",
+   "sector": "Infrastruktur",
+   "subSector": "Telekomunikasi",
+   "board": "Utama",
+   "listingDate": "2010-03-08"
+  },
+  {
+   "ticker": "TPIA",
+   "name": "Chandra Asri Pacific",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2016-12-23"
+  },
+  {
+   "ticker": "TPMA",
+   "name": "Trans Power Marine",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2013-02-20"
+  },
+  {
+   "ticker": "TRAM",
+   "name": "Trada Alam Minera",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2008-09-10"
+  },
+  {
+   "ticker": "TRGU",
+   "name": "Cerestar Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2022-07-08"
+  },
+  {
+   "ticker": "TRIM",
+   "name": "Trimegah Sekuritas Indonesia T",
+   "sector": "Keuangan",
+   "subSector": "Jasa Investasi",
+   "board": "Utama",
+   "listingDate": "2000-01-31"
+  },
+  {
+   "ticker": "TRIN",
+   "name": "Perintis Triniti Properti",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-01-15"
+  },
+  {
+   "ticker": "TRIO",
+   "name": "Trikomsel Oke",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2009-04-14"
+  },
+  {
+   "ticker": "TRIS",
+   "name": "Trisula International",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Pakaian & Barang Mewah",
+   "board": "Pengembangan",
+   "listingDate": "2012-06-28"
+  },
+  {
+   "ticker": "TRJA",
+   "name": "Transkon Jaya",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2020-08-27"
+  },
+  {
+   "ticker": "TRON",
+   "name": "Teknologi Karya Digital Nusa T",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2023-03-08"
+  },
+  {
+   "ticker": "TRST",
+   "name": "Trias Sentosa",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1990-07-02"
+  },
+  {
+   "ticker": "TRUE",
+   "name": "Triniti Dinamik",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2021-06-10"
+  },
+  {
+   "ticker": "TRUK",
+   "name": "Guna Timur Raya",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2018-05-23"
+  },
+  {
+   "ticker": "TRUS",
+   "name": "Trust Finance Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2002-11-28"
+  },
+  {
+   "ticker": "TSPC",
+   "name": "Tempo Scan Pacific",
+   "sector": "Kesehatan",
+   "subSector": "Farmasi & Riset Kesehatan",
+   "board": "Utama",
+   "listingDate": "1994-06-17"
+  },
+  {
+   "ticker": "TUGU",
+   "name": "Asuransi Tugu Pratama Indonesi",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Utama",
+   "listingDate": "2018-05-28"
+  },
+  {
+   "ticker": "TYRE",
+   "name": "King Tire Indonesia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "2023-05-08"
+  },
+  {
+   "ticker": "UANG",
+   "name": "Pakuan",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2020-07-06"
+  },
+  {
+   "ticker": "UCID",
+   "name": "Uni-Charm Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Utama",
+   "listingDate": "2019-12-20"
+  },
+  {
+   "ticker": "UDNG",
+   "name": "Agro Bahari Nusantara",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Akselerasi",
+   "listingDate": "2023-10-31"
+  },
+  {
+   "ticker": "UFOE",
+   "name": "Damai Sejahtera Abadi",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2021-02-01"
+  },
+  {
+   "ticker": "ULTJ",
+   "name": "Ultrajaya Milk Industry & Trad",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "1990-07-02"
+  },
+  {
+   "ticker": "UNIC",
+   "name": "Unggul Indah Cahaya",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "1989-11-06"
+  },
+  {
+   "ticker": "UNIQ",
+   "name": "Ulima Nitra",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2021-03-08"
+  },
+  {
+   "ticker": "UNSP",
+   "name": "Bakrie Sumatera Plantations Tb",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "1990-03-06"
+  },
+  {
+   "ticker": "UNTD",
+   "name": "Terang Dunia Internusa",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rekreasi",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-07"
+  },
+  {
+   "ticker": "UNTR",
+   "name": "United Tractors",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Utama",
+   "listingDate": "1989-09-19"
+  },
+  {
+   "ticker": "UNVR",
+   "name": "Unilever Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Utama",
+   "listingDate": "1982-01-11"
+  },
+  {
+   "ticker": "URBN",
+   "name": "Urban Jakarta Propertindo",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2018-12-10"
+  },
+  {
+   "ticker": "UVCR",
+   "name": "Trimegah Karya Pratama",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2021-07-27"
+  },
+  {
+   "ticker": "VAST",
+   "name": "Vastland Indonesia",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2023-02-08"
+  },
+  {
+   "ticker": "VERN",
+   "name": "Verona Indah Pictures",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2024-10-08"
+  },
+  {
+   "ticker": "VICI",
+   "name": "Victoria Care Indonesia",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Produk Rumah Tangga Tidak Tahan Lama",
+   "board": "Pengembangan",
+   "listingDate": "2020-12-17"
+  },
+  {
+   "ticker": "VICO",
+   "name": "Victoria Investama",
+   "sector": "Keuangan",
+   "subSector": "Perusahaan Holding & Investasi",
+   "board": "Utama",
+   "listingDate": "2013-07-08"
+  },
+  {
+   "ticker": "VINS",
+   "name": "Victoria Insurance",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2015-09-28"
+  },
+  {
+   "ticker": "VISI",
+   "name": "Satu Visi Putra",
+   "sector": "Perindustrian",
+   "subSector": "Jasa Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "2024-02-27"
+  },
+  {
+   "ticker": "VIVA",
+   "name": "Visi Media Asia",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Media & Hiburan",
+   "board": "Pengembangan",
+   "listingDate": "2011-11-21"
+  },
+  {
+   "ticker": "VKTR",
+   "name": "VKTR Teknologi Mobilitas",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Otomotif & Komponen Otomotif",
+   "board": "Pengembangan",
+   "listingDate": "2023-06-19"
+  },
+  {
+   "ticker": "VOKS",
+   "name": "Voksel Electric",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Pengembangan",
+   "listingDate": "1990-12-20"
+  },
+  {
+   "ticker": "VRNA",
+   "name": "Mizuho Leasing Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2008-06-25"
+  },
+  {
+   "ticker": "VTNY",
+   "name": "Venteny Fortuna International",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2022-12-15"
+  },
+  {
+   "ticker": "WAPO",
+   "name": "Wahana Pronatural",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2001-06-22"
+  },
+  {
+   "ticker": "WBSA",
+   "name": "BSA Logistics Indonesia",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Logistik & Pengantaran",
+   "board": "Pengembangan",
+   "listingDate": "2026-04-10"
+  },
+  {
+   "ticker": "WEGE",
+   "name": "Wijaya Karya Bangunan Gedung T",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2017-11-30"
+  },
+  {
+   "ticker": "WEHA",
+   "name": "WEHA Transportasi Indonesia Tb",
+   "sector": "Transportasi & Logistik",
+   "subSector": "Transportasi",
+   "board": "Pengembangan",
+   "listingDate": "2007-05-31"
+  },
+  {
+   "ticker": "WGSH",
+   "name": "Wira Global Solusi",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Akselerasi",
+   "listingDate": "2021-12-06"
+  },
+  {
+   "ticker": "WICO",
+   "name": "Wicaksana Overseas Internation",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Perdagangan Ritel Barang Primer",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1994-08-08"
+  },
+  {
+   "ticker": "WIDI",
+   "name": "Widiant Jaya Krenindo",
+   "sector": "Perindustrian",
+   "subSector": "Barang Perindustrian",
+   "board": "Akselerasi",
+   "listingDate": "2023-07-10"
+  },
+  {
+   "ticker": "WIFI",
+   "name": "Solusi Sinergi Digital",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2020-12-30"
+  },
+  {
+   "ticker": "WIIM",
+   "name": "Wismilak Inti Makmur",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Rokok",
+   "board": "Utama",
+   "listingDate": "2012-12-18"
+  },
+  {
+   "ticker": "WIKA",
+   "name": "Wijaya Karya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2007-10-29"
+  },
+  {
+   "ticker": "WINE",
+   "name": "Hatten Bali",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2023-01-10"
+  },
+  {
+   "ticker": "WINR",
+   "name": "Winner Nusantara Jaya",
+   "sector": "Properti & Real Estat",
+   "subSector": "Properti & Real Estat",
+   "board": "Pengembangan",
+   "listingDate": "2022-04-25"
+  },
+  {
+   "ticker": "WINS",
+   "name": "Wintermar Offshore Marine",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Utama",
+   "listingDate": "2010-11-29"
+  },
+  {
+   "ticker": "WIRG",
+   "name": "WIR ASIA",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Lunak & Jasa TI",
+   "board": "Pengembangan",
+   "listingDate": "2022-04-04"
+  },
+  {
+   "ticker": "WMPP",
+   "name": "Widodo Makmur Perkasa",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-12-06"
+  },
+  {
+   "ticker": "WMUU",
+   "name": "Widodo Makmur Unggas",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Pengembangan",
+   "listingDate": "2021-02-02"
+  },
+  {
+   "ticker": "WOMF",
+   "name": "Wahana Ottomitra Multiartha Tb",
+   "sector": "Keuangan",
+   "subSector": "Jasa Pembiayaan",
+   "board": "Pengembangan",
+   "listingDate": "2014-06-26"
+  },
+  {
+   "ticker": "WOOD",
+   "name": "Integra Indocabinet",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Barang Rumah Tangga",
+   "board": "Utama",
+   "listingDate": "2017-06-21"
+  },
+  {
+   "ticker": "WOWS",
+   "name": "Ginting Jaya Energi",
+   "sector": "Energi",
+   "subSector": "Minyak, Gas & Batu Bara",
+   "board": "Pengembangan",
+   "listingDate": "2019-11-08"
+  },
+  {
+   "ticker": "WSBP",
+   "name": "Waskita Beton Precast",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2016-09-20"
+  },
+  {
+   "ticker": "WSKT",
+   "name": "Waskita Karya",
+   "sector": "Infrastruktur",
+   "subSector": "Konstruksi Bangunan",
+   "board": "Pengembangan",
+   "listingDate": "2012-12-19"
+  },
+  {
+   "ticker": "WTON",
+   "name": "Wijaya Karya Beton",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Utama",
+   "listingDate": "2014-04-08"
+  },
+  {
+   "ticker": "YELO",
+   "name": "Yelooo Integra Datanet",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2018-10-29"
+  },
+  {
+   "ticker": "YOII",
+   "name": "Asuransi Digital Bersama",
+   "sector": "Keuangan",
+   "subSector": "Asuransi",
+   "board": "Pengembangan",
+   "listingDate": "2025-01-08"
+  },
+  {
+   "ticker": "YPAS",
+   "name": "Yanaprima Hastapersada",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pengembangan",
+   "listingDate": "2008-03-05"
+  },
+  {
+   "ticker": "YULE",
+   "name": "Yulie Sekuritas Indonesia",
+   "sector": "Keuangan",
+   "subSector": "Jasa Investasi",
+   "board": "Pengembangan",
+   "listingDate": "2004-12-10"
+  },
+  {
+   "ticker": "YUPI",
+   "name": "Yupi Indo Jelly Gum",
+   "sector": "Barang Konsumen Primer",
+   "subSector": "Makanan & Minuman",
+   "board": "Utama",
+   "listingDate": "2025-03-25"
+  },
+  {
+   "ticker": "ZATA",
+   "name": "Bersama Zatta Jaya",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2022-11-10"
+  },
+  {
+   "ticker": "ZBRA",
+   "name": "Dosni Roha Indonesia",
+   "sector": "Perindustrian",
+   "subSector": "Perusahaan Holding Multi Sektor",
+   "board": "Pemantauan Khusus",
+   "listingDate": "1991-08-01"
+  },
+  {
+   "ticker": "ZINC",
+   "name": "Kapuas Prima Coal",
+   "sector": "Barang Baku",
+   "subSector": "Barang Baku",
+   "board": "Pemantauan Khusus",
+   "listingDate": "2017-10-16"
+  },
+  {
+   "ticker": "ZONE",
+   "name": "Mega Perintis",
+   "sector": "Barang Konsumen Non-Primer",
+   "subSector": "Perdagangan Ritel",
+   "board": "Pengembangan",
+   "listingDate": "2018-12-12"
+  },
+  {
+   "ticker": "ZYRX",
+   "name": "Zyrexindo Mandiri Buana",
+   "sector": "Teknologi",
+   "subSector": "Perangkat Keras & Peralatan Teknologi",
+   "board": "Pengembangan",
+   "listingDate": "2021-03-30"
+  }
+ ]
+}

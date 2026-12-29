@@ -10,7 +10,9 @@ import { LivePrice } from "@/components/live/live-price";
 import { LiveQuoteProvider } from "@/components/live/live-quote-context";
 import { StockStats } from "@/components/stock/stock-stats";
 import { explainKey, readAiCache } from "@/lib/ai/cache";
-import { getChartBars, getStock } from "@/lib/data/queries";
+import { addDays } from "@/lib/backtest/schema";
+import { getChartBars, getStock, getStockList, type StockWithSnapshot } from "@/lib/data/queries";
+import { formatCompact, formatDate } from "@/lib/format";
 
 const TICKER_RE = /^[A-Z]{4}$/;
 
@@ -29,7 +31,7 @@ export default function StockPage({ params }: PageProps<"/saham/[ticker]">) {
   return (
     <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6 sm:pt-10">
       <Link href="/saham" className="link text-sm text-ink-soft hover:text-ink">
-        Semua saham LQ45
+        Semua saham
       </Link>
       <Suspense fallback={<DetailSkeleton />}>
         <StockDetail params={params} />
@@ -45,7 +47,10 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
   if (!stock) notFound();
 
   const s = stock.snapshot;
-  const bars = s ? await getChartBars(ticker, s.date) : [];
+  const [bars, { dataDate: marketDate }] = await Promise.all([
+    s ? getChartBars(ticker, s.date) : Promise.resolve([]),
+    getStockList(),
+  ]);
 
   return (
     <LiveQuoteProvider ticker={stock.ticker}>
@@ -54,7 +59,9 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
         <div>
           <p className="kicker">
             {stock.sector}
-            {!stock.is_lq45 && " · sudah keluar dari LQ45"}
+            {stock.sub_sector && stock.sub_sector !== stock.sector && `, ${stock.sub_sector}`}
+            {stock.is_lq45 && " · anggota LQ45"}
+            {!stock.is_listed && " · sudah tidak tercatat di BEI"}
           </p>
           <h1 className="mt-1 text-4xl sm:text-5xl">{stock.ticker}</h1>
           <p className="mt-1 text-lg">{stock.name}</p>
@@ -64,6 +71,7 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
 
       <div className="mt-3">
         <DataDate date={s?.date ?? null} />
+        <StockWarnings stock={stock} marketDate={marketDate} />
         <p className="mt-1 max-w-prose text-sm text-ink-soft">
           Selama jam bursa, harga di atas dan candle terakhir diperbarui setiap menit dengan harga sementara dari Yahoo
           Finance, tertunda sekitar 10 menit. Indikator, statistik, penjelasan, dan backtest memakai harga penutupan.
@@ -94,6 +102,41 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
       )}
     </article>
     </LiveQuoteProvider>
+  );
+}
+
+/** Batas nilai transaksi harian rata-rata. Di bawah ini, indikator dan backtest mudah menyesatkan. */
+const THIN_TRADING_VALUE = 1_000_000_000;
+
+function StockWarnings({ stock, marketDate }: { stock: StockWithSnapshot; marketDate: string | null }) {
+  const s = stock.snapshot;
+  const value20 = s && s.volume_avg20 !== null ? s.volume_avg20 * s.close : null;
+  const notes: string[] = [];
+  if (s && marketDate && addDays(s.date, 5) < marketDate) {
+    notes.push(
+      `Data terakhir saham ini ${formatDate(s.date)}. Sejak itu tidak ada transaksi yang tercatat di sumber data, biasanya karena saham sedang disuspensi.`,
+    );
+  }
+  if (value20 !== null && value20 < THIN_TRADING_VALUE) {
+    notes.push(
+      `Saham ini jarang ditransaksikan: rata-rata nilai transaksi 20 hari terakhir hanya Rp${formatCompact(value20)} per hari. Harga bisa melompat dengan sedikit transaksi, jadi indikator dan hasil backtest mudah menyesatkan.`,
+    );
+  }
+  if (stock.board === "Pemantauan Khusus") {
+    notes.push(
+      "Saham ini ada di Papan Pemantauan Khusus BEI, yaitu papan untuk saham dengan kondisi tertentu seperti likuiditas sangat rendah atau masalah keuangan. Periksa pengumuman BEI sebelum mengambil keputusan.",
+    );
+  }
+  if (notes.length === 0) return null;
+  return (
+    <div className="mt-4 max-w-prose border-y-2 border-ink py-3">
+      <p className="font-semibold">Perhatikan sebelum membaca grafik</p>
+      {notes.map((n) => (
+        <p key={n} className="mt-1 text-sm">
+          {n}
+        </p>
+      ))}
+    </div>
   );
 }
 

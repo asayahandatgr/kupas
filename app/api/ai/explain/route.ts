@@ -18,6 +18,7 @@ const bodySchema = z.object({
 });
 
 const AI_DOWN = "Penjelasan AI sedang tidak tersedia. Coba lagi beberapa saat lagi.";
+const DEFAULT_DAILY_LIMIT = 400;
 
 export async function POST(request: Request) {
   const parsed = bodySchema.safeParse(await readJson(request));
@@ -42,6 +43,19 @@ export async function POST(request: Request) {
 
   const ai = getGemini();
   if (!ai) return apiError(503, "AI_UNAVAILABLE", AI_DOWN);
+
+  // Batas global per hari (zona WIB), supaya kuota gratis Gemini tidak habis oleh ratusan saham.
+  const limit = Number(process.env.AI_DAILY_LIMIT) || DEFAULT_DAILY_LIMIT;
+  const today = new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
+  const { data: allowed, error: quotaError } = await client.rpc("take_ai_quota", { p_date: today, p_limit: limit });
+  if (quotaError) return apiError(503, "AI_UNAVAILABLE", AI_DOWN);
+  if (!allowed) {
+    return apiError(
+      429,
+      "AI_UNAVAILABLE",
+      "Kuota penjelasan baru untuk hari ini sudah habis. Coba lagi besok, atau buka saham lain yang penjelasannya sudah tersedia.",
+    );
+  }
 
   let stream: AsyncGenerator<{ text?: string }>;
   try {

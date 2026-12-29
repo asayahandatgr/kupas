@@ -18,12 +18,12 @@ export default function HomePage() {
             Sebelum ikut beli saham, <span className="stabilo">kupas dulu grafiknya.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg">
-            Banyak investor pemula membeli saham karena ramai dibicarakan. Kupas menjelaskan kondisi 45 saham LQ45
-            dalam bahasa sehari-hari, lalu membantu kamu menguji strategi beli-jual di data harga masa lalu.
+            Banyak investor pemula membeli saham karena ramai dibicarakan. Kupas menjelaskan kondisi saham-saham di Bursa
+            Efek Indonesia dalam bahasa sehari-hari, lalu membantu kamu menguji strategi beli-jual di data harga masa lalu.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/saham" className="btn btn-primary">
-              Lihat 45 saham LQ45
+              Lihat daftar saham
             </Link>
             <Link href="/backtest" className="btn btn-secondary">
               Uji strategi di backtest

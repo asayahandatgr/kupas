@@ -1,6 +1,6 @@
 # Kupas
 
-Website analisis saham LQ45 untuk investor ritel pemula. Kupas menampilkan grafik dengan indikator teknikal, menjelaskan kondisi saham dalam bahasa sehari-hari lewat AI, dan menguji strategi trading dengan data harga masa lalu.
+Website analisis saham Bursa Efek Indonesia untuk investor ritel pemula. Kupas menampilkan grafik dengan indikator teknikal, menjelaskan kondisi saham dalam bahasa sehari-hari lewat AI, dan menguji strategi trading dengan data harga masa lalu.
 
 > Kupas adalah alat analisis dan edukasi, bukan rekomendasi investasi.
 
@@ -24,7 +24,7 @@ Tangkapan layar diambil dari build produksi lokal dengan data asli per 29 Desemb
 
 ## Fitur
 
-- **Daftar saham LQ45** (`/saham`): harga terakhir, perubahan harian, grafik mini 1 bulan, RSI 14. Bisa dicari dan diurutkan.
+- **Daftar saham BEI** (`/saham`): 917 dari 945 saham tercatat (sisanya tidak punya data di sumber harga). Harga terakhir, perubahan harian, grafik mini 1 bulan, nilai transaksi rata-rata, dan RSI 14. Bisa dicari, disaring per sektor atau LQ45, dan diurutkan.
 - **Detail saham** (`/saham/[kode]`): grafik candlestick dan volume, rentang 1 bulan sampai 5 tahun, indikator SMA 20/50/200, Bollinger Bands, RSI 14, dan MACD 12/26/9, plus statistik ringkas.
 - **Penjelasan AI**: 3 sampai 5 paragraf bahasa sehari-hari, tampil bertahap (streaming), disimpan per saham per tanggal data sehingga pengunjung berikutnya langsung membacanya.
 - **Backtest** (`/backtest`): strategi MA Cross dan RSI, pembelian per lot, biaya broker, dibandingkan dengan beli lalu simpan. Hasilnya punya link sendiri (`/backtest/[id]`) dengan metadata Open Graph.
@@ -60,7 +60,7 @@ Spesifikasi lengkap ada di [`requirements.md`](requirements.md), [`design.md`](d
 2. **AI tidak menghitung angka.** Server menghitung semua indikator, lalu AI hanya menerima angka dalam JSON dan menceritakannya. Kalimat disclaimer di akhir penjelasan ditambahkan server, bukan diserahkan ke model.
 3. **Tidak ada look-ahead bias.** Sinyal backtest memakai harga penutupan hari ke-t, transaksi dijalankan di harga pembukaan hari ke-t+1. Indikator memakai 1 tahun data pemanasan sebelum tanggal mulai, karena itu data disimpan 10 tahun. Aturan ini punya unit test sendiri.
 4. **Cron idempoten.** Upsert memakai primary key `(ticker, date)`, jadi cron yang jalan dua kali atau di hari libur tetap menghasilkan data yang sama. Kalau harga lama berbeda lebih dari 1% dari Yahoo (tanda stock split), data 10 tahun saham itu diambil ulang.
-5. **Kuota AI dijaga oleh cache, bukan login.** Penjelasan dibuat paling banyak sekali per saham per tanggal data, sekitar 45 panggilan per hari. Angka itu masih di bawah kuota gratis Gemini Flash-Lite, jadi versi ini tidak butuh akun pengguna.
+5. **Kuota AI dijaga cache dan batas harian, bukan login.** Penjelasan dibuat paling banyak sekali per saham per tanggal data dan disimpan untuk semua pengunjung. Karena sahamnya ratusan, ada juga batas penjelasan baru per hari untuk seluruh website (default 400) supaya tetap di dalam kuota gratis Gemini Flash-Lite.
 6. **Semua di Next.js.** Frontend dan backend satu proyek di Vercel Hobby, tanpa server terpisah. Semua tabel memakai Row Level Security: browser hanya bisa membaca, penulisan hanya lewat service role key di server.
 7. **Indikator ditulis sendiri.** SMA, EMA, RSI Wilder, MACD, dan Bollinger Bands ada di `lib/indicators/` sebagai fungsi murni dan diuji dengan nilai acuan hitungan manual.
 
@@ -73,7 +73,7 @@ npm install
 npx supabase start          # Supabase lokal, catat URL dan key yang tampil
 npx supabase migration up   # buat tabel dan RLS
 cp .env.example .env.local  # isi URL, key, CRON_SECRET, dan GEMINI_API_KEY
-npm run backfill            # isi daftar LQ45 dan data 10 tahun (sekitar 1 menit)
+npm run backfill            # isi daftar saham BEI, data 10 tahun LQ45 dan 5 tahun saham lain (sekitar 4 menit)
 npm run dev                 # http://localhost:3000
 ```
 
@@ -85,7 +85,8 @@ Perintah lain:
 | `npm run lint` | ESLint |
 | `npm run typecheck` | Generate tipe rute Next.js lalu `tsc --noEmit` |
 | `npm run update-prices` | Pembaruan harian dari laptop, cadangan kalau Yahoo memblokir IP Vercel |
-| `npm run backfill -- BBCA` | Ambil ulang data 10 tahun untuk saham tertentu |
+| `npm run backfill -- BBCA` | Ambil ulang data penuh untuk saham tertentu |
+| `npm run backfill -- --missing` | Ambil data untuk saham yang belum punya data, misalnya setelah memperbarui `data/stocks.json` |
 
 Memanggil cron secara manual:
 
@@ -98,7 +99,7 @@ curl -H "Authorization: Bearer $CRON_SECRET" http://localhost:3000/api/cron/dail
 1. Buat project Supabase, lalu jalankan `npx supabase link` dan `npx supabase db push` untuk membuat tabel.
 2. Import repository ini di Vercel. Isi environment variables sesuai `.env.example`, dengan `NEXT_PUBLIC_SITE_URL` berisi domain Vercel.
 3. Isi `.env.local` dengan URL dan key project Supabase production, lalu jalankan `npm run backfill`.
-4. Panggil `/api/cron/daily-prices` sekali dengan header `Authorization`, lalu cek log di dashboard Vercel. Jadwal cron sudah ada di `vercel.json`.
+4. Panggil `/api/cron/daily-prices/0` sampai `/3` sekali dengan header `Authorization`, lalu cek log di dashboard Vercel. Empat jadwal cron (satu per giliran) sudah ada di `vercel.json`.
 
 ## Disclaimer
 
