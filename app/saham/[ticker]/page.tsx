@@ -10,7 +10,7 @@ import { Change } from "@/components/stock/change";
 import { StockStats } from "@/components/stock/stock-stats";
 import { explainKey, readAiCache } from "@/lib/ai/cache";
 import { getChartBars, getStock } from "@/lib/data/queries";
-import { formatRupiah } from "@/lib/format";
+import { formatDate, formatRupiah } from "@/lib/format";
 
 const TICKER_RE = /^[A-Z]{4}$/;
 
@@ -60,12 +60,12 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
         </div>
         {s && (
           <div className="sm:text-right">
-            <p className="text-sm text-ink-soft">Harga terakhir</p>
+            <p className="text-sm text-ink-soft">Harga penutupan {formatDate(s.date, true)}</p>
             <p className="mt-1 text-3xl font-semibold sm:text-4xl">
               <span className="stabilo num">{formatRupiah(s.close)}</span>
             </p>
             <p className="mt-1">
-              <Change value={s.change_1d_pct} /> <span className="text-sm text-ink-soft">hari ini</span>
+              <Change value={s.change_1d_pct} /> <span className="text-sm text-ink-soft">dari penutupan sebelumnya</span>
             </p>
           </div>
         )}
