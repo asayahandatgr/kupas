@@ -87,7 +87,7 @@ Spesifikasi lengkap fitur-fitur ini ada di `arsip/rencana-6-hari/`.
 ```
 
 Prinsip penting:
-- **Yahoo Finance hanya dipanggil oleh cron dan script backfill.** Halaman website selalu membaca dari database sendiri, karena endpoint Yahoo tidak resmi dan bisa berubah atau diblokir.
+- **Yahoo Finance hanya dipanggil oleh server.** Data harian dibaca dari database sendiri, karena endpoint Yahoo tidak resmi dan bisa berubah atau diblokir. Satu-satunya pengecualian adalah harga sementara selama jam bursa (bagian 20), yang disimpan sementara 60 detik di server.
 - **AI tidak pernah menghitung angka.** Semua angka dihitung di server, lalu AI hanya menjelaskan angka yang diberikan. Ini mencegah AI mengarang angka.
 - **Tanpa login.** Semua tabel hanya ditulis server lewat service role key. Browser hanya membaca data publik.
 
@@ -369,6 +369,8 @@ Grafik di `/saham/[ticker]` memuat data 5 tahun plus 200 hari bursa pemanasan se
 | GET | `/api/cron/daily-prices` | Update data harian | `CRON_SECRET` |
 | POST | `/api/backtest` | Jalankan backtest, simpan hasil, kembalikan `{ id }` | Validasi Zod |
 | POST | `/api/ai/explain` | Penjelasan saham (streaming), cache dicek dulu | Validasi Zod, cache |
+| GET | `/api/live` | Harga sementara semua saham LQ45 (bagian 20) | Cache 60 detik |
+| GET | `/api/live/[ticker]` | Harga sementara satu saham (bagian 20) | Validasi kode, cache 60 detik |
 
 Data harga untuk grafik dibaca langsung oleh Server Component, jadi tidak perlu endpoint terpisah.
 
@@ -536,3 +538,28 @@ Palet inti: kertas dan tinta, ditambah stabilo sebagai aksen. Hijau dan merah ad
 - Gerak: hanya transisi hover dan fokus (MOTION 1). Tidak ada animasi berulang.
 - Tema terang tetap, tanpa mode gelap. Alasannya identitas kertas koran dan produk yang berbasis bacaan. Ini juga mengikuti pemotongan cakupan di bagian 2.
 - Logo berupa nama "Kupas" dalam Newsreader, sampai ada logo resmi.
+
+---
+
+## 20. Harga sementara selama jam bursa
+
+Harga realtime BEI butuh lisensi berbayar. Kupas memakai pilihan gratis terdekat: harga dari Yahoo Finance yang, menurut [daftar bursa Yahoo](https://help.yahoo.com/kb/SLN2310.html), tertunda 10 menit untuk saham BEI (`.JK`).
+
+### Alur
+1. `GET /api/live` (semua LQ45, untuk `/saham`) memakai endpoint spark Yahoo, 15 saham per request.
+2. `GET /api/live/[ticker]` (halaman detail) memakai endpoint chart `range=1d&interval=5m` untuk harga, open/high/low hari ini, dan volume.
+3. Hasil disimpan 60 detik lewat `"use cache"` (`lib/data/live-cache.ts`), ditambah header `Cache-Control: public, s-maxage=60` untuk CDN Vercel.
+4. Browser (`components/live/use-live-quotes.ts`) mengambil sekali saat halaman dibuka, lalu setiap 60 detik selama jam bursa. Di luar jam bursa dan saat tab tidak terlihat, browser tidak memanggil server.
+5. Harga sementara dipakai kalau bursa sedang buka, atau kalau tanggalnya lebih baru dari data penutupan di database (antara bursa tutup dan cron pukul 17.00 WIB).
+6. Bursa dianggap buka kalau jam WIB berada di 08.55–16.30 hari kerja **dan** harga terakhir dari hari ini. Aturan kedua menangani hari libur bursa.
+
+### Yang tidak berubah
+- Tabel `daily_prices` dan `stock_snapshots` hanya ditulis cron.
+- Indikator, statistik, penjelasan AI, dan backtest memakai harga penutupan.
+- Candle hari ini di grafik hanya ditimpa di browser dengan `series.update()`, tanpa membangun ulang grafik, sehingga zoom pengguna tidak hilang.
+
+### Risiko
+| Risiko | Penanganan |
+|---|---|
+| Yahoo memblokir karena request bertambah | Maksimal sekitar 4 request per menit selama jam bursa (3 batch spark + detail yang sedang dibuka), berkat cache 60 detik. Kalau gagal, halaman tetap menampilkan harga penutupan. |
+| Pengguna mengira harga ini realtime | Label jam data dan "tertunda sekitar 10 menit" selalu tampil di samping harga. |

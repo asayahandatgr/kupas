@@ -4,7 +4,9 @@ import Link from "next/link";
 import { useId, useMemo, useState } from "react";
 import { Sparkline } from "@/components/charts/sparkline";
 import { Change } from "@/components/stock/change";
+import { useLiveQuotes } from "@/components/live/use-live-quotes";
 import { formatNumber, formatRupiah } from "@/lib/format";
+import { isLiveNewer, liveLabel, type LiveQuote } from "@/lib/live";
 import { rsiZone } from "@/lib/rsi-zone";
 
 export type StockRow = {
@@ -27,10 +29,37 @@ const COLUMNS: { key: SortKey; label: string; numeric: boolean }[] = [
   { key: "rsi14", label: "RSI 14", numeric: true },
 ];
 
-export function StockTable({ rows, emptyHint }: { rows: StockRow[]; emptyHint?: string }) {
+export function StockTable({
+  rows: baseRows,
+  emptyHint,
+  closeDate = null,
+  live: liveEnabled = false,
+}: {
+  rows: StockRow[];
+  emptyHint?: string;
+  closeDate?: string | null;
+  live?: boolean;
+}) {
   const searchId = useId();
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<Sort>({ key: "ticker", dir: "asc" });
+  const { quotes } = useLiveQuotes(liveEnabled ? "/api/live" : "");
+
+  // Selama jam bursa, harga dan perubahan 1 hari diganti harga sementara (tertunda sekitar 10 menit).
+  const { rows, liveInfo } = useMemo(() => {
+    let latest: LiveQuote | null = null;
+    const merged: StockRow[] = [];
+    for (const r of baseRows) {
+      const q = quotes.get(r.ticker);
+      if (!isLiveNewer(q, closeDate)) {
+        merged.push(r);
+        continue;
+      }
+      if (!latest || q.time > latest.time) latest = q;
+      merged.push({ ...r, close: q.price, change1d: q.changePct });
+    }
+    return { rows: merged, liveInfo: latest };
+  }, [baseRows, quotes, closeDate]);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -79,6 +108,13 @@ export function StockTable({ rows, emptyHint }: { rows: StockRow[]; emptyHint?: 
           {sort.dir === "asc" ? "naik" : "turun"}
         </p>
       </div>
+
+      {liveInfo && (
+        <p className="mt-4 text-sm">
+          <span className="font-semibold">{liveInfo.marketOpen ? "Bursa buka." : "Sesi hari ini selesai."}</span>{" "}
+          <span className="text-ink-soft">{liveLabel(liveInfo)}. RSI tetap memakai harga penutupan.</span>
+        </p>
+      )}
 
       <div className="mt-4 overflow-x-auto border-t-2 border-ink">
         <table className="w-full min-w-[18rem] border-collapse text-left">

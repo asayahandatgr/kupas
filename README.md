@@ -29,6 +29,7 @@ Tangkapan layar diambil dari build produksi lokal dengan data asli per 29 Desemb
 - **Penjelasan AI**: 3 sampai 5 paragraf bahasa sehari-hari, tampil bertahap (streaming), disimpan per saham per tanggal data sehingga pengunjung berikutnya langsung membacanya.
 - **Backtest** (`/backtest`): strategi MA Cross dan RSI, pembelian per lot, biaya broker, dibandingkan dengan beli lalu simpan. Hasilnya punya link sendiri (`/backtest/[id]`) dengan metadata Open Graph.
 - **Pembaruan otomatis**: cron harian pukul 17.00 WIB mengambil data terbaru dan menyegarkan cache halaman.
+- **Harga sementara selama jam bursa**: harga di `/saham` dan halaman detail, termasuk candle hari ini, diperbarui setiap menit dari Yahoo Finance. Datanya tertunda sekitar 10 menit dan selalu diberi label jam. Harga realtime BEI butuh lisensi berbayar, jadi Kupas memakai pilihan gratis terdekat.
 
 ## Arsitektur
 
@@ -55,7 +56,7 @@ Spesifikasi lengkap ada di [`requirements.md`](requirements.md), [`design.md`](d
 
 ## Keputusan teknis
 
-1. **Yahoo Finance hanya dipanggil oleh cron dan script.** Endpoint-nya tidak resmi dan bisa berubah atau diblokir. Halaman website selalu membaca database sendiri, jadi kalau Yahoo bermasalah website tetap jalan dengan data terakhir.
+1. **Data harian dari database sendiri.** Endpoint Yahoo tidak resmi dan bisa berubah atau diblokir, jadi data harian hanya diambil oleh cron dan disimpan. Kalau Yahoo bermasalah, website tetap jalan dengan data terakhir. Harga sementara selama jam bursa diambil server dan disimpan 60 detik, supaya Yahoo dipanggil paling banyak sekitar 4 kali per menit seramai apa pun pengunjungnya.
 2. **AI tidak menghitung angka.** Server menghitung semua indikator, lalu AI hanya menerima angka dalam JSON dan menceritakannya. Kalimat disclaimer di akhir penjelasan ditambahkan server, bukan diserahkan ke model.
 3. **Tidak ada look-ahead bias.** Sinyal backtest memakai harga penutupan hari ke-t, transaksi dijalankan di harga pembukaan hari ke-t+1. Indikator memakai 1 tahun data pemanasan sebelum tanggal mulai, karena itu data disimpan 10 tahun. Aturan ini punya unit test sendiri.
 4. **Cron idempoten.** Upsert memakai primary key `(ticker, date)`, jadi cron yang jalan dua kali atau di hari libur tetap menghasilkan data yang sama. Kalau harga lama berbeda lebih dari 1% dari Yahoo (tanda stock split), data 10 tahun saham itu diambil ulang.

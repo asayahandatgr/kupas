@@ -31,7 +31,7 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 4. KETIKA pengambilan data satu saham gagal, MAKA sistem HARUS tetap memproses saham lainnya dan mencatat saham yang gagal.
 5. KETIKA harga penutupan dari sumber data berbeda lebih dari 1% dengan data tersimpan untuk tanggal yang sama, MAKA sistem HARUS mengambil ulang seluruh data 10 tahun saham tersebut (penanganan stock split).
 6. Endpoint pembaruan HARUS menolak request tanpa `CRON_SECRET` yang valid.
-7. Halaman website HARUS membaca data dari database sendiri, tidak langsung dari Yahoo Finance.
+7. Halaman website HARUS membaca data harian dari database sendiri, tidak langsung dari Yahoo Finance. Pengecualiannya hanya harga sementara selama jam bursa (Requirement 12), yang diambil server dari Yahoo dan disimpan sementara 60 detik.
 8. Setiap halaman yang menampilkan harga HARUS menampilkan tanggal data.
 9. KETIKA saham keluar dari LQ45, MAKA sistem HARUS tetap memperbarui datanya dan mempertahankan halaman detailnya dan link backtest yang memakainya, tetapi tidak menampilkannya di daftar saham (`/saham`).
 
@@ -143,3 +143,17 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 2. Mesin backtest HARUS punya unit test untuk: eksekusi di harga pembukaan hari berikutnya, pembelian per lot, biaya transaksi, dan perhitungan penurunan terdalam.
 3. GitHub Actions HARUS menjalankan lint, typecheck, dan test di setiap push dan pull request.
 4. README HARUS berisi: masalah, demo, fitur, diagram arsitektur, keputusan teknis, cara menjalankan, dan disclaimer.
+
+## Requirement 12: Harga sementara selama jam bursa
+
+**User story:** Sebagai pengguna, saya ingin melihat harga bergerak selama jam bursa tanpa harus menunggu sore, supaya saya tahu kondisi saham hari ini.
+
+### Kriteria penerimaan
+1. Selama jam bursa (Senin–Jumat, sekitar 09.00–16.15 WIB), halaman `/saham` dan `/saham/[ticker]` HARUS memperbarui harga dan perubahan 1 hari secara otomatis setiap 60 detik, tanpa memuat ulang halaman.
+2. Grafik di halaman detail HARUS menampilkan candle hari ini dari harga sementara.
+3. Setiap harga sementara HARUS diberi label jam datanya dan keterangan "tertunda sekitar 10 menit". Harga penutupan terakhir tetap ditampilkan sebagai pembanding di halaman detail.
+4. Indikator, statistik, penjelasan AI, dan backtest HARUS tetap memakai harga penutupan dari database.
+5. Server HARUS menyimpan harga sementara paling lama 60 detik, sehingga Yahoo dipanggil paling banyak sekali per menit per permintaan yang sama.
+6. Browser HARUS berhenti meminta harga sementara di luar jam bursa dan saat tab tidak terlihat.
+7. KETIKA harga sementara gagal diambil, MAKA halaman HARUS tetap menampilkan harga penutupan tanpa rusak.
+8. Di hari libur bursa, harga terakhir yang bukan dari hari ini TIDAK BOLEH ditandai sebagai harga sementara.

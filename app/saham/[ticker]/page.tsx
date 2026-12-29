@@ -6,11 +6,11 @@ import { Suspense } from "react";
 import { AiExplainPanel } from "@/components/ai/ai-explain-panel";
 import { CandlestickChart } from "@/components/charts/candlestick-chart";
 import { DataDate } from "@/components/data-date";
-import { Change } from "@/components/stock/change";
+import { LivePrice } from "@/components/live/live-price";
+import { LiveQuoteProvider } from "@/components/live/live-quote-context";
 import { StockStats } from "@/components/stock/stock-stats";
 import { explainKey, readAiCache } from "@/lib/ai/cache";
 import { getChartBars, getStock } from "@/lib/data/queries";
-import { formatDate, formatRupiah } from "@/lib/format";
 
 const TICKER_RE = /^[A-Z]{4}$/;
 
@@ -48,6 +48,7 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
   const bars = s ? await getChartBars(ticker, s.date) : [];
 
   return (
+    <LiveQuoteProvider ticker={stock.ticker}>
     <article className="mt-3">
       <header className="grid gap-4 border-b border-ink pb-5 sm:grid-cols-[1fr_auto] sm:items-end">
         <div>
@@ -58,21 +59,15 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
           <h1 className="mt-1 text-4xl sm:text-5xl">{stock.ticker}</h1>
           <p className="mt-1 text-lg">{stock.name}</p>
         </div>
-        {s && (
-          <div className="sm:text-right">
-            <p className="text-sm text-ink-soft">Harga penutupan {formatDate(s.date, true)}</p>
-            <p className="mt-1 text-3xl font-semibold sm:text-4xl">
-              <span className="stabilo num">{formatRupiah(s.close)}</span>
-            </p>
-            <p className="mt-1">
-              <Change value={s.change_1d_pct} /> <span className="text-sm text-ink-soft">dari penutupan sebelumnya</span>
-            </p>
-          </div>
-        )}
+        {s && <LivePrice close={s.close} changePct={s.change_1d_pct} closeDate={s.date} />}
       </header>
 
       <div className="mt-3">
         <DataDate date={s?.date ?? null} />
+        <p className="mt-1 max-w-prose text-sm text-ink-soft">
+          Selama jam bursa, harga di atas dan candle terakhir diperbarui setiap menit dengan harga sementara dari Yahoo
+          Finance, tertunda sekitar 10 menit. Indikator, statistik, penjelasan, dan backtest memakai harga penutupan.
+        </p>
       </div>
 
       <div className="mt-6">
@@ -98,6 +93,7 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
         </div>
       )}
     </article>
+    </LiveQuoteProvider>
   );
 }
 

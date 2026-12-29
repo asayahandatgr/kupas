@@ -42,7 +42,7 @@ async function StockList() {
         <DataDate date={dataDate} />
       </div>
       <div className="mt-6">
-        <StockTable rows={rows} />
+        <StockTable rows={rows} closeDate={dataDate} live />
       </div>
     </>
   );

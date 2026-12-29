@@ -50,9 +50,11 @@ export default function TentangPage() {
               dengan dividen.
             </p>
             <p className="mt-3">
-              Data diperbarui otomatis setiap hari bursa sekitar pukul 17.00 WIB, setelah bursa tutup. Kupas tidak
-              menampilkan harga realtime. Setiap halaman mencantumkan tanggal data yang dipakai. Kalau sumber data
-              sedang bermasalah, Kupas tetap menampilkan data terakhir yang tersimpan.
+              Data diperbarui otomatis setiap hari bursa sekitar pukul 17.00 WIB, setelah bursa tutup. Selama jam bursa,
+              harga terakhir dan perubahan harian ikut diperbarui setiap menit dengan harga sementara dari Yahoo Finance,
+              yang tertunda sekitar 10 menit. Kupas tidak menampilkan harga realtime, karena harga realtime Bursa Efek
+              Indonesia butuh lisensi berbayar. Indikator, statistik, penjelasan, dan backtest selalu memakai harga
+              penutupan. Kalau sumber data sedang bermasalah, Kupas tetap menampilkan data terakhir yang tersimpan.
             </p>
             <p className="mt-3">
               Grafik memakai{" "}

@@ -8,13 +8,30 @@ import {
   LineSeries,
   LineStyle,
   type IChartApi,
+  type ISeriesApi,
   type Time,
 } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useLiveQuote } from "@/components/live/live-quote-context";
 import type { Bar } from "@/lib/backtest/types";
 import { addDays } from "@/lib/backtest/schema";
 import { bollinger, macd, rsi, sma, type Series } from "@/lib/indicators";
 import { formatNumber } from "@/lib/format";
+import { isLiveNewer } from "@/lib/live";
+
+type LiveBar = { time: Time; open: number; high: number; low: number; close: number; volume: number };
+
+function applyLiveBar(
+  s: { candles: ISeriesApi<"Candlestick">; volume: ISeriesApi<"Histogram"> },
+  bar: LiveBar,
+) {
+  s.candles.update({ time: bar.time, open: bar.open, high: bar.high, low: bar.low, close: bar.close });
+  s.volume.update({
+    time: bar.time,
+    value: bar.volume,
+    color: bar.close >= bar.open ? "rgba(23,102,63,0.28)" : "rgba(180,35,24,0.28)",
+  });
+}
 
 const RANGES = [
   { key: "1m", label: "1 bln", days: 31 },
@@ -51,6 +68,29 @@ export function CandlestickChart({ bars, ticker }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const [range, setRange] = useState<RangeKey>("1y");
   const [active, setActive] = useState<Set<IndicatorKey>>(() => new Set(["sma20", "sma50"]));
+
+  // Candle hari ini dari harga sementara (tertunda sekitar 10 menit), kalau bursa sedang buka.
+  const { quote } = useLiveQuote();
+  const lastDate = bars.length ? bars[bars.length - 1].date : null;
+  const liveBar = useMemo<LiveBar | null>(() => {
+    if (!isLiveNewer(quote, lastDate) || quote.dayOpen === null) return null;
+    return {
+      time: quote.date as Time,
+      open: quote.dayOpen,
+      high: Math.max(quote.dayHigh ?? quote.price, quote.price),
+      low: Math.min(quote.dayLow ?? quote.price, quote.price),
+      close: quote.price,
+      volume: quote.volume ?? 0,
+    };
+  }, [quote, lastDate]);
+  const liveBarRef = useRef<LiveBar | null>(null);
+  const seriesRef = useRef<{ candles: ISeriesApi<"Candlestick">; volume: ISeriesApi<"Histogram"> } | null>(null);
+
+  useEffect(() => {
+    liveBarRef.current = liveBar;
+    const s = seriesRef.current;
+    if (s && liveBar) applyLiveBar(s, liveBar);
+  }, [liveBar]);
 
   const computed = useMemo(() => {
     const closes = bars.map((b) => b.close);
@@ -166,13 +206,20 @@ export function CandlestickChart({ bars, ticker }: Props) {
     panes[0]?.setStretchFactor(3);
     for (let i = 1; i < panes.length; i++) panes[i].setStretchFactor(1);
 
-    const last = bars[bars.length - 1].date;
+    seriesRef.current = { candles, volume };
+    const pendingLive = liveBarRef.current;
+    if (pendingLive) applyLiveBar(seriesRef.current, pendingLive);
+
+    const last = pendingLive ? (pendingLive.time as string) : bars[bars.length - 1].date;
     const days = RANGES.find((r) => r.key === range)!.days;
     const from = addDays(last, -days);
     const firstVisible = bars.find((b) => b.date >= from)?.date ?? bars[0].date;
     chart.timeScale().setVisibleRange({ from: firstVisible as Time, to: last as Time });
 
-    return () => chart.remove();
+    return () => {
+      seriesRef.current = null;
+      chart.remove();
+    };
   }, [bars, computed, active, range]);
 
   function toggle(key: IndicatorKey) {
@@ -228,6 +275,7 @@ export function CandlestickChart({ bars, ticker }: Props) {
           TradingView Lightweight Charts
         </a>
         . Geser grafik ke kiri untuk melihat data lebih lama.
+        {liveBar && " Candle terakhir memakai harga sementara hari ini dan belum masuk ke perhitungan indikator."}
       </p>
 
       <fieldset className="mt-5">

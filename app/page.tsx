@@ -45,7 +45,8 @@ export default function HomePage() {
         <div className="max-w-prose space-y-3">
           <p>
             Kupas tidak memberi sinyal beli atau jual, tidak menebak harga besok, dan tidak menampilkan harga
-            realtime. Data diperbarui sekali sehari setelah bursa tutup.
+            realtime. Selama jam bursa harga diperbarui setiap menit dengan jeda sekitar 10 menit, dan data harian
+            disimpan setelah bursa tutup.
           </p>
           <p className="text-ink-soft">
             Kupas adalah alat analisis dan edukasi, bukan rekomendasi investasi. Keputusan dan risikonya tetap ada di
