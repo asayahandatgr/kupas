@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kupas
 
-## Getting Started
+Website analisis saham LQ45 untuk investor ritel pemula. Kupas menampilkan grafik dengan indikator teknikal, menjelaskan kondisi saham dalam bahasa sehari-hari lewat AI, dan menguji strategi trading dengan data harga masa lalu.
 
-First, run the development server:
+> Kupas adalah alat analisis dan edukasi, bukan rekomendasi investasi.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Masalah
+
+Banyak investor pemula membeli saham karena ramai dibicarakan. Aplikasi analisis yang ada penuh istilah teknis, dan pemula tidak punya cara mudah untuk mengecek apakah sebuah strategi pernah berhasil di masa lalu.
+
+## Demo
+
+Demo live: `[LINK DEMO, diisi setelah deploy ke Vercel]`
+
+| Beranda | Detail saham |
+|---|---|
+| ![Beranda Kupas](docs/screenshots/beranda.png) | ![Detail saham BBCA](docs/screenshots/detail-saham.png) |
+
+| Hasil backtest | Detail saham di HP (360 px) |
+|---|---|
+| ![Hasil backtest MA Cross](docs/screenshots/hasil-backtest.png) | ![Detail saham di HP](docs/screenshots/detail-saham-hp.png) |
+
+Tangkapan layar diambil dari build produksi lokal dengan data asli per 29 Desember 2026.
+
+## Fitur
+
+- **Daftar saham LQ45** (`/saham`): harga terakhir, perubahan harian, grafik mini 1 bulan, RSI 14. Bisa dicari dan diurutkan.
+- **Detail saham** (`/saham/[kode]`): grafik candlestick dan volume, rentang 1 bulan sampai 5 tahun, indikator SMA 20/50/200, Bollinger Bands, RSI 14, dan MACD 12/26/9, plus statistik ringkas.
+- **Penjelasan AI**: 3 sampai 5 paragraf bahasa sehari-hari, tampil bertahap (streaming), disimpan per saham per tanggal data sehingga pengunjung berikutnya langsung membacanya.
+- **Backtest** (`/backtest`): strategi MA Cross dan RSI, pembelian per lot, biaya broker, dibandingkan dengan beli lalu simpan. Hasilnya punya link sendiri (`/backtest/[id]`) dengan metadata Open Graph.
+- **Pembaruan otomatis**: cron harian pukul 17.00 WIB mengambil data terbaru dan menyegarkan cache halaman.
+
+## Arsitektur
+
+```
+                       ┌────────────────────────────┐
+  Yahoo Finance  ───►  │ /api/cron/daily-prices     │  Vercel Cron, 17.00 WIB, Senin–Jumat
+  (tidak resmi)        │  ambil 1 bulan terakhir    │
+                       │  upsert daily_prices       │
+                       │  hitung stock_snapshots    │
+                       │  revalidateTag("prices")   │
+                       └─────────────┬──────────────┘
+                                     ▼
+                       ┌────────────────────────────┐
+                       │ Supabase PostgreSQL + RLS  │
+                       └─────────────┬──────────────┘
+                                     ▼
+  Browser  ◄──────►  Next.js 16 (Cache Components, Route Handlers)
+                                     │
+                                     ▼
+                         Gemini API (Flash-Lite)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Spesifikasi lengkap ada di [`requirements.md`](requirements.md), [`design.md`](design.md), dan [`tasks.md`](tasks.md).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Keputusan teknis
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Yahoo Finance hanya dipanggil oleh cron dan script.** Endpoint-nya tidak resmi dan bisa berubah atau diblokir. Halaman website selalu membaca database sendiri, jadi kalau Yahoo bermasalah website tetap jalan dengan data terakhir.
+2. **AI tidak menghitung angka.** Server menghitung semua indikator, lalu AI hanya menerima angka dalam JSON dan menceritakannya. Kalimat disclaimer di akhir penjelasan ditambahkan server, bukan diserahkan ke model.
+3. **Tidak ada look-ahead bias.** Sinyal backtest memakai harga penutupan hari ke-t, transaksi dijalankan di harga pembukaan hari ke-t+1. Indikator memakai 1 tahun data pemanasan sebelum tanggal mulai, karena itu data disimpan 10 tahun. Aturan ini punya unit test sendiri.
+4. **Cron idempoten.** Upsert memakai primary key `(ticker, date)`, jadi cron yang jalan dua kali atau di hari libur tetap menghasilkan data yang sama. Kalau harga lama berbeda lebih dari 1% dari Yahoo (tanda stock split), data 10 tahun saham itu diambil ulang.
+5. **Kuota AI dijaga oleh cache, bukan login.** Penjelasan dibuat paling banyak sekali per saham per tanggal data, sekitar 45 panggilan per hari. Angka itu masih di bawah kuota gratis Gemini Flash-Lite, jadi versi ini tidak butuh akun pengguna.
+6. **Semua di Next.js.** Frontend dan backend satu proyek di Vercel Hobby, tanpa server terpisah. Semua tabel memakai Row Level Security: browser hanya bisa membaca, penulisan hanya lewat service role key di server.
+7. **Indikator ditulis sendiri.** SMA, EMA, RSI Wilder, MACD, dan Bollinger Bands ada di `lib/indicators/` sebagai fungsi murni dan diuji dengan nilai acuan hitungan manual.
 
-## Learn More
+## Cara menjalankan
 
-To learn more about Next.js, take a look at the following resources:
+Kebutuhan: Node.js 22, Docker (untuk Supabase lokal).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+npx supabase start          # Supabase lokal, catat URL dan key yang tampil
+npx supabase migration up   # buat tabel dan RLS
+cp .env.example .env.local  # isi URL, key, CRON_SECRET, dan GEMINI_API_KEY
+npm run backfill            # isi daftar LQ45 dan data 10 tahun (sekitar 1 menit)
+npm run dev                 # http://localhost:3000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Perintah lain:
 
-## Deploy on Vercel
+| Perintah | Fungsi |
+|---|---|
+| `npm test` | Unit test indikator, mesin backtest, validasi, format angka |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | Generate tipe rute Next.js lalu `tsc --noEmit` |
+| `npm run update-prices` | Pembaruan harian dari laptop, cadangan kalau Yahoo memblokir IP Vercel |
+| `npm run backfill -- BBCA` | Ambil ulang data 10 tahun untuk saham tertentu |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Memanggil cron secara manual:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+curl -H "Authorization: Bearer $CRON_SECRET" http://localhost:3000/api/cron/daily-prices
+```
+
+### Deploy ke Vercel
+
+1. Buat project Supabase, lalu jalankan `npx supabase link` dan `npx supabase db push` untuk membuat tabel.
+2. Import repository ini di Vercel. Isi environment variables sesuai `.env.example`, dengan `NEXT_PUBLIC_SITE_URL` berisi domain Vercel.
+3. Isi `.env.local` dengan URL dan key project Supabase production, lalu jalankan `npm run backfill`.
+4. Panggil `/api/cron/daily-prices` sekali dengan header `Authorization`, lalu cek log di dashboard Vercel. Jadwal cron sudah ada di `vercel.json`.
+
+## Disclaimer
+
+Kupas adalah alat analisis dan edukasi, bukan rekomendasi investasi. Kupas tidak memberi saran untuk membeli, menjual, atau menahan saham apa pun. Hasil backtest adalah simulasi data masa lalu dan tidak menjamin hasil di masa depan. Data harga berasal dari endpoint Yahoo Finance yang tidak resmi dan bisa terlambat atau keliru. Grafik memakai [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/).

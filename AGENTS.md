@@ -15,3 +15,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Kupas
+
+- Spesifikasi: requirements.md, design.md, tasks.md. Arah visual UI ada di design.md bagian 19 dan memakai aturan anti-slop (github.com/miqdadbadjuber/anti-slop) sebagai filter.
+- Jangan menulis em dash di teks UI. Teks UI berbahasa Indonesia.
+

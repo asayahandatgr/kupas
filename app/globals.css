@@ -1,26 +1,209 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Arah visual: halaman koran keuangan yang dicoret stabilo (design.md bagian 19).
+ * Palet inti: kertas + tinta. Satu aksen: stabilo. Hijau/merah hanya untuk data naik/turun.
+ */
+@theme {
+  --color-paper: #f7f4ec;
+  --color-surface: #fffdf8;
+  --color-ink: #1d1b16;
+  --color-ink-soft: #5b564b;
+  --color-rule: #ddd6c6;
+  --color-stabilo: #f2c230;
+  --color-up: #17663f;
+  --color-down: #b42318;
+
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-plex), "Segoe UI", system-ui, sans-serif;
+
+  --radius-control: 3px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "tnum" 1; /* angka tabular supaya kolom harga rata */
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  [role="tab"],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  input:disabled,
+  select:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-stabilo);
+    color: var(--color-ink);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /*
+   * Motif identitas: coretan stabilo. Gradien di sini membentuk bekas spidol
+   * (sepertiga bawah teks), bukan dekorasi latar.
+   */
+  .stabilo {
+    background: linear-gradient(
+      100deg,
+      transparent 0.2em,
+      color-mix(in srgb, var(--color-stabilo) 85%, transparent) 0.3em,
+      var(--color-stabilo) 96%,
+      transparent 99%
+    );
+    background-size: 100% 0.62em;
+    background-position: 0 88%;
+    background-repeat: no-repeat;
+    padding-inline: 0.12em;
+    margin-inline: -0.12em;
+    color: inherit;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding-inline: 1rem;
+    border-radius: var(--radius-control);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition:
+      background-color 120ms ease,
+      color 120ms ease,
+      border-color 120ms ease;
+  }
+
+  .btn-primary {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    border: 1px solid var(--color-ink);
+  }
+  .btn-primary:hover {
+    background: #3a362d;
+  }
+  .btn-primary:active {
+    background: #000;
+  }
+  .btn-primary:disabled {
+    background: var(--color-ink-soft);
+    border-color: var(--color-ink-soft);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--color-ink);
+    border: 1px solid var(--color-ink);
+  }
+  .btn-secondary:hover {
+    background: var(--color-surface);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .btn-secondary:active {
+    background: var(--color-rule);
+  }
+  .btn-secondary:disabled {
+    color: var(--color-ink-soft);
+    border-color: var(--color-rule);
+  }
+
+  .link {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  .field {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    background: var(--color-surface);
+    border: 1px solid #b9b19f;
+    border-radius: var(--radius-control);
+    color: var(--color-ink);
+    font-size: 1rem;
+  }
+  .field:hover {
+    border-color: var(--color-ink-soft);
+  }
+  .field[aria-invalid="true"] {
+    border-color: var(--color-down);
+    border-width: 2px;
+  }
+
+  .label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.375rem;
+  }
+
+  .kicker {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-ink-soft);
+  }
+
+  .up {
+    color: var(--color-up);
+  }
+  .down {
+    color: var(--color-down);
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
 }
