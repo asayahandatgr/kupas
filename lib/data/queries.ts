@@ -62,6 +62,22 @@ export async function getStockList(): Promise<{ stocks: StockWithSnapshot[]; dat
   return { stocks: merged, dataDate };
 }
 
+/** Tanggal data terbaru di seluruh pasar. Satu baris saja, jauh lebih ringan dari getStockList. */
+export async function getMarketDate(): Promise<string | null> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(PRICES_TAG);
+
+  const { data, error } = await createPublicClient()
+    .from("stock_snapshots")
+    .select("date")
+    .order("date", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  return (data?.date as string | undefined) ?? null;
+}
+
 export async function getStock(ticker: string): Promise<StockWithSnapshot | null> {
   "use cache";
   cacheLife("hours");

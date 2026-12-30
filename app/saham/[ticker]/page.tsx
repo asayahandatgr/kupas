@@ -9,12 +9,15 @@ import { DataDate } from "@/components/data-date";
 import { LivePrice } from "@/components/live/live-price";
 import { LiveQuoteProvider } from "@/components/live/live-quote-context";
 import { StockStats } from "@/components/stock/stock-stats";
+import { FundamentalPanel } from "@/components/stock/fundamental-panel";
+import { NewsPanel } from "@/components/stock/news-panel";
+import { getFundamentals } from "@/lib/data/queries-extra";
 import { PriceLevels } from "@/components/stock/price-levels";
 import { TradePlan } from "@/components/stock/trade-plan";
 import { computeLevels } from "@/lib/levels";
 import { explainKey, readAiCache } from "@/lib/ai/cache";
 import { addDays } from "@/lib/backtest/schema";
-import { getChartBars, getStock, getStockList, type StockWithSnapshot } from "@/lib/data/queries";
+import { getChartBars, getMarketDate, getStock, type StockWithSnapshot } from "@/lib/data/queries";
 import { formatCompact, formatDate } from "@/lib/format";
 
 const TICKER_RE = /^[A-Z]{4}$/;
@@ -50,9 +53,9 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
   if (!stock) notFound();
 
   const s = stock.snapshot;
-  const [bars, { dataDate: marketDate }] = await Promise.all([
+  const [bars, marketDate] = await Promise.all([
     s ? getChartBars(ticker, s.date) : Promise.resolve([]),
-    getStockList(),
+    getMarketDate(),
   ]);
   const levels = s ? computeLevels(bars, s.close) : [];
 
@@ -85,6 +88,29 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
       <div className="mt-6">
         <CandlestickChart bars={bars} ticker={stock.ticker} levels={levels} />
       </div>
+
+      {s && bars.length > 0 && (
+        <section aria-labelledby="fund-heading" className="mt-12 grid gap-10 lg:grid-cols-2">
+          <div>
+            <h2 id="fund-heading" className="text-2xl">
+              Fundamental
+            </h2>
+            <div className="mt-4">
+              <Suspense fallback={<p role="status" className="text-ink-soft">Memuat data fundamental…</p>}>
+                <FundamentalLoader ticker={stock.ticker} />
+              </Suspense>
+            </div>
+          </div>
+          <div>
+            <h2 className="text-2xl">Kenapa harganya bergerak?</h2>
+            <div className="mt-4">
+              <Suspense fallback={<p role="status" className="text-ink-soft">Mencari berita {stock.ticker}…</p>}>
+                <NewsPanel ticker={stock.ticker} name={stock.name} bars={bars.slice(-30)} />
+              </Suspense>
+            </div>
+          </div>
+        </section>
+      )}
 
       {s && bars.length > 0 && (
         <section aria-labelledby="plan-heading" className="mt-12">
@@ -137,6 +163,10 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
     </article>
     </LiveQuoteProvider>
   );
+}
+
+async function FundamentalLoader({ ticker }: { ticker: string }) {
+  return <FundamentalPanel f={await getFundamentals(ticker)} ticker={ticker} />;
 }
 
 /** Batas nilai transaksi harian rata-rata. Di bawah ini, indikator dan backtest mudah menyesatkan. */

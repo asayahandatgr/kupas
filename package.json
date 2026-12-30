@@ -10,7 +10,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "backfill": "node --env-file-if-exists=.env.local --import tsx scripts/backfill.ts",
-    "update-prices": "node --env-file-if-exists=.env.local --import tsx scripts/update-prices.ts"
+    "update-prices": "node --env-file-if-exists=.env.local --import tsx scripts/update-prices.ts",
+    "fundamentals": "node --env-file-if-exists=.env.local --import tsx scripts/update-fundamentals.ts"
   },
   "dependencies": {
     "@google/genai": "^3.12.0",

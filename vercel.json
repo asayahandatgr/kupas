@@ -5,6 +5,10 @@
     { "path": "/api/cron/daily-prices/0", "schedule": "0 10 * * 1-5" },
     { "path": "/api/cron/daily-prices/1", "schedule": "0 10 * * 1-5" },
     { "path": "/api/cron/daily-prices/2", "schedule": "0 10 * * 1-5" },
-    { "path": "/api/cron/daily-prices/3", "schedule": "0 10 * * 1-5" }
+    { "path": "/api/cron/daily-prices/3", "schedule": "0 10 * * 1-5" },
+    { "path": "/api/cron/fundamentals/0", "schedule": "0 2 * * 6" },
+    { "path": "/api/cron/fundamentals/1", "schedule": "0 2 * * 6" },
+    { "path": "/api/cron/fundamentals/2", "schedule": "0 2 * * 6" },
+    { "path": "/api/cron/fundamentals/3", "schedule": "0 2 * * 6" }
   ]
 }
