@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans, Newsreader } from "next/font/google";
 import Link from "next/link";
 import { Suspense } from "react";
+import { AuthProvider } from "@/components/account/auth-provider";
 import { NavLinks } from "@/components/nav-links";
 import { SiteNav } from "@/components/site-nav";
 import { DISCLAIMER_SHORT } from "@/lib/copy";
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="id" className={`${newsreader.variable} ${plex.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-paper text-ink">
+        <AuthProvider>
         <a
           href="#konten"
           className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:bg-surface focus:px-3 focus:py-2"
@@ -53,7 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link href="/" className="font-serif text-2xl font-semibold leading-none tracking-tight py-3">
               Kupas
             </Link>
-            <Suspense fallback={<NavLinks pathname={null} />}>
+            <Suspense fallback={<NavLinks pathname={null} account={{ href: "/masuk", label: "Masuk" }} />}>
               <SiteNav />
             </Suspense>
           </div>
@@ -69,11 +71,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <p className="text-ink-soft">
               Data harga dari Yahoo Finance.{" "}
               <Link href="/tentang" className="link text-ink">
-                Sumber data dan metodologi
+                Tentang, sumber data, dan metodologi
               </Link>
             </p>
           </div>
         </footer>
+        </AuthProvider>
       </body>
     </html>
   );

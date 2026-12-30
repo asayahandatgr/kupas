@@ -11,6 +11,7 @@ import { LiveQuoteProvider } from "@/components/live/live-quote-context";
 import { StockStats } from "@/components/stock/stock-stats";
 import { FundamentalPanel } from "@/components/stock/fundamental-panel";
 import { NewsPanel } from "@/components/stock/news-panel";
+import { WatchButton } from "@/components/account/watch-button";
 import { getFundamentals } from "@/lib/data/queries-extra";
 import { PriceLevels } from "@/components/stock/price-levels";
 import { TradePlan } from "@/components/stock/trade-plan";
@@ -78,6 +79,9 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
 
       <div className="mt-3">
         <DataDate date={s?.date ?? null} />
+        <div className="mt-3">
+          <WatchButton ticker={stock.ticker} />
+        </div>
         <StockWarnings stock={stock} marketDate={marketDate} />
         <p className="mt-1 max-w-prose text-sm text-ink-soft">
           Selama jam bursa, harga di atas dan candle terakhir diperbarui setiap menit dengan harga sementara dari Yahoo

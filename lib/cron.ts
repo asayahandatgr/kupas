@@ -1,6 +1,7 @@
 import "server-only";
 import { revalidateTag } from "next/cache";
 import { apiError } from "@/lib/api";
+import { checkAlerts } from "@/lib/alerts";
 import { PRICES_TAG } from "@/lib/data/queries";
 import { updateAllPrices } from "@/lib/data/update-prices";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -27,6 +28,15 @@ export async function runDailyUpdate(shard?: number): Promise<Response> {
   });
   revalidateTag(PRICES_TAG, { expire: 0 });
 
+  // Notifikasi harga untuk saham di giliran ini. Kegagalan di sini tidak menggagalkan pembaruan harga.
+  const alerts = await checkAlerts(
+    createAdminClient(),
+    report.updated.filter((u) => u.rows > 0).map((u) => u.ticker),
+  ).catch((err) => {
+    console.error(`${tag} cek notifikasi gagal`, err);
+    return { triggered: 0, pushed: 0 };
+  });
+
   if (report.failed.length) console.error(`${tag} gagal: ${report.failed.map((f) => f.ticker).join(", ")}`);
   return Response.json({
     shard: shard ?? "semua",
@@ -34,5 +44,6 @@ export async function runDailyUpdate(shard?: number): Promise<Response> {
     noTrades: report.updated.filter((u) => u.rows === 0).map((u) => u.ticker),
     refetched: report.updated.filter((u) => u.refetched).map((u) => u.ticker),
     failed: report.failed,
+    alerts,
   });
 }
