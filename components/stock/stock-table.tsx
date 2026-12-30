@@ -202,7 +202,7 @@ export function StockTable({
         </p>
       )}
 
-      <div className="mt-3 overflow-x-auto border-t-2 border-ink">
+      <div className="relative mt-3 overflow-x-auto border-t-2 border-ink">
         <table className="w-full min-w-[18rem] border-collapse text-left">
           <caption className="sr-only">
             Daftar saham Bursa Efek Indonesia. Pilih judul kolom untuk mengurutkan. Pilih kode saham untuk membuka

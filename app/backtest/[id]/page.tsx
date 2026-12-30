@@ -134,7 +134,7 @@ function ResultView({ bt }: { bt: StoredBacktest }) {
             periode lebih panjang atau parameter lain.
           </p>
         ) : (
-          <div className="mt-3 overflow-x-auto border-t-2 border-ink">
+          <div className="relative mt-3 overflow-x-auto border-t-2 border-ink">
             <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
               <caption className="sr-only">Daftar transaksi backtest, dari yang paling awal</caption>
               <thead>
