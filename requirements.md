@@ -177,3 +177,60 @@ Kupas tidak memberi rekomendasi area beli atau jual. Menurut POJK No. 6 Tahun 20
 5. Kalkulator HARUS menampilkan seberapa sering, dalam 1 tahun terakhir, harga saham itu sempat turun sedalam batas rugi atau naik setinggi target dalam 20 hari bursa setelah sebuah hari, dengan keterangan bahwa itu statistik masa lalu.
 6. Kalkulator HARUS memberi tahu kalau harga yang diisi bukan kelipatan fraksi harga BEI.
 7. Bagian ini HARUS diawali disclaimer bahwa isinya analisis data masa lalu, bukan ajakan atau rekomendasi untuk membeli atau menjual.
+
+## Requirement 14: Data fundamental
+
+**User story:** Sebagai pengguna, saya ingin melihat laba, PER, PBV, dan dividen sebuah saham, supaya saya tidak hanya membaca grafik.
+
+### Kriteria penerimaan
+1. Halaman detail saham HARUS menampilkan PER, PBV, dividend yield, ROE, rasio utang terhadap ekuitas, pendapatan, kapitalisasi pasar, dan laba bersih per tahun dari data yang tersedia.
+2. Setiap angka HARUS punya penjelasan singkat dalam bahasa sehari-hari, dan bagian ini HARUS menampilkan sumber serta tanggal pembaruan data.
+3. Data fundamental HARUS diperbarui otomatis setiap minggu. Kegagalan satu saham TIDAK BOLEH menghentikan pembaruan saham lain.
+4. KETIKA data fundamental sebuah saham tidak tersedia, MAKA halaman HARUS tetap tampil dengan keterangan bahwa datanya belum ada.
+
+## Requirement 15: Berita di sekitar pergerakan harga
+
+**User story:** Sebagai pengguna, saya ingin melihat berita tentang sebuah saham, terutama di hari harganya bergerak besar, supaya saya punya petunjuk kenapa harga bergerak.
+
+### Kriteria penerimaan
+1. Halaman detail saham HARUS menampilkan berita terbaru berisi judul, nama media, tanggal terbit, dan link ke artikel asli. Isi artikel TIDAK BOLEH disalin.
+2. KETIKA dalam 20 hari bursa terakhir ada pergerakan harian 4% atau lebih, MAKA halaman HARUS menampilkan pergerakan terbesar dan berita di sekitar tanggal itu.
+3. Halaman HARUS menyebutkan bahwa berita yang tampil belum tentu penyebab pergerakan harga.
+4. KETIKA sumber berita gagal, MAKA bagian lain halaman HARUS tetap tampil.
+
+## Requirement 16: Akun, watchlist, dan portofolio
+
+**User story:** Sebagai pengguna, saya ingin menyimpan saham yang saya pantau dan posisi yang saya punya, supaya saya tidak perlu mencatatnya di tempat lain.
+
+### Kriteria penerimaan
+1. Pengguna HARUS bisa membuat akun dan masuk dengan email dan kata sandi minimal 8 karakter.
+2. Pengguna yang masuk HARUS bisa menambah saham ke watchlist dari halaman detail saham, dan menghapusnya dari halaman detail maupun halaman Akun.
+3. Pengguna HARUS bisa mencatat posisi portofolio (kode saham, jumlah lot, harga rata-rata), mengubah, dan menghapusnya. Halaman Akun HARUS menghitung nilai pasar dan untung atau rugi dari harga penutupan terakhir.
+4. Data watchlist, portofolio, dan notifikasi HARUS hanya bisa dibaca dan diubah pemiliknya (RLS).
+5. Jumlah baris per pengguna HARUS dibatasi: 200 watchlist, 200 portofolio, 100 notifikasi harga, 10 langganan push.
+6. Pengguna HARUS bisa menghapus akun beserta semua datanya.
+
+## Requirement 17: Notifikasi harga
+
+**User story:** Sebagai pengguna, saya ingin diberi tahu kalau harga sebuah saham menyentuh angka tertentu, supaya saya tidak perlu mengecek setiap hari.
+
+### Kriteria penerimaan
+1. Pengguna yang masuk HARUS bisa memasang notifikasi "naik ke atau di atas" dan "turun ke atau di bawah" sebuah harga.
+2. Notifikasi HARUS diperiksa setiap hari bursa setelah harga penutupan tersimpan, dan terpicu kalau harga tertinggi (untuk naik) atau terendah (untuk turun) hari itu menyentuh harga yang dipasang. Hanya candle sejak hari notifikasi dipasang yang dihitung.
+3. Notifikasi yang terpicu HARUS tercatat dengan tanggal dan harganya, dan tampil di halaman Akun.
+4. Pengguna HARUS bisa mengaktifkan notifikasi browser (Web Push). Langganan push yang sudah tidak berlaku HARUS dihapus otomatis.
+5. Pengguna TIDAK BOLEH bisa menandai notifikasinya sendiri sebagai terpicu.
+
+## Requirement 18: Screener
+
+**User story:** Sebagai pengguna, saya ingin menyaring saham dengan kriteria angka, supaya saya bisa menemukan saham yang sesuai dengan cara saya menganalisis.
+
+### Kriteria penerimaan
+1. Halaman `/screener` HARUS bisa menyaring semua saham dengan sektor, LQ45, nilai transaksi rata-rata, harga, perubahan 1 hari, 1 bulan, 1 tahun, RSI 14, posisi terhadap SMA 50 dan 200, jarak dari tertinggi 52 minggu, PER, PBV, dividend yield, ROE, dan laba positif.
+2. Hasil HARUS diperbarui tanpa memuat ulang halaman, bisa diurutkan, dan menampilkan jumlah saham yang lolos.
+3. Saham yang datanya kosong TIDAK BOLEH lolos syarat angka.
+4. Contoh kriteria HARUS diberi label bahan belajar, bukan saran saham.
+
+## Di luar cakupan: rekomendasi beli, jual, atau area entry
+
+Kupas tidak memberi rekomendasi beli, jual, atau area entry untuk saham tertentu. POJK No. 6 Tahun 2026 mewajibkan izin penasihat investasi untuk rekomendasi seperti itu, dan disclaimer tidak mengubah sifatnya sebagai rekomendasi. Penggantinya adalah peta level harga dan kalkulator rencana (Requirement 13), tempat angka rencana diisi pengguna sendiri.

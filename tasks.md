@@ -108,3 +108,33 @@ Kerjakan berurutan. Satu task = satu langkah yang bisa dicek hasilnya. Referensi
 - [x] 20. Cek production
   - Panggil cron production sekali, cek log di dashboard Vercel, buka link share dari HP
   - _Requirements: 1.2, 6.2_
+
+## Lanjutan: fundamental, berita, akun, screener
+
+- [x] 21. Migration akun dan fundamental
+  - Tabel fundamentals, watchlists, holdings, price_alerts, push_subscriptions, RLS, batas baris per pengguna
+  - _Requirements: 14.1, 16.4, 16.5, 17.5_
+
+- [x] 22. Data fundamental
+  - `lib/data/fundamentals.ts`, `npm run fundamentals`, cron mingguan 4 shard, panel di halaman detail
+  - _Requirements: 14.1–14.4_
+
+- [x] 23. Berita
+  - `lib/data/news.ts`, panel "Kenapa harganya bergerak?" dengan pergerakan terbesar 20 hari
+  - _Requirements: 15.1–15.4_
+
+- [x] 24. Akun, watchlist, portofolio
+  - Halaman `/masuk` dan `/akun`, tombol pantau di halaman detail, hapus akun
+  - _Requirements: 16.1–16.6_
+
+- [x] 25. Notifikasi harga dan Web Push
+  - Pemeriksaan di cron harian, service worker, VAPID, manifest
+  - _Requirements: 17.1–17.5_
+
+- [x] 26. Screener
+  - `lib/screener.ts` dengan unit test, halaman `/screener`
+  - _Requirements: 18.1–18.4_
+
+- [ ] 27. Cek notifikasi browser di perangkat asli
+  - Aktifkan notifikasi di Chrome Android dan iPhone (setelah dipasang ke layar utama), pasang notifikasi yang pasti terpicu, tunggu cron sore
+  - _Requirements: 17.4_

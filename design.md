@@ -431,6 +431,8 @@ Helper `lib/format.ts` memakai `Intl.NumberFormat("id-ID")`, lalu menghapus spas
 
 ## 14. Environment variables
 
+Variabel untuk notifikasi browser (VAPID) dijelaskan di bagian 23.
+
 ```
 NEXT_PUBLIC_SUPABASE_URL=
 NEXT_PUBLIC_SUPABASE_ANON_KEY=
@@ -617,3 +619,33 @@ Pengguna ingin tahu "harus entry di area berapa". Kupas tidak menjawab itu, kare
 - Frekuensi historis: untuk setiap hari dalam 252 hari bursa terakhir, apakah dalam 20 hari bursa berikutnya low sempat menyentuh harga penutupan × (1 − jarak batas rugi), dan high sempat menyentuh harga penutupan × (1 + jarak target).
 - Fraksi harga BEI: kurang dari Rp200 kelipatan Rp1, Rp200 sampai di bawah Rp500 kelipatan Rp2, Rp500 sampai di bawah Rp2.000 kelipatan Rp5, Rp2.000 sampai di bawah Rp5.000 kelipatan Rp10, Rp5.000 ke atas kelipatan Rp25.
 - Semua dihitung di browser dari 300 bar terakhir, tanpa request tambahan.
+
+---
+
+## 23. Fundamental, berita, akun, notifikasi harga, dan screener
+
+### Fundamental
+- Sumber: endpoint `quoteSummary` Yahoo Finance (modul summaryDetail, defaultKeyStatistics, financialData, incomeStatementHistory). Endpoint ini butuh cookie dari `fc.yahoo.com` dan crumb dari `/v1/test/getcrumb`, diambil sekali per proses (`lib/data/fundamentals.ts`). Situs BEI tidak dipakai karena dilindungi Cloudflare.
+- Tabel `fundamentals`: satu baris per saham, laba bersih per tahun disimpan sebagai JSON. Dibaca publik, ditulis service role.
+- Pembaruan: `/api/cron/fundamentals/[shard]` setiap Sabtu 02.00 UTC dalam 4 shard, 6 request paralel per shard. Setelah selesai memanggil `revalidateTag("fundamentals")`. Untuk mengisi dari laptop: `npm run fundamentals`.
+
+### Berita
+- Sumber: RSS pencarian Google News, kueri `("KODE" OR "nama pendek") saham`, bahasa Indonesia. Disimpan 1 jam untuk berita terbaru dan 1 hari untuk berita di sekitar tanggal tertentu.
+- Pergerakan terbesar: perubahan harian absolut terbesar dalam 20 hari bursa terakhir, kalau minimal 4%. Berita dicari dari 3 hari sebelum sampai 1 hari sesudah tanggal itu.
+- Yang ditampilkan hanya judul, media, tanggal, dan link. Isi artikel tidak diambil.
+
+### Akun
+- Supabase Auth dengan email dan kata sandi. Konfirmasi email dimatikan (`mailer_autoconfirm`), karena pengirim email bawaan Supabase hanya mengirim ke anggota tim project. Kalau nanti memakai SMTP sendiri, konfirmasi bisa dinyalakan lagi.
+- Sesi disimpan di browser (`lib/supabase/browser.ts`, `storageKey: "kupas-auth"`). Semua data akun dibaca dan ditulis langsung dari browser dengan anon key, dan keamanannya dijaga RLS `user_id = auth.uid()`. Halaman server tidak membaca data akun, jadi tidak perlu cookie sesi.
+- Tabel `watchlists`, `holdings`, `price_alerts`, `push_subscriptions`. Trigger `enforce_user_row_limit` membatasi 200, 200, 100, dan 10 baris per pengguna.
+- Hapus akun: `POST /api/akun/hapus` dengan bearer token sesi. Server memverifikasi token, lalu menghapus user dengan service role. Data akun ikut terhapus lewat `on delete cascade`.
+
+### Notifikasi harga
+- `lib/alerts.ts` dipanggil di akhir cron harga harian. Notifikasi yang belum terpicu dicocokkan dengan candle sejak tanggal pemasangan (`lib/alert-rule.ts`). Yang terpicu diisi `triggered_at` dan `triggered_price` oleh service role. Role authenticated tidak punya hak UPDATE di `price_alerts`.
+- Web Push memakai VAPID (`web-push`) dan service worker `public/sw.js`. Langganan yang dijawab 404 atau 410 oleh layanan push dihapus.
+- Env: `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`. Buat dengan `npx web-push generate-vapid-keys`. Tanpa env ini, tombol notifikasi browser diganti keterangan, dan notifikasi yang terpicu hanya tampil di halaman Akun.
+- `app/manifest.ts` membuat Kupas bisa dipasang ke layar utama, syarat Web Push di iPhone.
+
+### Screener
+- `/screener` memuat semua saham beserta snapshot dan fundamental sekali (`getScreenerData`, di-cache dengan tag prices dan fundamentals), lalu menyaring di browser dengan fungsi murni `lib/screener.ts`. Sekitar 900 baris cukup kecil untuk disaring di browser tanpa request tambahan.
+- Contoh kriteria (`SCREENER_EXAMPLES`) diberi label bahan belajar cara menyaring, bukan saran saham.

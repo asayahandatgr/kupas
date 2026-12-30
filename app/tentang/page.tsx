@@ -15,8 +15,11 @@ const sections = [
   { id: "daftar-saham", label: "Daftar saham" },
   { id: "indikator", label: "Indikator" },
   { id: "level-harga", label: "Level harga" },
+  { id: "fundamental", label: "Fundamental dan berita" },
+  { id: "screener", label: "Screener" },
   { id: "backtest", label: "Backtest" },
   { id: "ai", label: "Penjelasan AI" },
+  { id: "akun", label: "Akun dan data pribadi" },
   { id: "disclaimer", label: "Disclaimer" },
 ];
 
@@ -153,6 +156,44 @@ export default function TentangPage() {
             </dl>
           </section>
 
+          <section id="fundamental" aria-labelledby="h-fundamental">
+            <h2 id="h-fundamental" className="text-2xl">
+              Fundamental dan berita
+            </h2>
+            <p className="mt-3">
+              Laba bersih tahunan, PER, PBV, dividend yield, ROE, rasio utang terhadap ekuitas, pendapatan, dan
+              kapitalisasi pasar diambil dari Yahoo Finance setiap Sabtu. Sumber ini tidak resmi, jadi angkanya bisa
+              terlambat atau berbeda dengan laporan keuangan resmi. Untuk keputusan penting, cocokkan dengan laporan
+              keuangan di situs BEI atau situs perusahaan.
+            </p>
+            <dl className="mt-4 divide-y divide-rule border-y border-rule">
+              <Formula term="PER">Harga saham dibagi laba per saham 12 bulan terakhir. Kosong kalau perusahaan rugi.</Formula>
+              <Formula term="PBV">Harga saham dibagi nilai buku (ekuitas) per saham.</Formula>
+              <Formula term="Dividend yield">Dividen setahun dibagi harga saham, dalam persen.</Formula>
+              <Formula term="ROE">Laba bersih dibagi ekuitas, dalam persen.</Formula>
+            </dl>
+            <p className="mt-3">
+              Berita diambil dari pencarian Google News dengan kode dan nama saham. Kupas hanya menampilkan judul, nama
+              media, tanggal, dan link ke artikel aslinya. Kalau dalam 20 hari bursa terakhir harga pernah bergerak 4%
+              atau lebih dalam sehari, Kupas juga mencari berita di sekitar tanggal itu. Berita yang muncul belum tentu
+              penyebab pergerakan harga, dan hasil pencarian bisa memuat berita yang tidak berhubungan.
+            </p>
+          </section>
+
+          <section id="screener" aria-labelledby="h-screener">
+            <h2 id="h-screener" className="text-2xl">
+              Screener
+            </h2>
+            <p className="mt-3">
+              Screener menyaring semua saham dengan angka yang sama dengan yang tampil di halaman detail: harga penutupan
+              terakhir, perubahan harga, RSI 14, posisi terhadap SMA 50 dan 200, jarak dari tertinggi 52 minggu, nilai
+              transaksi rata-rata 20 hari, dan data fundamental. Saham yang datanya kosong tidak lolos syarat angka.
+            </p>
+            <p className="mt-3">
+              Contoh kriteria di screener adalah bahan belajar cara menyaring, bukan daftar saham pilihan.
+            </p>
+          </section>
+
           <section id="backtest" aria-labelledby="h-backtest">
             <h2 id="h-backtest" className="text-2xl">
               Backtest
@@ -199,6 +240,29 @@ export default function TentangPage() {
             </p>
             <p className="mt-3 text-ink-soft">
               AI tetap bisa keliru dalam merangkai kalimat. Bandingkan dengan grafik dan statistik di halaman yang sama.
+            </p>
+          </section>
+
+          <section id="akun" aria-labelledby="h-akun">
+            <h2 id="h-akun" className="text-2xl">
+              Akun dan data pribadi
+            </h2>
+            <p className="mt-3">
+              Akun dibuat dengan email dan kata sandi lewat Supabase Auth. Watchlist, portofolio, dan notifikasi harga
+              hanya bisa dibaca dan diubah oleh pemilik akun. Batasnya 200 saham di watchlist, 200 posisi di portofolio,
+              dan 100 notifikasi harga per akun.
+            </p>
+            <p className="mt-3">
+              Portofolio hanya mencatat jumlah lot dan harga rata-rata yang kamu isi sendiri. Kupas tidak terhubung ke
+              akun sekuritas dan tidak bisa melakukan transaksi.
+            </p>
+            <p className="mt-3">
+              Notifikasi harga diperiksa setiap hari bursa setelah harga penutupan masuk, dari harga tertinggi dan
+              terendah hari itu, jadi bukan pemberitahuan seketika. Notifikasi browser memakai Web Push dan hanya aktif
+              di perangkat yang kamu izinkan. Di iPhone, notifikasi browser butuh Kupas dipasang ke layar utama.
+            </p>
+            <p className="mt-3">
+              Menghapus akun di halaman Akun menghapus semua data di atas secara permanen.
             </p>
           </section>
 
