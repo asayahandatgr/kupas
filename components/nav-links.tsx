@@ -2,6 +2,7 @@ import Link from "next/link";
 
 export const NAV_ITEMS = [
   { href: "/saham", label: "Saham" },
+  { href: "/screener", label: "Screener" },
   { href: "/backtest", label: "Backtest" },
   { href: "/tentang", label: "Tentang" },
 ] as const;
