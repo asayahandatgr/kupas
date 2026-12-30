@@ -63,8 +63,10 @@ async function main() {
   if (delisted?.length) console.log(`Tidak lagi tercatat: ${delisted.map((d) => d.ticker).join(", ")}`);
 
   const args = process.argv.slice(2);
+  // `npm run backfill --missing` (tanpa `--`) membuat npm menelan flag-nya dan mengisi npm_config_missing.
+  const missingOnly = args.includes("--missing") || process.env.npm_config_missing === "true";
   let targets: StockRef[] = listed.map((t) => ({ ticker: t, isLq45: lqSet.has(t) }));
-  if (args.includes("--missing")) {
+  if (missingOnly) {
     const { data, error } = await client.from("stocks").select("ticker").eq("is_listed", true).is("first_date", null);
     if (error) throw error;
     const missing = new Set((data ?? []).map((r) => r.ticker as string));
@@ -76,6 +78,7 @@ async function main() {
 
   console.log(`Mengambil data untuk ${targets.length} saham…`);
   const failed: string[] = [];
+  const unavailable: string[] = [];
   let done = 0;
   let next = 0;
   const started = Date.now();
@@ -90,17 +93,31 @@ async function main() {
             console.log(`${done}/${targets.length} (${Math.round((Date.now() - started) / 1000)} detik) ${s.ticker}: ${outcome.rows} baris`);
           }
         } catch (err) {
-          failed.push(s.ticker);
-          console.error(`${s.ticker}: GAGAL ${err instanceof Error ? err.message : err}`);
+          const message = err instanceof Error ? err.message : String(err);
+          // 404 atau respons kosong berarti Yahoo memang tidak punya saham ini. Mengulang tidak akan membantu.
+          if (/HTTP 404|tidak mengembalikan data/.test(message)) unavailable.push(s.ticker);
+          else {
+            failed.push(s.ticker);
+            console.error(`${s.ticker}: GAGAL ${message}`);
+          }
         }
         await new Promise((r) => setTimeout(r, DELAY_MS));
       }
     }),
   );
 
-  console.log(`Selesai: ${done} berhasil, ${failed.length} gagal, ${Math.round((Date.now() - started) / 1000)} detik.`);
+  const seconds = Math.round((Date.now() - started) / 1000);
+  console.log(
+    `Selesai dalam ${seconds} detik: ${done} berhasil, ${unavailable.length} tidak tersedia di Yahoo, ${failed.length} gagal.`,
+  );
+  if (unavailable.length) {
+    console.log(
+      `Tidak tersedia di Yahoo (biasanya disuspensi, baru tercatat, atau akan delisting): ${unavailable.sort().join(" ")}`,
+    );
+    console.log("Saham ini tidak ditampilkan di daftar. Tidak perlu dijalankan ulang.");
+  }
   if (failed.length) {
-    console.error(`Gagal: ${failed.join(" ")}`);
+    console.error(`Gagal karena error lain: ${failed.sort().join(" ")}`);
     console.error(`Jalankan ulang yang gagal: npm run backfill -- ${failed.join(" ")}`);
     process.exitCode = 1;
   }
