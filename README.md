@@ -10,7 +10,7 @@ Banyak investor pemula membeli saham karena ramai dibicarakan. Aplikasi analisis
 
 ## Demo
 
-Demo live: `[LINK DEMO, diisi setelah deploy ke Vercel]`
+Demo live: [kupas-plum.vercel.app](https://kupas-plum.vercel.app)
 
 | Beranda | Detail saham |
 |---|---|

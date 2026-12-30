@@ -16,7 +16,7 @@ Kerjakan berurutan. Satu task = satu langkah yang bisa dicek hasilnya. Referensi
   - Buat `lib/data/prices.ts` dengan helper `getPrices` yang membaca per halaman (batas 1.000 baris)
   - _Requirements: 10.3_
 
-- [ ] 3. Deploy kerangka ke Vercel
+- [x] 3. Deploy kerangka ke Vercel
   - Hubungkan repo GitHub ke Vercel, isi environment variables, pastikan halaman kosong bisa membaca tabel `stocks`
   - _Requirements: 1.2_
 
@@ -105,6 +105,6 @@ Kerjakan berurutan. Satu task = satu langkah yang bisa dicek hasilnya. Referensi
 - [x] 19. README
   - _Requirements: 11.4_
 
-- [ ] 20. Cek production
+- [x] 20. Cek production
   - Panggil cron production sekali, cek log di dashboard Vercel, buka link share dari HP
   - _Requirements: 1.2, 6.2_
