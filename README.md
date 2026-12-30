@@ -26,6 +26,7 @@ Tangkapan layar diambil dari build produksi lokal dengan data asli per 29 Desemb
 
 - **Daftar saham BEI** (`/saham`): 917 dari 945 saham tercatat (sisanya tidak punya data di sumber harga). Harga terakhir, perubahan harian, grafik mini 1 bulan, nilai transaksi rata-rata, dan RSI 14. Bisa dicari, disaring per sektor atau LQ45, dan diurutkan.
 - **Detail saham** (`/saham/[kode]`): grafik candlestick dan volume, rentang 1 bulan sampai 5 tahun, indikator SMA 20/50/200, Bollinger Bands, RSI 14, dan MACD 12/26/9, plus statistik ringkas.
+- **Peta level harga dan kalkulator rencana** (di halaman detail): level 52 minggu, SMA, Bollinger, dan zona harga yang pernah memantul atau tertahan dalam setahun terakhir. Kalkulator menghitung jumlah lot, rugi, untung, rasio untung dibanding rugi, dan seberapa sering pergerakan sebesar itu terjadi dari angka yang diisi pengguna sendiri. Kupas tidak menyarankan area beli atau jual, karena itu butuh izin penasihat investasi (POJK No. 6 Tahun 2026).
 - **Penjelasan AI**: 3 sampai 5 paragraf bahasa sehari-hari, tampil bertahap (streaming), disimpan per saham per tanggal data sehingga pengunjung berikutnya langsung membacanya.
 - **Backtest** (`/backtest`): strategi MA Cross dan RSI, pembelian per lot, biaya broker, dibandingkan dengan beli lalu simpan. Hasilnya punya link sendiri (`/backtest/[id]`) dengan metadata Open Graph.
 - **Pembaruan otomatis**: cron harian pukul 17.00 WIB mengambil data terbaru dan menyegarkan cache halaman.

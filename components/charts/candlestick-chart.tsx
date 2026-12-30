@@ -18,6 +18,7 @@ import { addDays } from "@/lib/backtest/schema";
 import { bollinger, macd, rsi, sma, type Series } from "@/lib/indicators";
 import { formatNumber } from "@/lib/format";
 import { isLiveNewer } from "@/lib/live";
+import type { PriceLevel } from "@/lib/levels";
 
 type LiveBar = { time: Time; open: number; high: number; low: number; close: number; volume: number };
 
@@ -42,7 +43,7 @@ const RANGES = [
 ] as const;
 type RangeKey = (typeof RANGES)[number]["key"];
 
-type IndicatorKey = "sma20" | "sma50" | "sma200" | "bb" | "rsi" | "macd";
+type IndicatorKey = "sma20" | "sma50" | "sma200" | "bb" | "rsi" | "macd" | "levels";
 const INDICATORS: { key: IndicatorKey; label: string; hint: string; sample: string }[] = [
   { key: "sma20", label: "SMA 20", hint: "rata-rata 20 hari", sample: "solid" },
   { key: "sma50", label: "SMA 50", hint: "rata-rata 50 hari", sample: "dashed" },
@@ -50,6 +51,7 @@ const INDICATORS: { key: IndicatorKey; label: string; hint: string; sample: stri
   { key: "bb", label: "Bollinger", hint: "pita volatilitas 20 hari", sample: "band" },
   { key: "rsi", label: "RSI 14", hint: "panel bawah, 0 sampai 100", sample: "panel" },
   { key: "macd", label: "MACD", hint: "12, 26, 9 di panel bawah", sample: "panel" },
+  { key: "levels", label: "Level harga", hint: "area harga pernah memantul atau tertahan", sample: "levels" },
 ];
 
 const C = {
@@ -62,9 +64,11 @@ const C = {
   band: "#8a7d5c",
 };
 
-type Props = { bars: Bar[]; ticker: string };
+type Props = { bars: Bar[]; ticker: string; levels?: PriceLevel[] };
 
-export function CandlestickChart({ bars, ticker }: Props) {
+const NO_LEVELS: PriceLevel[] = [];
+
+export function CandlestickChart({ bars, ticker, levels = NO_LEVELS }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const [range, setRange] = useState<RangeKey>("1y");
   const [active, setActive] = useState<Set<IndicatorKey>>(() => new Set(["sma20", "sma50"]));
@@ -206,6 +210,21 @@ export function CandlestickChart({ bars, ticker }: Props) {
     panes[0]?.setStretchFactor(3);
     for (let i = 1; i < panes.length; i++) panes[i].setStretchFactor(1);
 
+    if (active.has("levels")) {
+      for (const l of levels) {
+        if (l.kind !== "swingHigh" && l.kind !== "swingLow") continue;
+        const low = l.kind === "swingLow";
+        candles.createPriceLine({
+          price: l.price,
+          color: low ? C.up : C.down,
+          lineStyle: LineStyle.Dashed,
+          lineWidth: 1,
+          axisLabelVisible: false,
+          title: low ? `memantul ${l.touches}x` : `tertahan ${l.touches}x`,
+        });
+      }
+    }
+
     seriesRef.current = { candles, volume };
     const pendingLive = liveBarRef.current;
     if (pendingLive) applyLiveBar(seriesRef.current, pendingLive);
@@ -220,7 +239,7 @@ export function CandlestickChart({ bars, ticker }: Props) {
       seriesRef.current = null;
       chart.remove();
     };
-  }, [bars, computed, active, range]);
+  }, [bars, computed, active, range, levels]);
 
   function toggle(key: IndicatorKey) {
     setActive((prev) => {
@@ -310,6 +329,14 @@ export function CandlestickChart({ bars, ticker }: Props) {
 function LineSample({ kind, on }: { kind: string; on: boolean }) {
   const stroke = on ? C.ink : C.inkSoft;
   const dash = kind === "dashed" ? "5 3" : kind === "dotted" ? "1.5 3" : undefined;
+  if (kind === "levels") {
+    return (
+      <svg width="18" height="12" aria-hidden="true">
+        <line x1="0" y1="3" x2="18" y2="3" stroke={on ? C.down : C.inkSoft} strokeDasharray="3 2" />
+        <line x1="0" y1="9" x2="18" y2="9" stroke={on ? C.up : C.inkSoft} strokeDasharray="3 2" />
+      </svg>
+    );
+  }
   if (kind === "panel") {
     return (
       <svg width="18" height="12" aria-hidden="true">

@@ -161,3 +161,19 @@ Detail teknis (skema database, rumus, arsitektur) ada di `design.md`.
 6. Browser HARUS berhenti meminta harga sementara di luar jam bursa dan saat tab tidak terlihat.
 7. KETIKA harga sementara gagal diambil, MAKA halaman HARUS tetap menampilkan harga penutupan tanpa rusak.
 8. Di hari libur bursa, harga terakhir yang bukan dari hari ini TIDAK BOLEH ditandai sebagai harga sementara.
+9. Cron dan backfill yang dijalankan saat bursa masih buka TIDAK BOLEH menyimpan candle hari ini, karena harganya belum final.
+
+## Requirement 13: Peta level harga dan kalkulator rencana
+
+**User story:** Sebagai pengguna, saya ingin tahu level harga penting dan menghitung risiko rencana saya, supaya saya bisa menyusun rencana sendiri sebelum membeli.
+
+Kupas tidak memberi rekomendasi area beli atau jual. Menurut POJK No. 6 Tahun 2026, rekomendasi produk pasar modal tertentu butuh izin penasihat investasi, dan disclaimer tidak mengubah sifat rekomendasi.
+
+### Kriteria penerimaan
+1. Halaman detail saham HARUS menampilkan peta level harga: tertinggi dan terendah 52 minggu, SMA 20/50/200, pita Bollinger, dan sampai 3 zona titik balik di atas dan 3 di bawah harga penutupan dari data 1 tahun terakhir.
+2. Setiap level HARUS punya penjelasan cara pelaku pasar biasa membacanya dan jaraknya dari harga penutupan. Label level TIDAK BOLEH memakai kata "beli", "jual", "entry", atau "target".
+3. Grafik HARUS punya tombol "Level harga" untuk menampilkan zona titik balik sebagai garis.
+4. Kalkulator HARUS menerima harga beli, batas rugi, target, modal, dan rugi maksimal dari modal yang diisi pengguna, lalu menghitung jumlah lot, rugi kalau batas rugi tersentuh, untung kalau target tercapai (termasuk biaya), dan rasio untung dibanding rugi.
+5. Kalkulator HARUS menampilkan seberapa sering, dalam 1 tahun terakhir, harga saham itu sempat turun sedalam batas rugi atau naik setinggi target dalam 20 hari bursa setelah sebuah hari, dengan keterangan bahwa itu statistik masa lalu.
+6. Kalkulator HARUS memberi tahu kalau harga yang diisi bukan kelipatan fraksi harga BEI.
+7. Bagian ini HARUS diawali disclaimer bahwa isinya analisis data masa lalu, bukan ajakan atau rekomendasi untuk membeli atau menjual.

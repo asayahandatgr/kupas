@@ -1,8 +1,16 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Bar } from "@/lib/backtest/types";
+import { inTradingWindow, wibDate } from "@/lib/live";
 import { getLatestPrices } from "./prices";
 import { computeSnapshot, SNAPSHOT_LOOKBACK } from "./snapshots";
 import { fetchDailyBars, type YahooRange } from "./yahoo";
+
+/** Buang candle hari ini kalau bursa belum tutup, karena harganya belum final. */
+export function withoutUnfinishedDay(bars: Bar[], nowSeconds = Math.floor(Date.now() / 1000)): Bar[] {
+  if (!inTradingWindow(nowSeconds)) return bars;
+  const today = wibDate(nowSeconds);
+  return bars.filter((b) => b.date !== today);
+}
 
 /** LQ45 disimpan 10 tahun (backtest 5 tahun + pemanasan), saham lain 5 tahun supaya muat di Supabase gratis. */
 export const LQ45_RANGE: YahooRange = "10y";
@@ -68,7 +76,7 @@ export async function updateAllPrices(
 export async function updateTicker(client: SupabaseClient, stock: StockRef, range: YahooRange): Promise<TickerOutcome> {
   const { ticker } = stock;
   const full = fullRangeFor(stock.isLq45);
-  let bars = await fetchDailyBars(ticker, range);
+  let bars = withoutUnfinishedDay(await fetchDailyBars(ticker, range));
   // Tidak ada transaksi di rentang ini (misalnya saham disuspensi). Bukan kegagalan.
   if (bars.length === 0 && range !== full) return { ticker, rows: 0, refetched: false };
   if (bars.length === 0) throw new Error("Yahoo tidak mengembalikan data");
@@ -76,11 +84,18 @@ export async function updateTicker(client: SupabaseClient, stock: StockRef, rang
   let refetched = range === full;
   if (!refetched && (await looksLikeSplit(client, ticker, bars))) {
     // Data lama belum disesuaikan dengan split. Timpa semuanya dengan data penuh terbaru.
-    bars = await fetchDailyBars(ticker, full);
+    bars = withoutUnfinishedDay(await fetchDailyBars(ticker, full));
     refetched = true;
   }
 
   await upsertBars(client, ticker, bars);
+  // Kalau dijalankan saat bursa masih buka, hapus candle hari ini yang mungkin tersimpan sebelumnya.
+  // Candle hari ini baru disimpan setelah bursa tutup, supaya "harga penutupan" benar-benar penutupan.
+  const now = Math.floor(Date.now() / 1000);
+  if (inTradingWindow(now)) {
+    const { error } = await client.from("daily_prices").delete().eq("ticker", ticker).eq("date", wibDate(now));
+    if (error) throw new Error(`Gagal menghapus candle hari ini: ${error.message}`);
+  }
   if (refetched) {
     // Hapus sisa baris yang lebih tua dari data baru (upsert dulu supaya tidak ada jeda tanpa data).
     const { error } = await client.from("daily_prices").delete().eq("ticker", ticker).lt("date", bars[0].date);

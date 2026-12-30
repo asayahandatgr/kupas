@@ -599,3 +599,21 @@ Peringatan tampil kalau:
 
 ### AI
 Cache per saham per tanggal tidak lagi cukup membatasi kuota, karena jumlah saham ratusan. Tabel `ai_daily_usage` dan fungsi `take_ai_quota` membatasi penjelasan baru per hari untuk seluruh website (default 400, `AI_DAILY_LIMIT`).
+
+---
+
+## 22. Peta level harga dan kalkulator rencana
+
+Pengguna ingin tahu "harus entry di area berapa". Kupas tidak menjawab itu, karena [POJK No. 6 Tahun 2026](https://www.idnfinancials.com/news/65144/ojk-rilis-aturan-financial-influencer-akun-pelanggar-bisa-diblokir?sl=en) mewajibkan izin penasihat investasi untuk rekomendasi produk pasar modal tertentu. Kupas memberi angka objektif dan alat hitung, dan angka rencana diisi pengguna sendiri.
+
+### Peta level harga (`lib/levels.ts`)
+- Level tunggal: tertinggi/terendah 52 minggu (kolom high/low 252 hari bursa), SMA 20/50/200, pita atas/bawah Bollinger 20 hari.
+- Titik balik: bar yang high-nya tertinggi (atau low-nya terendah) di antara 5 bar sebelum dan 5 bar sesudahnya, dalam 252 hari bursa terakhir. Bar di 5 hari terakhir belum terkonfirmasi, jadi tidak dipakai.
+- Titik balik yang berjarak kurang dari 1,5% digabung menjadi zona. Zona di atas harga penutupan disebut "area harga pernah tertahan" (resistance), di bawahnya "area harga pernah memantul" (support). Diambil 3 zona per sisi, diurutkan dari jumlah sentuhan terbanyak, lalu yang terdekat.
+- Ditampilkan sebagai tangga dari harga tertinggi ke terendah, dengan harga penutupan terakhir di tengah.
+
+### Kalkulator rencana (`lib/trade-plan.ts`)
+- Jumlah lot = yang terkecil dari dua batas: lot yang terbeli dengan modal, dan lot yang membuat rugi di batas rugi tidak melebihi persen modal yang diisi. Biaya beli 0,15% dan jual 0,25% ikut dihitung.
+- Frekuensi historis: untuk setiap hari dalam 252 hari bursa terakhir, apakah dalam 20 hari bursa berikutnya low sempat menyentuh harga penutupan × (1 − jarak batas rugi), dan high sempat menyentuh harga penutupan × (1 + jarak target).
+- Fraksi harga BEI: kurang dari Rp200 kelipatan Rp1, Rp200 sampai di bawah Rp500 kelipatan Rp2, Rp500 sampai di bawah Rp2.000 kelipatan Rp5, Rp2.000 sampai di bawah Rp5.000 kelipatan Rp10, Rp5.000 ke atas kelipatan Rp25.
+- Semua dihitung di browser dari 300 bar terakhir, tanpa request tambahan.

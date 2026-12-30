@@ -14,6 +14,7 @@ const sections = [
   { id: "sumber-data", label: "Sumber data" },
   { id: "daftar-saham", label: "Daftar saham" },
   { id: "indikator", label: "Indikator" },
+  { id: "level-harga", label: "Level harga" },
   { id: "backtest", label: "Backtest" },
   { id: "ai", label: "Penjelasan AI" },
   { id: "disclaimer", label: "Disclaimer" },
@@ -118,6 +119,36 @@ export default function TentangPage() {
               <Formula term="Perubahan 1 bulan, 1 tahun">
                 Dibanding harga penutupan 21 dan 252 hari bursa sebelumnya. Tertinggi dan terendah 52 minggu diambil dari
                 252 hari bursa terakhir.
+              </Formula>
+            </dl>
+          </section>
+
+          <section id="level-harga" aria-labelledby="h-level">
+            <h2 id="h-level" className="text-2xl">
+              Peta level harga dan kalkulator rencana
+            </h2>
+            <p className="mt-3">
+              Kupas tidak memberi rekomendasi area beli atau jual, karena aturan OJK (POJK No. 6 Tahun 2026) mewajibkan
+              izin penasihat investasi untuk rekomendasi produk pasar modal. Yang ditampilkan adalah angka yang dihitung
+              dengan rumus berikut.
+            </p>
+            <dl className="mt-4 divide-y divide-rule border-y border-rule">
+              <Formula term="Titik balik">
+                Hari yang harga tertingginya paling tinggi (atau harga terendahnya paling rendah) dibanding 5 hari bursa
+                sebelum dan sesudahnya, dalam 1 tahun terakhir. Lima hari terakhir belum dipakai karena belum terkonfirmasi.
+              </Formula>
+              <Formula term="Zona">
+                Titik balik yang berjarak kurang dari 1,5% digabung. Zona di atas harga penutupan disebut area harga pernah
+                tertahan, di bawahnya area harga pernah memantul. Ditampilkan paling banyak 3 zona di tiap sisi.
+              </Formula>
+              <Formula term="Jumlah lot di kalkulator">
+                Yang terkecil antara lot yang terbeli dengan modal, dan lot yang membuat rugi di batas rugi tidak melebihi
+                persen modal yang kamu isi. Biaya beli 0,15% dan jual 0,25% ikut dihitung.
+              </Formula>
+              <Formula term="Seberapa sering terjadi">
+                Untuk setiap hari dalam 1 tahun terakhir: kalau membeli di harga penutupan hari itu, apakah dalam 20 hari
+                bursa berikutnya harga sempat turun sedalam batas rugi atau naik setinggi target. Ini statistik masa lalu,
+                bukan peluang ke depan.
               </Formula>
             </dl>
           </section>

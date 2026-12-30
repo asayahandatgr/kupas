@@ -9,6 +9,9 @@ import { DataDate } from "@/components/data-date";
 import { LivePrice } from "@/components/live/live-price";
 import { LiveQuoteProvider } from "@/components/live/live-quote-context";
 import { StockStats } from "@/components/stock/stock-stats";
+import { PriceLevels } from "@/components/stock/price-levels";
+import { TradePlan } from "@/components/stock/trade-plan";
+import { computeLevels } from "@/lib/levels";
 import { explainKey, readAiCache } from "@/lib/ai/cache";
 import { addDays } from "@/lib/backtest/schema";
 import { getChartBars, getStock, getStockList, type StockWithSnapshot } from "@/lib/data/queries";
@@ -51,6 +54,7 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
     s ? getChartBars(ticker, s.date) : Promise.resolve([]),
     getStockList(),
   ]);
+  const levels = s ? computeLevels(bars, s.close) : [];
 
   return (
     <LiveQuoteProvider ticker={stock.ticker}>
@@ -79,8 +83,38 @@ async function StockDetail({ params }: { params: PageProps<"/saham/[ticker]">["p
       </div>
 
       <div className="mt-6">
-        <CandlestickChart bars={bars} ticker={stock.ticker} />
+        <CandlestickChart bars={bars} ticker={stock.ticker} levels={levels} />
       </div>
+
+      {s && bars.length > 0 && (
+        <section aria-labelledby="plan-heading" className="mt-12">
+          <h2 id="plan-heading" className="text-2xl">
+            Level harga dan rencana trading
+          </h2>
+          <p className="mt-2 max-w-prose border-l-0 text-sm font-semibold">
+            Bagian ini adalah analisis data harga masa lalu, bukan ajakan atau rekomendasi untuk membeli atau menjual{" "}
+            {stock.ticker}. Keputusan dan risikonya ada di tanganmu.
+          </p>
+          <div className="mt-6 grid gap-10 lg:grid-cols-2">
+            <div>
+              <h3 className="text-xl">Peta level harga</h3>
+              <p className="mt-1 text-sm text-ink-soft">
+                Angka yang sering diperhatikan pelaku pasar, dihitung dari data harga. Nyalakan &quot;Level harga&quot; di
+                grafik untuk melihat posisinya.
+              </p>
+              <div className="mt-4">
+                <PriceLevels levels={levels} close={s.close} closeDate={s.date} />
+              </div>
+            </div>
+            <div>
+              <h3 className="text-xl">Kalkulator rencana</h3>
+              <div className="mt-1">
+                <TradePlan ticker={stock.ticker} bars={bars.slice(-300)} close={s.close} closeDate={s.date} />
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {s && (
         <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)]">
